@@ -1,0 +1,79 @@
+{
+  "slug": "what-is-a-certificate-of-insurance",
+  "type": "evergreen",
+  "reader": "GC project manager, project coordinator or new compliance hire who has to collect a COI from every trade and wants to know what the document is and why the company insists on it",
+  "pillar": "/blog/how-to-check-a-contractor-coi/",
+  "questions": [
+    "What is a certificate of insurance, and why does a GC require one from every contractor?",
+    "What's on an ACORD 25 certificate of insurance?",
+    "What happens at a workers' comp premium audit if a contractor COI is missing?"
+  ],
+  "target_keywords": [
+    { "kw": "certificate of insurance", "vol": null, "kd": null },
+    { "kw": "ACORD 25", "vol": null, "kd": null },
+    { "kw": "certificate holder", "vol": null, "kd": null },
+    { "kw": "premium audit", "vol": null, "kd": null },
+    { "kw": "contractor COI", "vol": null, "kd": null },
+    { "kw": "additional insured", "vol": null, "kd": null }
+  ],
+  "notes": "Sprint 2 New item (P1). Category COI basics, contractor wording only (copy rule bans the word for trade partners outside Buyer's guides). Sources read Nov 30, 2026: NY DFS copy of the ACORD 25 (2025/12) form, NCOIL Certificates of Insurance Model Act (re-adopted Jul 16, 2022), State Fund (California) audit page, MEM FAQ on uninsured trade partners, Alaska Division of Insurance decision H 22-01, Miller Nash and ENR (Anderson Kill) on certificates. The thing none of the competing pages has: the workers' comp premium audit reason, with an insurer's own words and a state decision upholding the charge, and the NCOIL rule that a certificate can't warrant contract compliance.",
+  "competing_sources": [
+    {
+      "url": "https://www.progressivecommercial.com/business-insurance/certificate-of-insurance-for-contractors/",
+      "title": "What is a certificate of insurance for contractors? (Progressive Commercial)",
+      "h2s": ["Why contractors and subcontractors need a COI", "Do I need a COI if using contractors?", "Understanding a contractor certificate of insurance", "What happens if a contractor doesn't have a COI?", "How to request a contractor COI"],
+      "faqs": ["Should I be listed as an additional insured on my contractor's COI?"],
+      "gap": "Sales page. Calls the COI proof of coverage and never mentions the ACORD disclaimer, the premium audit or endorsements."
+    },
+    {
+      "url": "https://www.millernash.com/industry-news/why-you-need-more-than-just-a-certificate-of-insurance",
+      "title": "Why You Need More Than Just a Certificate of Insurance (Miller Nash, 2015)",
+      "h2s": ["Information Only", "Additional Insured", "Notice of Cancellation", "Not Matching Contractual Requirements", "Snapshot in Time"],
+      "faqs": [],
+      "gap": "Covers limits of a certificate, not why a GC collects one or what the form contains."
+    },
+    {
+      "url": "https://enr.com/articles/11852-insurance-certificates-must-be-read-to-be-understood",
+      "title": "Insurance Certificates Must Be Read To Be Understood (ENR, Anderson Kill, 2009)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Quotes an older ACORD disclaimer and doesn't cover workers' comp or the form's sections."
+    },
+    {
+      "url": "https://www.zensurance.com/blog/what-is-a-certificate-of-insurance-coi-for-contractors",
+      "title": "What is a certificate of insurance (COI) for contractors? (Zensurance)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Canadian broker page; not read in full, listed from search results only."
+    }
+  ],
+  "plan": {
+    "h2s": [
+      "What is a certificate of insurance?",
+      "What's on an ACORD 25 certificate of insurance?",
+      "Why does a GC require a certificate of insurance from every contractor?",
+      "What happens at a premium audit when a contractor COI is missing?",
+      "What can't a certificate of insurance give the certificate holder?",
+      "How should a GC check each contractor COI and its additional insured endorsement?"
+    ],
+    "table": "What each part of an ACORD 25 shows a GC, and what to check it against",
+    "internal_links": ["/blog/how-to-check-a-contractor-coi/", "/blog/compliance-isnt-coverage/", "/blog/per-written-contract-additional-insured/", "/blog/waiver-of-subrogation-coi/", "/blog/notice-of-cancellation-coi/", "/coi-requirements/"],
+    "external_links": [
+      "https://www.dfs.ny.gov/system/files/documents/2025/12/acord-25-2025-12-liability.pdf",
+      "https://ncoil.org/wp-content/uploads/2025/12/Certificates-Model-re-adopted-7-16-22.pdf",
+      "https://www.statefundca.com/policyholder/independent-contractor/employment-status-and-your-audit/",
+      "https://www.mem-ins.com/faq/my-subcontractor-is-a-sole-proprietor-and-has-elected-not-to-be-insured-for-workers-compensation-coverage-why-am-i-being-charged-for-their-exposures",
+      "https://www.commerce.alaska.gov/web/Portals/11/Pub/H22-01.pdf",
+      "https://www.millernash.com/industry-news/why-you-need-more-than-just-a-certificate-of-insurance"
+    ],
+    "faqs": [
+      "Is a certificate of insurance the same as an insurance policy?",
+      "Who fills out a certificate of insurance?",
+      "Does being the certificate holder make a GC an additional insured?",
+      "How often should a GC collect a new contractor COI?",
+      "What's the difference between ACORD 25 and other ACORD certificates?",
+      "Can a GC require a COI from a contractor with no employees?"
+    ],
+    "forsured_paragraph": "Forsured checks each contractor COI and its endorsement forms against the requirements set for that project, flags each gap for your team to approve, brings the broker into the fix, and keeps checking after approval."
+  }
+}
