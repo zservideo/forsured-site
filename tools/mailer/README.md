@@ -31,6 +31,11 @@ file to `Done/` (or `Failed/`, with the error in the file's description).
 
 The script never sends these drafts. Zach reviews and sends.
 
+**Following up on Zach's own sent email** (added 2026-12-01): a plain `replyToMessageId` answers the
+message's sender, which is Zach himself. Add `"replyInThread": true` plus `"to"` (and optional `"cc"`).
+The draft goes to `to`, sits in the same thread with the earlier message quoted (`"quote": false` to
+skip), and keeps links clean. Needs the Gmail API advanced service (already added).
+
 ## One-time setup (about 5 minutes)
 
 1. Go to https://script.new while signed in as zach@forsured.ai. Name the project "Forsured Mailer".
