@@ -97,7 +97,7 @@
       "url": "https://www.amwins.com/resources-and-insights/market-insights/article/when-small-contractors-face-big-claims"
     }
   ],
-  "updated": "2026-11-13T18:00:00-05:00"
+  "updated": "2026-12-01T07:00:00-05:00"
 }
 ---
 Usually not. The notice of cancellation box on the standard ACORD 25 certificate reads like a promise, but since the 2009/09 edition it only points back to the policy. And the policy usually sends cancellation notice to the contractor who bought it, not to you. So when a contractor's coverage lapses in the middle of your project, the certificate in your file keeps saying everything is fine.
@@ -148,7 +148,7 @@ Table: Ways to learn a contractor's policy was canceled or lapsed
 
 **Track every policy period.** Note each policy's POLICY EXP date, including workers' compensation, from the contractor COI and ask for a renewal certificate before that date, not after.
 
-**Keep checking for the life of the job.** A COI is a snapshot from the day it was issued. Put the check in your project requirements and repeat it, so a lapse shows up before a loss does.
+**Keep checking for the life of the job.** A COI is a snapshot from the day it was issued. Put the check in your project requirements and repeat it, so a lapse shows up before a loss does. For what to do when one does, see [what happens when a contractor insurance lapse hits mid-project](/blog/contractor-insurance-lapse-mid-project/).
 
 ## What should your project requirements say about cancellation?
 

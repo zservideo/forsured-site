@@ -1,0 +1,76 @@
+{
+  "slug": "contractor-insurance-lapse-mid-project",
+  "type": "evergreen",
+  "reader": "GC project manager or risk lead who just learned, or worries, that a contractor's policy was canceled partway through a job",
+  "pillar": "/blog/how-to-check-a-contractor-coi/",
+  "questions": [
+    "What happens to a GC when a contractor's insurance lapses mid-project?",
+    "How do I find out if a contractor's insurance was canceled mid-term?",
+    "What should a GC do when it finds an uninsured contractor on site?"
+  ],
+  "target_keywords": [
+    { "kw": "contractor insurance lapse", "vol": null, "kd": null },
+    { "kw": "mid-project", "vol": null, "kd": null },
+    { "kw": "uninsured contractor", "vol": null, "kd": null },
+    { "kw": "coverage verification", "vol": null, "kd": null },
+    { "kw": "general liability", "vol": null, "kd": null }
+  ],
+  "notes": "Sprint 3 New item (P6). Moved ahead of P5 on Dec 1 because P5 waits on Zach's answer about real review counts. notice-of-cancellation-coi already covers what the ACORD notice box says and has a short lapse section, so this post stays on consequences, detection and the response, and links back. Sources read Dec 1, 2026: Florida Statutes 440.10, South Carolina WCC Lapse in Insurance Notification User Guide (rev. Apr 16, 2020), Connecticut WCC Coverage Verification Service, Illinois IWCC coverage search, Pinnacol on the NCCI coverage verification tool (Jun 28, 2024). The thing none of the competing pages has: the free state coverage verification lookups and the South Carolina mid-term cancellation alert, with the NCCI tool's two-week lag, plus Florida's right to recover benefits from the contractor.",
+  "competing_sources": [
+    {
+      "url": "https://www.forconstructionpros.com/business/article/22952425/construction-concepts-understanding-construction-contract-insurance-requirements-how-to-avoid-costly-gaps-and-legal-risks",
+      "title": "Understanding Construction Contract Insurance Requirements (For Construction Pros, Oct 2025)",
+      "h2s": ["Real-World Consequences", "Specialized Insurance Coverage", "The Cost of Getting It Wrong", "Insurance Language: A Foreign Vocabulary", "Best Practices", "The Bottom Line"],
+      "faqs": [],
+      "gap": "Written for the contractor buying coverage; no GC liability, no detection tools."
+    },
+    {
+      "url": "https://www.marsh.com/en/industries/construction/insights/navigating-insurance-lapses-and-handoffs-in-construction.html",
+      "title": "How to navigate insurance lapses and handoff processes in construction projects (Marsh, Jul 2025)",
+      "h2s": ["Ready-for-takeover", "Policy considerations: Project insurances", "Deficiency work", "Best practices for the handoff process"],
+      "faqs": [],
+      "gap": "About project insurance at handover under Canadian CCDC contracts, not a trade's policy lapsing mid-job."
+    },
+    {
+      "url": "https://pinnacol.com/blog/ncci-coverage-verification-tool-for-subcontractors",
+      "title": "NCCI's verification tool: Confirm subcontractor's coverage (Pinnacol, Jun 2024)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Workers' comp only, one tool, no general liability or response steps."
+    },
+    {
+      "url": "https://www.getbcs.com/blog/what-happens-when-a-vendors-insurance-expires-a-risk-managers-guide",
+      "title": "What Happens When a Vendor's Insurance Expires? (vendor blog)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Listed from search results only; vendor page, not cited."
+    }
+  ],
+  "plan": {
+    "h2s": [
+      "What happens to a GC when a contractor insurance lapse hits mid-project?",
+      "Why doesn't a GC hear about a contractor insurance lapse until it's too late?",
+      "Which coverage verification tools show a lapse mid-project?",
+      "What should a GC do when it finds an uninsured contractor on site?",
+      "How do project requirements keep general liability and comp in force for the whole job?"
+    ],
+    "table": "Free state coverage verification tools for contractor workers' comp, and whether they alert you",
+    "internal_links": ["/blog/how-to-check-a-contractor-coi/", "/blog/notice-of-cancellation-coi/", "/blog/what-is-a-certificate-of-insurance/", "/blog/compliance-isnt-coverage/", "/coi-requirements/florida/", "/coi-requirements/south-carolina/"],
+    "external_links": [
+      "https://m.flsenate.gov/Statutes/440.10",
+      "https://wcc.sc.gov/sites/wcc/files/Documents/Header/Verify_Coverage/Lapse_In_Insurance%20Updated%20REV.%204.16..20.pdf",
+      "https://portal.ct.gov/wcc/online-services/coverage-verification-service",
+      "https://iwcc.illinois.gov/coverage.html",
+      "https://pinnacol.com/blog/ncci-coverage-verification-tool-for-subcontractors"
+    ],
+    "faqs": [
+      "Is a GC liable if a contractor's workers' comp lapses?",
+      "Does the certificate of insurance change when a policy is canceled?",
+      "Can a GC stop paying a contractor whose insurance lapsed?",
+      "How fast do coverage verification alerts arrive?",
+      "Does a lapse affect the GC's additional insured status?",
+      "What's the difference between a lapse and an expiration?"
+    ],
+    "forsured_paragraph": "Forsured checks each contractor COI and its endorsement forms against the requirements set for that project, flags each gap for your team to approve, brings the broker into the fix, and keeps checking after approval."
+  }
+}
