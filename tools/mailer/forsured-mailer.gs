@@ -99,6 +99,9 @@ function previewWeeklyDigest(monday) {
 //   "signature": true,                  optional, default true
 //   "replyToMessageId": "1a18...",      optional Gmail message id: makes the draft a reply in that thread
 //   "replyAll": true,                   optional, with replyToMessageId
+//   "replyInThread": true,              optional, with replyToMessageId + to: a draft addressed to `to`
+//                                       in that thread, with the earlier message quoted below. Use it to
+//                                       follow up on Zach's OWN sent mail (a plain reply would go to Zach).
 //   "images": [{"cid": "hero", "url": "https://..."}]   optional inline images, use src="cid:hero"
 // }
 function processOutbox() {
@@ -138,12 +141,61 @@ function makeDraft_(job) {
   const images = inlineImages_(job.images);
   if (images) opts.inlineImages = images;
 
+  if (job.replyToMessageId && job.replyInThread) return threadedDraft_(job, html, text);
   if (job.replyToMessageId) {
     const msg = GmailApp.getMessageById(job.replyToMessageId);
     return job.replyAll ? msg.createDraftReplyAll(text, opts) : msg.createDraftReply(text, opts);
   }
   if (!job.to) throw new Error('missing to');
   return GmailApp.createDraft(job.to, job.subject, text, opts);
+}
+
+// A follow-up in an existing thread, addressed to job.to. GmailApp's createDraftReply answers the
+// message's sender, which is Zach himself when the earlier message is his own, and it can't change
+// recipients. The Gmail API takes a hand-built message plus a threadId, so the draft lands in the
+// thread with In-Reply-To/References set, the earlier message quoted, and links kept as written.
+function threadedDraft_(job, html, text) {
+  if (!job.to) throw new Error('replyInThread needs to');
+  if (typeof Gmail === 'undefined') throw new Error('replyInThread needs the Gmail advanced service');
+  const msg = GmailApp.getMessageById(job.replyToMessageId);
+  const ref = msg.getHeader('Message-ID');
+  const prior = msg.getHeader('References');
+  const subject = job.subject || (/^re:/i.test(msg.getSubject()) ? msg.getSubject() : 'Re: ' + msg.getSubject());
+  let body = html;
+  if (job.quote !== false) {
+    const when = Utilities.formatDate(msg.getDate(), Session.getScriptTimeZone(), "EEE, MMM d, yyyy 'at' h:mm a");
+    const who = msg.getFrom().replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    body += '<br><div class="gmail_quote"><div dir="ltr" class="gmail_attr">On ' + when + ', ' + who +
+      ' wrote:<br></div><blockquote class="gmail_quote" style="margin:0 0 0 .8ex;border-left:1px #ccc solid;padding-left:1ex">' +
+      msg.getBody() + '</blockquote></div>';
+  }
+  const b64 = (str) => Utilities.base64Encode(str, Utilities.Charset.UTF_8).replace(/.{76}/g, '$&\r\n');
+  const boundary = 'fsd' + Utilities.getUuid().replace(/-/g, '');
+  const mime = [
+    'From: "' + FROM_NAME + '" <' + Session.getActiveUser().getEmail() + '>',
+    'To: ' + job.to,
+    ...(job.cc ? ['Cc: ' + job.cc] : []),
+    ...(job.bcc ? ['Bcc: ' + job.bcc] : []),
+    'Subject: ' + encodedWords_(subject),
+    ...(ref ? ['In-Reply-To: ' + ref, 'References: ' + (prior ? prior + ' ' : '') + ref] : []),
+    'MIME-Version: 1.0',
+    'Content-Type: multipart/alternative; boundary="' + boundary + '"',
+    '',
+    '--' + boundary,
+    'Content-Type: text/plain; charset=UTF-8',
+    'Content-Transfer-Encoding: base64',
+    '',
+    b64(job.text || text),
+    '--' + boundary,
+    'Content-Type: text/html; charset=UTF-8',
+    'Content-Transfer-Encoding: base64',
+    '',
+    b64(body),
+    '--' + boundary + '--',
+  ].join('\r\n');
+  const draft = Gmail.Users.Drafts.create(
+    { message: { raw: Utilities.base64EncodeWebSafe(mime), threadId: msg.getThread().getId() } }, 'me');
+  return { getId: () => draft.id };
 }
 
 // ---------- Job 2: new blog post -> every subscriber ----------
