@@ -2,7 +2,7 @@
 
 > Usually not. Since 2009, the notice of cancellation box on the ACORD 25 only points back to the policy, and the policy usually sends notice to the contractor, not you. If coverage lapses mid-project, you may find out after a claim, and in some states the GC pays the injured worker's benefits.
 
-Published Nov 5, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/notice-of-cancellation-coi/
+Published Nov 5, 2026, updated Dec 1, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/notice-of-cancellation-coi/
 
 ![Three ways to learn a policy was canceled: A notice endorsement that schedules you; Fresh COIs at every renewal date; Ongoing checks, not a file of old PDFs](https://forsured.ai/blog/notice-of-cancellation-coi/hero.png)
 
@@ -66,7 +66,7 @@ Video: [Check your contractor's insurance every job, even the ones you trust](ht
 
 **Track every policy period.** Note each policy's POLICY EXP date, including workers' compensation, from the contractor COI and ask for a renewal certificate before that date, not after.
 
-**Keep checking for the life of the job.** A COI is a snapshot from the day it was issued. Put the check in your project requirements and repeat it, so a lapse shows up before a loss does.
+**Keep checking for the life of the job.** A COI is a snapshot from the day it was issued. Put the check in your project requirements and repeat it, so a lapse shows up before a loss does. For what to do when one does, see [what happens when a contractor insurance lapse hits mid-project](/blog/contractor-insurance-lapse-mid-project/).
 
 ## What should your project requirements say about cancellation?
 
