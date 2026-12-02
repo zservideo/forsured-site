@@ -1,0 +1,76 @@
+{
+  "slug": "common-contractor-coi-gaps",
+  "type": "evergreen",
+  "reader": "GC project manager, risk lead or compliance coordinator who reviews contractor COIs and wants to know where the problems usually hide",
+  "pillar": "/blog/how-to-check-a-contractor-coi/",
+  "questions": [
+    "What are the most common gaps in contractor COIs on construction projects?",
+    "How often do contractor certificates of insurance have errors?",
+    "What should I check beyond the certificate itself?"
+  ],
+  "target_keywords": [
+    { "kw": "contractor COI gaps", "vol": null, "kd": null },
+    { "kw": "additional insured", "vol": null, "kd": null },
+    { "kw": "waiver of subrogation", "vol": null, "kd": null },
+    { "kw": "primary and noncontributory", "vol": null, "kd": null },
+    { "kw": "exclusions", "vol": null, "kd": null }
+  ],
+  "notes": "Sprint 3 New item (P5). Zach, Dec 1: write it from published industry data, no Forsured review counts. Sources read Dec 2, 2026: IRMI expert commentary by David Dybdahl (Jul 17, 2015; his firm's audit of artisan contractor insurance: 9 of 10 certificates materially misrepresented coverage, 70% of policies had GL/CPL gaps, CG 20 10 and CG 20 37 left uncompleted); IRMI expert commentary by James Mahurin (Oct 4, 2019; one contractor's CGL with 27 endorsements, 2 limiting and 22 excluding coverage, wrap-up exclusion, certificates issued as if compliant); IA Magazine, Ilya Filipov of Cogneesol (Feb 28, 2026; 45% to 55% of initial construction COI submissions rejected per some industry estimates; 5% to 10% manual error rate attributed to IRMI); Acuity agent checklist (Jul 5, 2024). RIMS Risk Management magazine and Howden pages were read but not cited because their titles use the banned word. The thing none of the competing pages has: each gap tied to the published audit that found it, plus where on the policy to look, since the certificate can't show most of them.",
+  "competing_sources": [
+    {
+      "url": "https://www.irmi.com/articles/expert-commentary/avoiding-common-insurance-certificate-errors-in-contracting-services",
+      "title": "Avoiding Common Insurance Certificate Errors (IRMI, Jul 2015)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Audit findings, but written for the certificate issuer and focused on pollution coverage; no checklist for the GC."
+    },
+    {
+      "url": "https://www.irmi.com/articles/expert-commentary/the-insurance-certificate-looked-fine",
+      "title": "The Insurance Certificate Looked Fine (IRMI, Oct 2019)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "One case study; doesn't rank the common gaps."
+    },
+    {
+      "url": "https://www.acuity.com/the-focus/agent/certificates-of-insurance",
+      "title": "Crucial tips for managing certificates of insurance (Acuity, Jul 2024)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Checklist for agents and premium audit; no data on how often each item fails."
+    },
+    {
+      "url": "https://www.howdengroup.com/us-en/news-insights/subcontractor-risk-and-protections-you-need",
+      "title": "Lower-tier contractor risk and protections (Howden, Dec 2025)",
+      "h2s": ["Possible shortfalls in insurance"],
+      "faqs": [],
+      "gap": "Short list without sources or where to check."
+    }
+  ],
+  "plan": {
+    "h2s": [
+      "What are the most common contractor COI gaps on construction projects?",
+      "Why does the additional insured box hide so many contractor COI gaps?",
+      "Which limits, aggregates and dates fall short of project requirements?",
+      "Why are waiver of subrogation and primary and noncontributory wording so often missing?",
+      "What exclusions never show up on a certificate?",
+      "How do you catch contractor COI gaps before work starts?"
+    ],
+    "table": "The most common contractor COI gaps, what the certificate shows, and where to check",
+    "internal_links": ["/blog/how-to-check-a-contractor-coi/", "/blog/completed-operations-additional-insured/", "/blog/primary-and-noncontributory/", "/blog/waiver-of-subrogation-coi/", "/blog/per-project-aggregate-coi/", "/blog/contractor-insurance-lapse-mid-project/", "/blog/compliance-isnt-coverage/"],
+    "external_links": [
+      "https://www.irmi.com/articles/expert-commentary/avoiding-common-insurance-certificate-errors-in-contracting-services",
+      "https://www.irmi.com/articles/expert-commentary/the-insurance-certificate-looked-fine",
+      "https://www.iamagazine.com/2026/02/28/magic-in-a-bottle-challenges-and-opportunities-with-certificates-of-insurance/",
+      "https://www.acuity.com/the-focus/agent/certificates-of-insurance"
+    ],
+    "faqs": [
+      "What is the most common gap in a contractor COI?",
+      "How often do contractor certificates of insurance have errors?",
+      "Does a checked additional insured box mean the GC is covered?",
+      "Can a certificate of insurance show policy exclusions?",
+      "What's the difference between a COI gap and a lapse?",
+      "Who fixes a gap in a contractor COI?"
+    ],
+    "forsured_paragraph": "Forsured checks each contractor COI and its endorsement forms against the requirements set for that project, flags each gap for your team to approve, brings the broker into the fix, and keeps checking after approval."
+  }
+}
