@@ -1,0 +1,72 @@
+{
+  "slug": "oracle-textura-coi-tracking",
+  "type": "evergreen",
+  "reader": "GC project accountant, compliance manager or risk lead who pays contractors through Oracle Textura Payment Management and wants to know where contractor insurance lives in it and what it does and doesn't check",
+  "pillar": "/blog/how-to-check-a-contractor-coi/",
+  "questions": [
+    "Can Oracle Textura track certificates of insurance?",
+    "How do Textura payment holds work for missing or expired insurance?",
+    "Does Textura check what a contractor COI says?"
+  ],
+  "target_keywords": [
+    { "kw": "Oracle Textura COI tracking", "vol": null, "kd": null },
+    { "kw": "Textura Payment Management", "vol": null, "kd": null },
+    { "kw": "document requirements", "vol": null, "kd": null },
+    { "kw": "payment holds", "vol": null, "kd": null },
+    { "kw": "expiration", "vol": null, "kd": null }
+  ],
+  "notes": "Thursday 'What's in your stack' post #3 (Oracle Textura Payment Management). Category Tech stack. Every Oracle claim comes from Oracle's own pages, checked Dec 3, 2026: the Textura product page (updated Aug 11, 2026), North America help pages Compliance Management, Standard Tab Fields Overview, Document Compliance Payment Holds Overview (all last published Nov 30, 2026), Updating Document Compliance Status from the Edit Document Status Page (Aug 31, 2026), Tracking Compliance Documents with the Oracle assistant for Textura (Oct 24, 2026), and the Customer Hub page Managing compliance. Names no COI vendors and no GC's stack. The thing none of the competing pages has: the three expiration tracking settings with Oracle's own example, the Withhold Payments vs Advise Only choice, when holds apply (invoice approval) and how they're released or overridden, and the sub-tier setting.",
+  "competing_sources": [
+    {
+      "url": "https://www.oracle.com/applications/primavera/products/textura-payment-management/",
+      "title": "Oracle Textura Payment Management (Oracle product page)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Says it automates payment holds for compliance deficiencies; no detail on setup, expiration tracking or what is checked."
+    },
+    {
+      "url": "https://docs.oracle.com/cd/E97085_01/TPMhelp/en/North_America/10303145.htm",
+      "title": "Document Compliance Payment Holds Overview (Oracle help)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Accurate mechanics, but no view of what the hold does and doesn't prove about coverage."
+    },
+    {
+      "url": "https://www.oracle.com/ce-help/textura-na/textura-subcontractor-onboarding/textura_sub_compliance/",
+      "title": "Managing compliance (Oracle Customer Hub)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Written for the contractor submitting documents, not the GC setting requirements."
+    }
+  ],
+  "plan": {
+    "h2s": [
+      "Can Oracle Textura track certificates of insurance?",
+      "How do Textura document requirements handle insurance expiration?",
+      "When do Textura payment holds apply, and how are they released?",
+      "What does a contractor see in Textura Payment Management?",
+      "What doesn't Oracle Textura COI tracking check?",
+      "Where does contractor insurance and COI data sit in Oracle Textura?"
+    ],
+    "table": "Where contractor insurance lives in Oracle Textura Payment Management",
+    "internal_links": ["/blog/procore-coi-tracking/", "/blog/autodesk-construction-cloud-coi-tracking/", "/blog/how-to-check-a-contractor-coi/", "/blog/common-contractor-coi-gaps/", "/blog/coi-tracking-software-endorsement-review/", "/blog/coi-tracking-software-checklist/"],
+    "external_links": [
+      "https://www.oracle.com/applications/primavera/products/textura-payment-management/",
+      "https://docs.oracle.com/cd/E97085_01/TPMhelp/en/North_America/10304791.htm",
+      "https://docs.oracle.com/cd/E97085_01/TPMhelp/en/North_America/10309979.htm",
+      "https://docs.oracle.com/cd/E97085_01/TPMhelp/en/North_America/10303145.htm",
+      "https://docs.oracle.com/cd/E97085_01/TPMhelp/en/North_America/10310038.htm",
+      "https://www.oracle.com/ce-help/textura-na/textura-subcontractor-onboarding/textura_sub_compliance/",
+      "https://docs.oracle.com/cd/E97085_01/TPMhelp/en/North_America/10329511.htm"
+    ],
+    "faqs": [
+      "Can Oracle Textura track certificates of insurance?",
+      "Can Textura hold a payment for an expired certificate of insurance?",
+      "Does Textura read the limits or endorsements on a COI?",
+      "Can Textura require insurance from lower-tier contractors?",
+      "What does the Oracle assistant for Textura do with compliance documents?",
+      "How much does Oracle Textura Payment Management cost?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI and endorsement against your project requirements, flags coverage gaps, brings the broker into the fix and keeps watching after approval."
+  }
+}
