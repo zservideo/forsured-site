@@ -6,6 +6,7 @@ COI Journal (https://coijournal.com) is the editorial site published by Forsured
 
 ## White papers
 
+- [R-40: COI 101 for trade contractors: how to get compliant fast and get paid](https://coijournal.com/reports/coi-101-for-trade-contractors/): For trade contractors on getting insurance approved by GCs fast: what to send, what to ask your broker for, and how to avoid holds. Markdown: https://coijournal.com/reports/coi-101-for-trade-contractors/index.md
 - [R-39: A data model for project requirements](https://coijournal.com/reports/project-requirements-data-model/): Proposes a simple data model for project insurance requirements: projects, tiers, lines, endorsements, parties and the source clause. Markdown: https://coijournal.com/reports/project-requirements-data-model/index.md
 - [R-38: Tying pay applications to insurance compliance](https://coijournal.com/reports/pay-applications-and-insurance-compliance/): Linking trade pay applications to insurance compliance: contract terms, the review step before payment, and keeping it fair. Markdown: https://coijournal.com/reports/pay-applications-and-insurance-compliance/index.md
 - [R-37: What a defensible COI file looks like](https://coijournal.com/reports/defensible-coi-file/): What a defensible contractor COI file contains: requirements, certificates, endorsements, review notes, follow-ups and retention. Markdown: https://coijournal.com/reports/defensible-coi-file/index.md
