@@ -2,7 +2,7 @@
 
 > An owner tracks insurance twice: once for the GC and trades on each project, and again for tenants and vendors at the property. Here's which COI tools handle both, and which only handle one.
 
-Published Nov 13, 2026 by Forsured. Buyer's guide. Source: https://forsured.ai/blog/coi-tracking-software-owners-developers/
+Published Nov 13, 2026, updated Dec 4, 2026 by Forsured. Buyer's guide. Source: https://forsured.ai/blog/coi-tracking-software-owners-developers/
 
 ![COI tracking software for real estate owners and developers compared on project and property tracking](https://forsured.ai/blog/coi-tracking-software-owners-developers/hero.png)
 
@@ -42,25 +42,41 @@ Most COI tracking software was built for one side of that. This guide compares t
 
 [Jones](https://getjones.com/) say they're built for commercial real estate owners and operators, property managers and construction general contractors. Requirements can be set by record, project or property, and AI and Jones's specialists review COIs and endorsements. Policy Review reads full policies for exclusions a certificate won't show. Pricing is per tenant or vendor record per property, billed annually, and Jones never charges your vendors or subcontractors.
 
+![The Jones home page, headed Insurance Compliance For The Built World, with counts of projects, square feet and insurance documents](https://forsured.ai/blog/coi-tracking-software-owners-developers/shot-jones.png "Jones home page, checked Dec 4, 2026")
+
 ### bcs: property and project templates, published rates
 
 [bcs](https://www.getbcs.com/) serve property managers, general contractors, risk managers and procurement teams. Templates can be set by vendor type, project or property. bcs is free up to 25 vendors, self-service is $11.40 per vendor per year, and full service, which adds analyst outreach and full policy review, starts at $17.80 per vendor per year with a $10,000 annual minimum.
+
+![The bcs pricing page, headed COI Tracking Software: Pricing and Plans, with Free, Self-Service and Full-Service tiers](https://forsured.ai/blog/coi-tracking-software-owners-developers/shot-bcs.png "bcs pricing page, checked Dec 4, 2026")
 
 ### Billy: the construction side for developers
 
 [Billy](https://billyforinsurance.com/) is construction only, for GCs, developers, owners and homebuilders, and also tracks prequalification, certified payroll, lien waivers and warranties through closeout. It won't cover tenants after the building opens.
 
+![The Billy FAQ page, headed Billy FAQ: construction risk transfer, from prequalification to closeout](https://forsured.ai/blog/coi-tracking-software-owners-developers/shot-billy.png "Billy FAQ page, checked Dec 4, 2026")
+
 ### Certificial: live data for large programs
 
 [Certificial](https://www.certificial.com/) get certificates from the vendor's agent of record through a network they put at more than 25,000 agencies, and say they alert you when coverage changes. That's useful for an owner with hundreds of property vendors. It's aimed at enterprise programs more than construction projects.
+
+![The Certificial home page, headed The all-in-one Smart COI Platform, with a tracked companies view](https://forsured.ai/blog/coi-tracking-software-owners-developers/shot-certificial.png "Certificial home page, checked Dec 4, 2026")
 
 ### TrustLayer and illumend: more than construction
 
 [TrustLayer](https://www.trustlayer.io/) serve construction, real estate, retail, finance and other industries, are free up to 50 vendors, and track insurance per project. [illumend](https://www.illumend.ai/) track vendors across more than one industry and let their AI make the compliance call against each contract.
 
+![The TrustLayer plans page, with a vendor management headline and Starter (Free), Pro and Complete tiers below](https://forsured.ai/blog/coi-tracking-software-owners-developers/shot-trustlayer.png "TrustLayer plans page, checked Dec 4, 2026")
+
+![The illumend home page, headed COI tracking software, reimagined, with a sample 91.5% compliant dashboard](https://forsured.ai/blog/coi-tracking-software-owners-developers/shot-illumend.png "illumend home page, checked Dec 4, 2026")
+
 ### Forsured and PINS Advantage: project depth for the construction side
 
 Forsured checks every certificate and endorsement against the requirements of the project the contractor is on, including the owner's and lender's, and gives the broker a shared workspace to fix the gap. [PINS Advantage](https://www.pinsadvantage.com/) reads endorsement wording against requirements built from your contracts. Neither tracks tenant certificates, so pair either with a property tool if you need both.
+
+![The Forsured home page, headed Catch the gap before it's a jobsite problem, with a sample project showing endorsement and umbrella gaps](https://forsured.ai/blog/coi-tracking-software-owners-developers/shot-forsured.png "Forsured home page, checked Dec 4, 2026")
+
+![The PINS Advantage home page, headed COI Tracking Software That Keeps You in Control](https://forsured.ai/blog/coi-tracking-software-owners-developers/shot-pins-advantage.png "PINS Advantage home page, checked Dec 4, 2026")
 
 ## How to choose
 
@@ -70,7 +86,7 @@ Forsured checks every certificate and endorsement against the requirements of th
 
 ## About this guide
 
-This guide was written by the Forsured team. Forsured makes one of the tools described here. No vendor paid to be included or saw this page before it was published. Every vendor fact comes from that vendor's own public pages as of the dates under Sources. Products change, so confirm with each vendor.
+This guide was written by the Forsured team. Forsured makes one of the tools described here. No vendor paid to be included or saw this page before it was published. Every vendor fact comes from that vendor's own public pages as of the dates under Sources. The screenshots show the first screen of each vendor's page as it looked on Dec 4, 2026. Products change, so confirm with each vendor.
 
 ## About Forsured
 
