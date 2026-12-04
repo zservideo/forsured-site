@@ -2,7 +2,7 @@
 
 > At 30 active projects and 500 subcontractors, the hard part isn't reading one certificate. It's holding every project's requirements straight and proving who approved what.
 
-Published Nov 13, 2026 by Forsured. Buyer's guide. Source: https://forsured.ai/blog/coi-tracking-software-large-general-contractors/
+Published Nov 13, 2026, updated Dec 4, 2026 by Forsured. Buyer's guide. Source: https://forsured.ai/blog/coi-tracking-software-large-general-contractors/
 
 ![Five things large multi-project general contractors need from COI tracking software](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/hero.png)
 
@@ -37,6 +37,26 @@ This guide looks at COI tracking software from that seat. It uses the eight tool
 | illumend | By contract | Procore, listed as myCOI | AI decides | illumend follows up |
 | Certificial | Project layer | Agent network | Your team | The vendor's agent keeps it current |
 
+## What each vendor's page shows
+
+These are the first screens of the vendor pages this guide draws on, as they looked on Dec 4, 2026.
+
+![The Forsured home page, headed Catch the gap before it's a jobsite problem, with a sample project showing endorsement and umbrella gaps](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/shot-forsured.png "Forsured home page, checked Dec 4, 2026")
+
+![The Billy home page, headed The all-in-one Construction Compliance Platform, with a coverage list filtered by Active, Expired, Expiring Soon and Waived](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/shot-billy.png "Billy home page, checked Dec 4, 2026")
+
+![The PINS Advantage AI COI review page, headed AI COI Review Software That Reads Every Endorsement](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/shot-pins-advantage.png "PINS Advantage AI COI review page, checked Dec 4, 2026")
+
+![The TrustLayer plans page, with a vendor management headline and Starter (Free), Pro and Complete tiers below](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/shot-trustlayer.png "TrustLayer plans page, checked Dec 4, 2026")
+
+![The Jones pricing page, headed Simple, Scalable Pricing, with the Jones Platform and Jones Operator tiers](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/shot-jones.png "Jones pricing page, checked Dec 4, 2026")
+
+![The bcs pricing page, headed COI Tracking Software: Pricing and Plans, with Free, Self-Service and Full-Service tiers](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/shot-bcs.png "bcs pricing page, checked Dec 4, 2026")
+
+![The illumend home page, headed COI tracking software, reimagined, with a sample 91.5% compliant dashboard](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/shot-illumend.png "illumend home page, checked Dec 4, 2026")
+
+![The Certificial home page, headed The all-in-one Smart COI Platform, with a tracked companies view](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/shot-certificial.png "Certificial home page, checked Dec 4, 2026")
+
 ## What to look at closely
 
 ### Requirements per project, with exceptions
@@ -61,7 +81,7 @@ Forsured is built for requirements that change by project and owner. It reads ea
 
 ## About this guide
 
-This guide was written by the Forsured team. Forsured makes one of the tools described here. No vendor paid to be included or saw this page before it was published. Every vendor fact comes from that vendor's own public pages as of the dates under Sources. Products change, so confirm with each vendor.
+This guide was written by the Forsured team. Forsured makes one of the tools described here. No vendor paid to be included or saw this page before it was published. Every vendor fact comes from that vendor's own public pages as of the dates under Sources. The screenshots show the first screen of each vendor's page as it looked on Dec 4, 2026. Products change, so confirm with each vendor.
 
 ## About Forsured
 
