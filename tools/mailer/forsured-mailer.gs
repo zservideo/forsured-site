@@ -107,6 +107,10 @@ function previewWeeklyDigest(monday) {
 //                                       optional file attachments from Drive. asPdf exports a Slides/Docs
 //                                       file as a fresh PDF at draft time; otherwise the file is attached as is.
 // }
+//
+// Sheet refresh job (added 2026-12-05). No email; replaces a Google Sheet's first tab with a CSV:
+// { "sheetUpdate": { "spreadsheetId": "1Uud...", "csv": "rule,category,...\n..." } }
+// Used for the live do-not-contact list Upwind reads, so its link never changes.
 function processOutbox() {
   const lock = LockService.getScriptLock();
   if (!lock.tryLock(5000)) return;
@@ -120,8 +124,13 @@ function processOutbox() {
       if (!/\.json$/i.test(file.getName())) continue;
       try {
         const job = JSON.parse(file.getBlob().getDataAsString('UTF-8'));
-        const draft = makeDraft_(job);
-        file.setDescription('Draft created ' + new Date().toISOString() + ' id ' + draft.getId());
+        if (job.sheetUpdate) {
+          const rows = updateSheet_(job.sheetUpdate);
+          file.setDescription('Sheet updated ' + new Date().toISOString() + ' rows ' + rows);
+        } else {
+          const draft = makeDraft_(job);
+          file.setDescription('Draft created ' + new Date().toISOString() + ' id ' + draft.getId());
+        }
         file.moveTo(done);
       } catch (err) {
         file.setDescription('Failed ' + new Date().toISOString() + ': ' + err);
@@ -485,6 +494,20 @@ function attachments_(list) {
     const blob = a.asPdf ? file.getAs('application/pdf') : file.getBlob();
     return blob.setName(a.name || (a.asPdf ? file.getName() + '.pdf' : file.getName()));
   });
+}
+
+// Replace the first tab of a spreadsheet with CSV rows. Returns the row count written.
+function updateSheet_(u) {
+  if (!u.spreadsheetId || !u.csv) throw new Error('sheetUpdate needs spreadsheetId and csv');
+  const rows = Utilities.parseCsv(u.csv);
+  if (!rows.length) throw new Error('sheetUpdate csv is empty');
+  const width = Math.max.apply(null, rows.map((r) => r.length));
+  const data = rows.map((r) => r.concat(Array(width - r.length).fill('')));
+  const sheet = SpreadsheetApp.openById(u.spreadsheetId).getSheets()[0];
+  sheet.clearContents();
+  sheet.getRange(1, 1, data.length, width).setValues(data);
+  SpreadsheetApp.flush();
+  return data.length;
 }
 
 function subfolder_(parent, name) {

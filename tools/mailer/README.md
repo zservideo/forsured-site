@@ -93,3 +93,14 @@ new deployment instead, its URL changes: update `UNSUB_WEB_APP` at the top of th
    in the feed as sent, so nothing old goes out, and checks the feed every 30 minutes after that.
 
 Welcome emails stay on Make scenario 6806829, which works and uses few credits.
+
+**Refreshing a live Google Sheet** (added 2026-12-05): drop a JSON job with `sheetUpdate` instead of
+email fields. The script replaces the sheet's first tab with the CSV and moves the job to `Done/`
+(description `Sheet updated ... rows N`). No draft is made. Used for the live do-not-contact list
+Upwind reads (spreadsheet `1UudlvQk33-hYYLwJWqwe_6RF8eHZM4bTTLTgbO19Fu4`).
+
+```json
+{ "sheetUpdate": { "spreadsheetId": "1Uud...", "csv": "rule,category,organization,list_updated\n..." } }
+```
+
+First run after pasting asks Google for Sheets permission once (Run `processOutbox` and approve).
