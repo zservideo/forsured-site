@@ -1,0 +1,108 @@
+{
+  "slug": "ai-coi-review-accuracy",
+  "type": "evergreen",
+  "reader": "GC risk lead, compliance coordinator or project executive deciding whether to trust AI to review contractor COIs and endorsements",
+  "pillar": "/blog/how-to-check-a-contractor-coi/",
+  "questions": [
+    "Can AI accurately review COIs and endorsements against project requirements?",
+    "Where does AI COI review go wrong?",
+    "Who should make the final compliance call when AI reads a contractor COI?"
+  ],
+  "target_keywords": [
+    {
+      "kw": "AI COI review",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "endorsements",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "project requirements",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "human review",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "accuracy",
+      "vol": null,
+      "kd": null
+    }
+  ],
+  "notes": "Sprint 4 New item (P11; human-in-the-loop answer). COI basics, no vendor names; the buyer's guide best-ai-coi-tracking-software covers vendors and is linked. Sources read Dec 7, 2026: Stanford HAI 'AI on Trial' (May 23, 2024; legal AI tools hallucinated more than 17% and more than 34% of the time on 200+ preregistered queries); Stanford Law, Magesh et al., 'Hallucination-Free?' (J. Empirical Legal Stud., 2025); NAIC Model Bulletin on Use of AI Systems by Insurers (Dec 4, 2023: humans in final decisions, validation against expert review, record retention); NIST AI RMF 1.0 section 3 (accuracy paired with realistic test sets, human intervention where the system can't detect errors, accountability presupposes transparency); IRMI Dybdahl audit (9 of 10 certificates misrepresent coverage, so AI that reads only the certificate inherits the error). The thing none of the competing pages has: a task-by-task split of what AI does reliably in COI review versus where it needs a person, tied to published accuracy research rather than vendor claims, plus a one-afternoon accuracy test.",
+  "competing_sources": [
+    {
+      "url": "https://hai.stanford.edu/news/ai-trial-legal-models-hallucinate-1-out-6-or-more-benchmarking-queries",
+      "title": "AI on Trial: Legal Models Hallucinate in 1 out of 6 (or More) Benchmarking Queries (Stanford HAI, May 2024)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Legal research, not insurance documents; no guidance for COI review."
+    },
+    {
+      "url": "https://content.naic.org/sites/default/files/2023-12-4%252520Model%252520Bulletin_Adopted_0.pdf",
+      "title": "NAIC Model Bulletin: Use of AI Systems by Insurers (Dec 2023)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Written for insurers' own decisions, not a GC reviewing contractor COIs."
+    },
+    {
+      "url": "https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/",
+      "title": "NIST AI RMF 1.0, AI Risks and Trustworthiness",
+      "h2s": [
+        "Valid and Reliable",
+        "Accountable and Transparent",
+        "Explainable and Interpretable"
+      ],
+      "faqs": [],
+      "gap": "General framework; no construction or insurance document example."
+    },
+    {
+      "url": "https://www.irmi.com/articles/expert-commentary/avoiding-common-insurance-certificate-errors-in-contracting-services",
+      "title": "Avoiding Common Insurance Certificate Errors (IRMI, 2015)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Predates AI; shows why reading the certificate alone fails."
+    }
+  ],
+  "plan": {
+    "h2s": [
+      "Can AI COI review accurately check endorsements against project requirements?",
+      "What does AI COI review do well?",
+      "Where does AI COI review get endorsements wrong?",
+      "What does published research say about AI accuracy on documents like these?",
+      "Why does human review still make the final call?",
+      "How do you test AI COI review accuracy before you rely on it?"
+    ],
+    "table": "AI COI review, task by task: what AI handles and where a person still decides",
+    "internal_links": [
+      "/blog/how-to-check-a-contractor-coi/",
+      "/blog/best-ai-coi-tracking-software/",
+      "/blog/coi-tracking-software-endorsement-review/",
+      "/blog/common-contractor-coi-gaps/",
+      "/blog/completed-operations-additional-insured/",
+      "/blog/what-is-a-certificate-of-insurance/"
+    ],
+    "external_links": [
+      "https://hai.stanford.edu/news/ai-trial-legal-models-hallucinate-1-out-6-or-more-benchmarking-queries",
+      "https://law.stanford.edu/publications/hallucination-free-assessing-the-reliability-of-leading-ai-legal-research-tools",
+      "https://content.naic.org/sites/default/files/2023-12-4%252520Model%252520Bulletin_Adopted_0.pdf",
+      "https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/",
+      "https://www.irmi.com/articles/expert-commentary/avoiding-common-insurance-certificate-errors-in-contracting-services"
+    ],
+    "faqs": [
+      "Can AI read endorsements, not just the ACORD 25?",
+      "How accurate is AI at reviewing insurance documents?",
+      "Should AI make the final compliance decision on a contractor COI?",
+      "What do regulators say about human review of AI decisions?",
+      "What's the best way to test AI COI review?",
+      "Does AI COI review replace a broker or risk manager?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI against your project requirements, reads endorsements, not just the ACORD 25, flags coverage gaps, brings the broker into the fix and keeps watching after approval."
+  }
+}
