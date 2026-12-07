@@ -17,6 +17,7 @@ Key facts:
 
 ## Blog
 
+- [Can AI COI review accurately check endorsements against project requirements?](https://forsured.ai/blog/ai-coi-review-accuracy/): Can AI COI review check contractor COIs and endorsements against project requirements? What AI does well, where it goes wrong, and why human review decides. Markdown: https://forsured.ai/blog/ai-coi-review-accuracy/index.md
 - [Oracle Textura COI tracking: where contractor insurance lives in Textura Payment Management and what it checks](https://forsured.ai/blog/oracle-textura-coi-tracking/): Oracle Textura COI tracking, mapped: document requirements, expiration settings, automatic payment holds, what contractors see, and what Textura doesn't check. Markdown: https://forsured.ai/blog/oracle-textura-coi-tracking/index.md
 - [The most common contractor COI gaps on construction projects, and where to find them](https://forsured.ai/blog/common-contractor-coi-gaps/): The most common contractor COI gaps: additional insured with no endorsement, low limits, missing waivers and hidden exclusions, and what published audits found. Markdown: https://forsured.ai/blog/common-contractor-coi-gaps/index.md
 - [Contractor insurance lapse mid-project: what happens to the GC, and what to do](https://forsured.ai/blog/contractor-insurance-lapse-mid-project/): What a contractor insurance lapse mid-project means for the GC: workers' comp liability, lost general liability, free state lookups that catch it, and what to do. Markdown: https://forsured.ai/blog/contractor-insurance-lapse-mid-project/index.md
