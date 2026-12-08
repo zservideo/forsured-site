@@ -1,0 +1,91 @@
+{
+  "slug": "project-insurance-requirements",
+  "type": "evergreen",
+  "reader": "GC risk lead, compliance coordinator or project manager who runs several jobs with different owners and needs each contractor checked against the right job's insurance terms",
+  "pillar": "/blog/how-to-check-a-contractor-coi/",
+  "questions": [
+    "How do I set different insurance requirements per project and track each?",
+    "How does the owner contract flow down to contractor insurance requirements?",
+    "How do I handle waivers and exceptions to project insurance requirements?"
+  ],
+  "target_keywords": [
+    { "kw": "project insurance requirements", "vol": null, "kd": null },
+    { "kw": "owner contract", "vol": null, "kd": null },
+    { "kw": "flow-down", "vol": null, "kd": null },
+    { "kw": "waivers", "vol": null, "kd": null },
+    { "kw": "contractor COIs", "vol": null, "kd": null }
+  ],
+  "notes": "Sprint 5 New item (P12). COI basics, no vendor names, contractor wording. Sources read Dec 8, 2026: IRMI, Tim Walsh, 'Insurance Requirement Exceptions' (Aug 30, 2024: requirements downstream may differ from the owner agreement; one clear set of requirements in all contracts; GC may waive; waivers in writing and documented in the file; nonconforming insurance shouldn't limit indemnity); HUB International, 'The Alignment Gap' (Jun 24, 2026: prime contract terms flow through subcontracts; every contract has distinct risk transfer terms); Risk Management Magazine, Merriman and Knapp (May 1, 2019: incorporate the prime contract's requirements; outdated templates; anti-indemnity laws vary by state; a generic flow-down clause shouldn't substitute for listing coverages); Marsh Agency, Jim Ralston (Feb 2, 2026: limits by scope and risk, not contract value; even small projects carry significant exposure); IRMI, Rolf Neuschaefer, 'Minimum Insurance Requirements' (2003: limits evaluated case by case). The thing none of the competing pages has: a per-project requirements record that names its source clause and version, and the rule that the same contractor on two projects is checked twice, against two sets of terms, with waivers recorded per project.",
+  "competing_sources": [
+    {
+      "url": "https://www.irmi.com/articles/expert-commentary/insurance-requirement-exceptions",
+      "title": "Insurance Requirement Exceptions (IRMI, Aug 2024)",
+      "h2s": ["Risk Transfer Requirements", "Which Insurance Requirements Apply?", "What Happens If a Subcontractor Can't or Refuses To Comply", "Insurance Requirement Waivers or Exceptions on OCIPs", "Best Practices"],
+      "faqs": [],
+      "gap": "Focused on wrap-up programs; no tracking method across many projects."
+    },
+    {
+      "url": "https://www.hubinternational.com/en-us/insights/articles/construction-contract-review-and-insurance-risk-alignment/",
+      "title": "The Alignment Gap (HUB International, Jun 2026)",
+      "h2s": ["One Minute Takeaway"],
+      "faqs": [],
+      "gap": "Contract review only; nothing on checking contractor certificates per project."
+    },
+    {
+      "url": "https://www.rmmagazine.com/articles/article/2019/05/01/-Avoiding-Subcontractor-Insurance-Pitfalls-",
+      "title": "Risk Management Magazine, Merriman and Knapp (May 2019)",
+      "h2s": ["Flow-Down Requirements", "Waivers of Subrogation", "Proof of Insurance"],
+      "faqs": [],
+      "gap": "Legal drafting view; no per-project tracking workflow."
+    },
+    {
+      "url": "https://www.getbcs.com/blog/navigating-subcontractor-insurance-requirements",
+      "title": "Vendor guide to requirements and COI tracking (Oct 2025)",
+      "h2s": ["What Are Subcontractor Insurance Requirements?", "How Do Insurance Requirements Differ by Industry?", "How Do You Verify and Track Subcontractor Insurance Compliance?", "Best Practices"],
+      "faqs": ["What happens if a subcontractor's insurance expires mid-project?", "How often should subcontractor insurance be reviewed?", "How do wrap-up insurance programs (OCIP/CCIP) affect subcontractor requirements?"],
+      "gap": "Generic; no owner contract mapping, no waiver record, no same-contractor-two-projects rule."
+    },
+    {
+      "url": "https://billyforinsurance.com/resources/subcontractor-insurance-requirements-by-trade/",
+      "title": "Vendor checklist of requirements by trade (Feb 2026)",
+      "h2s": ["The Baseline", "High-Risk Trades", "Moderate-Risk Trades", "Lower-Risk Trades", "How to Implement Trade-Specific Requirements"],
+      "faqs": [],
+      "gap": "Trade only; ignores the owner contract and waivers."
+    }
+  ],
+  "plan": {
+    "h2s": [
+      "How do you set different project insurance requirements for each job?",
+      "Why doesn't one insurance template fit every project?",
+      "How does the owner contract flow down to contractor requirements?",
+      "What should change by project, by trade and by scope?",
+      "How should you handle waivers to project insurance requirements?",
+      "How do you track contractor COIs against the right project?"
+    ],
+    "table": "Project insurance requirements: what to set at each level and where it comes from",
+    "internal_links": [
+      "/blog/how-to-check-a-contractor-coi/",
+      "/blog/per-project-aggregate-coi/",
+      "/blog/common-contractor-coi-gaps/",
+      "/coi-requirements/",
+      "/blog/contractor-insurance-lapse-mid-project/",
+      "/blog/coi-tracking-spreadsheet-service-or-software/"
+    ],
+    "external_links": [
+      "https://www.irmi.com/articles/expert-commentary/insurance-requirement-exceptions",
+      "https://www.hubinternational.com/en-us/insights/articles/construction-contract-review-and-insurance-risk-alignment/",
+      "https://www.rmmagazine.com/articles/article/2019/05/01/-Avoiding-Subcontractor-Insurance-Pitfalls-",
+      "https://www.marshmma.com/us/insights/details/subcontractor-contracts.html",
+      "https://www.irmi.com/articles/expert-commentary/minimum-insurance-requirements"
+    ],
+    "faqs": [
+      "Can one contractor have different insurance requirements on two projects?",
+      "Where do project insurance requirements come from?",
+      "Should requirements depend on contract value?",
+      "Who can approve a waiver of a project requirement?",
+      "What happens to project insurance requirements when the owner contract changes?",
+      "Do wrap-up programs change contractor requirements?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI against your project requirements, reads endorsements, not just the ACORD 25, flags coverage gaps for your team to approve, brings the broker into the fix and keeps watching after approval."
+  }
+}
