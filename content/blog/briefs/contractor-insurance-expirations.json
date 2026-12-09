@@ -1,0 +1,90 @@
+{
+  "slug": "contractor-insurance-expirations",
+  "type": "evergreen",
+  "reader": "GC compliance coordinator or risk lead with many active projects who needs to know before a contractor's coverage ends, not after",
+  "pillar": "/blog/how-to-check-a-contractor-coi/",
+  "questions": [
+    "How do I monitor contractor insurance expirations across every active project?",
+    "When should I ask a contractor for a renewal certificate?",
+    "What should I do when a contractor's policy expires with no renewal on file?"
+  ],
+  "target_keywords": [
+    { "kw": "contractor insurance expirations", "vol": null, "kd": null },
+    { "kw": "renewal certificate", "vol": null, "kd": null },
+    { "kw": "active projects", "vol": null, "kd": null },
+    { "kw": "completed operations", "vol": null, "kd": null },
+    { "kw": "policy dates", "vol": null, "kd": null }
+  ],
+  "notes": "Sprint 5 New item (P13). COI basics, contractor wording, no vendor names. Sibling to contractor-insurance-lapse-mid-project (which covers cancellations and state lookups); this one covers scheduled expirations and renewals, so it links there instead of repeating it. Sources read Dec 9, 2026: Acuity, 'Best Practices for Managing Certificates of Insurance' (Feb 11, 2026: a COI reflects coverage at a point in time; track expirations and request updated documents in advance; policies renew and expire, sometimes mid-project); Risk Management Magazine, Ryan W. Shinkle, 'Ensuring Certificate Compliance' (Aug 1, 2019: certificate is a snapshot; five-year products completed operations example; GC didn't request a renewal certificate and didn't know it was exposed); CRC Group, 'Preventing Completed Operations Coverage Gaps' (Aug 18, 2026: lapse during the statute of repose; at least one policy active through the exposure period; statutes of repose 4 to 10 years by state; document everything); Journal of Light Construction, Stacey Freed (2007: remodeler tracks expirations in a spreadsheet and checks on payment day). The 30 to 60 day ask window is our recommendation, not attributed. The thing none of the competing pages has: one calendar per contractor per project that tracks each policy line's own date, plus the completed operations period after closeout, with a payment-day check tied to it.",
+  "competing_sources": [
+    {
+      "url": "https://www.acuity.com/the-focus/contractor/best-practices-to-managing-certificates-of-insurance-cois",
+      "title": "Best Practices for Managing Certificates of Insurance (Acuity, Feb 2026)",
+      "h2s": ["What a Certificate of Insurance Covers", "Why COI Management Matters for Contractors", "Common Challenges in Tracking COIs", "Best Practices for Managing COIs"],
+      "faqs": [],
+      "gap": "No cadence, no per-project view, nothing on completed operations after closeout."
+    },
+    {
+      "url": "https://www.rmmagazine.com/articles/article/2019/08/01/-Ensuring-Certificate-Compliance-",
+      "title": "Ensuring Certificate Compliance (Risk Management Magazine, Aug 2019)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Makes the case, no step-by-step monitoring method."
+    },
+    {
+      "url": "https://www.crcgroup.com/Tools-Intel/Specialty-Tools-Intel/preventing-completed-operations-coverage-gaps-common-mistakes-solutions",
+      "title": "Preventing Completed Operations Coverage Gaps (CRC Group, Aug 2026)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Written for agents; no GC tracking workflow."
+    },
+    {
+      "url": "https://www.getbcs.com/blog/what-happens-when-a-vendors-insurance-expires-a-risk-managers-guide",
+      "title": "Vendor guide to expired vendor insurance (May 2026)",
+      "h2s": ["Expired Certificate vs. Expired policy", "What to Do When You Discover a Vendor Insurance Lapse", "Common Mistakes in Vendor Insurance Lapse Management"],
+      "faqs": ["Can a vendor work while their certificate of insurance is being renewed?", "What should I do if a vendor has been working with an expired certificate for weeks?", "How do you prevent vendor insurance from expiring unnoticed?"],
+      "gap": "Property-vendor framing; nothing on many projects or completed operations after closeout."
+    },
+    {
+      "url": "https://billyforinsurance.com/resources/certificate-of-insurance-tracking-guide/",
+      "title": "Vendor COI tracking guide (Oct 2026)",
+      "h2s": ["What is COI tracking?", "Why manual COI tracking fails", "How to choose COI tracking software"],
+      "faqs": ["How often should COIs be collected?", "Can I track COIs in Excel?"],
+      "gap": "Product pitch; no per-line, per-project calendar."
+    }
+  ],
+  "plan": {
+    "h2s": [
+      "How do you monitor contractor insurance expirations across every active project?",
+      "Why won't the certificate in your file tell you when policy dates change?",
+      "What should an expiration calendar for active projects track?",
+      "When should you ask for a renewal certificate?",
+      "Why does completed operations coverage need watching after the job ends?",
+      "What should you do when policy dates pass with no renewal?"
+    ],
+    "table": "Contractor insurance expirations: what to watch on each policy line, and when to act",
+    "internal_links": [
+      "/blog/how-to-check-a-contractor-coi/",
+      "/blog/contractor-insurance-lapse-mid-project/",
+      "/blog/project-insurance-requirements/",
+      "/blog/completed-operations-additional-insured/",
+      "/blog/notice-of-cancellation-coi/",
+      "/blog/coi-tracking-spreadsheet-service-or-software/"
+    ],
+    "external_links": [
+      "https://www.acuity.com/the-focus/contractor/best-practices-to-managing-certificates-of-insurance-cois",
+      "https://www.rmmagazine.com/articles/article/2019/08/01/-Ensuring-Certificate-Compliance-",
+      "https://www.crcgroup.com/Tools-Intel/Specialty-Tools-Intel/preventing-completed-operations-coverage-gaps-common-mistakes-solutions",
+      "https://www.jlconline.com/remodeling/keep-record-of-subcontractors-insurance/"
+    ],
+    "faqs": [
+      "How far ahead should I ask for a renewal certificate?",
+      "Do all of a contractor's policies expire on the same date?",
+      "Can a contractor keep working while a renewal certificate is on the way?",
+      "Does an expired certificate mean the contractor is uninsured?",
+      "How long after a project ends should I track a contractor's insurance?",
+      "Can I track contractor insurance expirations in a spreadsheet?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI against your project requirements, reads endorsements, not just the ACORD 25, flags coverage gaps for your team to approve, brings the broker into the fix and keeps watching after approval."
+  }
+}
