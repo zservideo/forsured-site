@@ -1,0 +1,97 @@
+{
+  "slug": "cmic-coi-tracking",
+  "type": "evergreen",
+  "reader": "GC controller, AP lead, compliance manager or risk lead who runs CMiC and wants to know where contractor insurance lives in it and what it does and doesn't check",
+  "pillar": "/blog/how-to-check-a-contractor-coi/",
+  "questions": [
+    "Can CMiC track certificates of insurance?",
+    "How do CMiC compliance codes hold payments for expired insurance?",
+    "Does CMiC check what a contractor COI says?"
+  ],
+  "target_keywords": [
+    {
+      "kw": "CMiC COI tracking",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "compliance codes",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "compliance hold",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "Date Sensitive",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "coverage end date",
+      "vol": null,
+      "kd": null
+    }
+  ],
+  "notes": "Thursday 'What's in your stack' post #4 (CMiC). Category Tech stack. Every CMiC claim comes from CMiC's own pages, checked Dec 10, 2026 (docs show Knowledge Base R12, Patch 22; no page dates): AP Vendor Compliance Setup (system-level compliance codes; Date Sensitive and Default Compliant flags; assignment levels master, vendor class, vendor, vendor by company, job, lower level overrides; fields Insurance Company, Certificate #, Certificate Location, Amount, Coverage Start and End Date, Compliant; Compliance Hold (C) assigned at voucher posting; vendor lapse means vouchers can't be created and checks can't be printed; nightly backend utility; coverage end date used to warn the user), SC Control File (Joint Check compliance code; Advance Payment Compliance validates before RFP posting), Enter Subcontract/Change Order (codes only affect paying vouchers in AP; compliance status screen, documents for reference; CSV import of insurance compliance records), Subcontractor Prequalification (Insurance tab: broker name, GL expiration date; Attachments via self-service), CMiC Field Subcontracts (compliance grid; reference details don't affect compliance), CMiC article on insurance certificates (Dec 16, 2025; reminders claim attributed as the article's), pricing page (quote form, no prices). Names no COI vendors and no GC's stack. The thing none of the competing pages has: the override order of compliance code levels, exactly when the hold lands (voucher posting, nightly recheck), and the single Amount field, which means limits by line and endorsements are not modeled.",
+  "competing_sources": [
+    {
+      "url": "https://docs.cmicglobal.com/portal/Content/E_Reference_Material/AP_-_Accounts_Payable/Reference/Setup/Vendor_Compliance_Setup.htm",
+      "title": "Accounts Payable - Vendor Compliance Setup (CMiC docs)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Setup mechanics only; no view of what a compliance code proves about coverage."
+    },
+    {
+      "url": "https://cmicglobal.com/resources/article/Everything-You-Want-to-Know-About-Insurance-Certificates-and%20Risk-Transfer-Requirements-for-Subcontractors",
+      "title": "Everything You Want to Know About Insurance Certificates and Risk Transfer Requirements (CMiC, Dec 2025)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "General practice article; doesn't map practice to CMiC screens."
+    },
+    {
+      "url": "https://billyforinsurance.com/resources/viewpoint-vista-compliance-tracking/",
+      "title": "Vendor guide to ERP compliance tracking (2026)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Covers a different ERP; competitor page, read for structure only."
+    }
+  ],
+  "plan": {
+    "h2s": [
+      "Can CMiC track certificates of insurance?",
+      "How do CMiC compliance codes work?",
+      "What insurance details does CMiC store, and where is the coverage end date?",
+      "What happens when a Date Sensitive code expires, and what is a compliance hold?",
+      "Where do prequalification and contractor uploads fit in CMiC COI tracking?",
+      "What doesn't CMiC check on a contractor COI?"
+    ],
+    "table": "CMiC COI tracking, setting by setting: what each one does and where it lives",
+    "internal_links": [
+      "/blog/procore-coi-tracking/",
+      "/blog/autodesk-construction-cloud-coi-tracking/",
+      "/blog/oracle-textura-coi-tracking/",
+      "/blog/how-to-check-a-contractor-coi/",
+      "/blog/contractor-insurance-expirations/",
+      "/blog/project-insurance-requirements/"
+    ],
+    "external_links": [
+      "https://docs.cmicglobal.com/portal/Content/E_Reference_Material/AP_-_Accounts_Payable/Reference/Setup/Vendor_Compliance_Setup.htm",
+      "https://docs.cmicglobal.com/portal/Content/E_Reference_Material/SC_-_Subcontract_Management/Reference/Setup/SC_Control.htm",
+      "https://docs.cmicglobal.com/portal/Content/E_Reference_Material/SC_-_Subcontract_Management/Reference/Contracts/Enter_SC_CO.htm",
+      "https://docs.cmicglobal.com/portal/Content/E_Reference_Material/PRQ_-_Subcontractor_Prequalification/Reference/Subcontract_Preq/Subcontractor_Prequal_Screen.htm",
+      "https://docs.cmicglobal.com/portal/Content/E_Reference_Material/CMiC_Field/Reference/Budget___Cost_Management/Subcontracts.htm"
+    ],
+    "faqs": [
+      "Does CMiC read the limits or endorsements on a COI?",
+      "Can CMiC warn before a certificate expires?",
+      "Can compliance codes differ by job?",
+      "Can I import insurance records into CMiC?",
+      "Can someone override a compliance hold?",
+      "How much does CMiC cost?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI against your project requirements, reads endorsements, not just the ACORD 25, flags coverage gaps for your team to approve, brings the broker into the fix and keeps watching after approval."
+  }
+}

@@ -17,6 +17,7 @@ Key facts:
 
 ## Blog
 
+- [CMiC COI tracking: where contractor insurance lives in CMiC and what it checks](https://forsured.ai/blog/cmic-coi-tracking/): CMiC COI tracking, mapped: compliance codes, the insurance fields CMiC stores, Date Sensitive holds on vouchers and checks, and what CMiC doesn't check. Markdown: https://forsured.ai/blog/cmic-coi-tracking/index.md
 - [How to monitor contractor insurance expirations across every active project](https://forsured.ai/blog/contractor-insurance-expirations/): How to monitor contractor insurance expirations across every active project: track each policy date, ask for renewals early and keep watching after closeout. Markdown: https://forsured.ai/blog/contractor-insurance-expirations/index.md
 - [How to set project insurance requirements for each job and track every contractor against them](https://forsured.ai/blog/project-insurance-requirements/): How to set project insurance requirements for each job from the owner contract, adjust by trade and scope, record waivers, and track contractor COIs per project. Markdown: https://forsured.ai/blog/project-insurance-requirements/index.md
 - [Can AI COI review accurately check endorsements against project requirements?](https://forsured.ai/blog/ai-coi-review-accuracy/): Can AI COI review check contractor COIs and endorsements against project requirements? What AI does well, where it goes wrong, and why human review decides. Markdown: https://forsured.ai/blog/ai-coi-review-accuracy/index.md
