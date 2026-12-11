@@ -39,7 +39,7 @@ Pull five real certificates from your files, remove personal details, and bring 
 
 5. Who makes the final call on each result: the AI, your reviewers or my team?
 6. When my team overrules a result, where is that recorded and who can see it?
-7. Can one project carry different requirements from another, with exceptions?
+7. Can one project carry different requirements from another, such as additions or alterations to our standard subcontract agreement?
 
 ### Fixing the gap
 
@@ -80,7 +80,7 @@ This guide was written by the Forsured team. Forsured makes COI tracking softwar
 
 Forsured is construction insurance compliance software for general contractors and the brokers who insure their trade contractors. You set each project's insurance requirements once. Forsured reads every contractor COI and endorsement against them, flags each gap with the reason, and keeps checking through renewals until the job is done.
 
-- Project requirements with exceptions, not one template for every job
+- Each project's own requirements, including additions or alterations to your standard subcontract, not one template for every job
 - Endorsement review (additional insured, waiver of subrogation, primary and noncontributory), not just the certificate
 - A shared workspace where the contractor's broker sees exactly what's missing
 - A person on your team approves every result, with a full review history

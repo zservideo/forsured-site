@@ -65,7 +65,7 @@ Most COI tracking software was built for one side of that. This guide compares t
 | [Billy](#billy) | Yes, construction only | No | Endorsement checks | Starting price |
 | [Certificial](#certificial) | Project layer | Supplier programs | Endorsement details | Yes |
 | [TrustLayer](#trustlayer) | Yes | Yes, many industries | Endorsement language | Free tier only |
-| [Forsured](#forsured) | Yes, with exceptions | No | Endorsements against each project | Quote |
+| [Forsured](#forsured) | Yes, project by project | No | Endorsements against each project | Quote |
 | PINS Advantage | Yes | No | Endorsement wording | Yes |
 | illumend | By contract | Not stated | AI reads every endorsement | Quote |
 

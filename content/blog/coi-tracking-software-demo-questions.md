@@ -64,7 +64,7 @@ Pull five real certificates from your files, remove personal details, and bring 
 
 5. Who makes the final call on each result: the AI, your reviewers or my team?
 6. When my team overrules a result, where is that recorded and who can see it?
-7. Can one project carry different requirements from another, with exceptions?
+7. Can one project carry different requirements from another, such as additions or alterations to our standard subcontract agreement?
 
 ### Fixing the gap
 
