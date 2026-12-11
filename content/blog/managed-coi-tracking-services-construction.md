@@ -59,22 +59,6 @@ If you're still deciding between the three, start with our COI Journal report on
 | Forsured | No managed service. Software your team runs, with the broker in a shared workspace | Quote |
 | PINS Advantage | No managed service. Software your team runs | From about $300 a month |
 
-## What each vendor's page shows
-
-These are the first screens of the vendor pages this guide draws on, as they looked on Dec 11, 2026.
-
-![The Forsured home page, headed Catch the gap before it's a jobsite problem, with a sample project showing endorsement and umbrella gaps](https://forsured.ai/blog/managed-coi-tracking-services-construction/shot-forsured.png "Forsured home page, checked Dec 11, 2026")
-
-![The Billy FAQ page, headed Billy FAQ: construction risk transfer, from prequalification to closeout](https://forsured.ai/blog/managed-coi-tracking-services-construction/shot-billy.png "Billy FAQ page, checked Dec 11, 2026")
-
-![The bcs pricing page, headed COI Tracking Software: Pricing and Plans, with Free, Self-Service and Full-Service tiers](https://forsured.ai/blog/managed-coi-tracking-services-construction/shot-bcs.png "bcs pricing page, checked Dec 11, 2026")
-
-![The Jones pricing page, headed Simple, Scalable Pricing, with the Jones Platform and Jones Operator tiers](https://forsured.ai/blog/managed-coi-tracking-services-construction/shot-jones.png "Jones pricing page, checked Dec 11, 2026")
-
-![The TrustLayer plans page, with a vendor management headline and Starter (Free), Pro and Complete tiers below](https://forsured.ai/blog/managed-coi-tracking-services-construction/shot-trustlayer.png "TrustLayer plans page, checked Dec 11, 2026")
-
-![The PINS Advantage pricing page, headed Pricing for COI Tracking Software, with a form that asks how many COIs you track](https://forsured.ai/blog/managed-coi-tracking-services-construction/shot-pins-advantage.png "PINS Advantage pricing page, checked Dec 11, 2026")
-
 ## What a service does and doesn't take off your plate
 
 **It takes:** reading certificates and endorsements, sending deficiency notices, chasing vendors and brokers, and renewal follow-up.
@@ -100,6 +84,22 @@ These are the first screens of the vendor pages this guide draws on, as they loo
 ::video nQtgE0uRkPI
 
 That's the case Forsured is built for: a person on your team approves or waives every result, and the broker fixes the gap in the same workspace. If you want the review done for you, a managed service is the better fit.
+
+## What each vendor's page shows
+
+These are the first screens of the vendor pages this guide draws on, as they looked on Dec 11, 2026.
+
+![The Forsured home page, headed Catch the gap before it's a jobsite problem, with a sample project showing endorsement and umbrella gaps](shot-forsured.png "Forsured home page, checked Dec 11, 2026")
+
+![The Billy FAQ page, headed Billy FAQ: construction risk transfer, from prequalification to closeout](shot-billy.png "Billy FAQ page, checked Dec 11, 2026")
+
+![The bcs pricing page, headed COI Tracking Software: Pricing and Plans, with Free, Self-Service and Full-Service tiers](shot-bcs.png "bcs pricing page, checked Dec 11, 2026")
+
+![The Jones pricing page, headed Simple, Scalable Pricing, with the Jones Platform and Jones Operator tiers](shot-jones.png "Jones pricing page, checked Dec 11, 2026")
+
+![The TrustLayer plans page, with a vendor management headline and Starter (Free), Pro and Complete tiers below](shot-trustlayer.png "TrustLayer plans page, checked Dec 11, 2026")
+
+![The PINS Advantage pricing page, headed Pricing for COI Tracking Software, with a form that asks how many COIs you track](shot-pins-advantage.png "PINS Advantage pricing page, checked Dec 11, 2026")
 
 ## About this guide
 

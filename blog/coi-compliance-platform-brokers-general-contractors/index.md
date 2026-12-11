@@ -41,37 +41,25 @@ Each COI compliance platform below gives insurance brokers a different kind of b
 
 Forsured is built for general contractors, with insurance brokers working in the same workflow. Its homepage describes a shared general contractor and broker resolution workflow: the general contractor sends the gap to the broker, and the broker sees the requirement, the document and the project, so the fix comes back right. For brokers, the homepage lists seeing the project requirements for each project and why a submission needs attention. Forsured is onboarding a limited number of general contractors and broker partners at a time, and it doesn't publish a broker resale program.
 
-![The Forsured homepage, showing a sample contractor checked against project requirements with two gaps flagged and the broker fixing both](https://forsured.ai/blog/coi-compliance-platform-brokers-general-contractors/shot-forsured.png "forsured.ai homepage, checked Nov 25, 2026")
-
 ### TrustLayer: best for agencies that want to resell a platform and offer review services
 
 [TrustLayer](https://trustlayer.io/brokers) runs a partner program for agencies. Its brokers page says partners can earn revenue by reselling the software and offering review services, lists a partner portal, a channel account manager and referral opportunities, and says any agency that specializes in property and casualty insurance can join. On the project side, TrustLayer says subcontractors upload certificates directly, all parties can review them in the platform, and it [doesn't approve a certificate](https://www.trustlayer.io/resources/7-ways-trustlayer-adds-value-to-your-brokers) without input from the broker and their client. The page doesn't publish partner terms.
-
-![The TrustLayer page for brokers and partners](https://forsured.ai/blog/coi-compliance-platform-brokers-general-contractors/shot-trustlayer.png "TrustLayer brokers and partners page, checked Nov 25, 2026")
 
 ### illumend: best for referring clients who want AI to make the call
 
 [illumend](https://www.illumend.ai/insurance-broker-partner), from myCOI, runs a referral program for insurance brokers. Its broker page offers a co-branded referral page, talking points and a referral-only client discount, and says clients run the tracking themselves, "not by you." Its homepage says its AI reads the documents and makes the compliance decision, with a reviewer stepping in on items it can't resolve. The page doesn't describe broker access to a client's account or the client's project requirements.
 
-![The illumend page for insurance brokers](https://forsured.ai/blog/coi-compliance-platform-brokers-general-contractors/shot-illumend.png "illumend broker partner page, checked Nov 25, 2026")
-
 ### Billy: best for an agency-branded tool for construction clients
 
 [Billy](https://billyforinsurance.com/insurancepartners/) offers insurance brokers and carriers agency-branded COI tracking software for construction clients, and says agencies can create revenue through compliance review services. Its product features include certificate deficiency highlights and non-compliant notes. The page doesn't describe broker access or partner terms. On a project, Billy's FAQ says vendors and their brokers upload through a secure link with no account.
-
-![The Billy page for brokers and carriers](https://forsured.ai/blog/coi-compliance-platform-brokers-general-contractors/shot-billy.png "Billy brokers and carriers page, checked Nov 25, 2026")
 
 ### Certificial: best for brokers who issue on a network
 
 [Certificial](https://www.certificial.com/agent-assist) works from the issuing side. Its Agent Assist program lets agencies help clients track their own vendors' certificates and says agents can earn additional revenue from it. Agencies that join its network issue certificates that stay current for the holder, and its agents page says the network is free for agents, brokers and carriers. It fits brokers who want their own certificates to arrive right, more than collaboration inside a general contractor's project.
 
-![The Certificial Agent Assist program page](https://forsured.ai/blog/coi-compliance-platform-brokers-general-contractors/shot-certificial.png "Certificial Agent Assist page, checked Nov 25, 2026")
-
 ### Jones: best for owners and property managers who coordinate with vendors' agents
 
 [Jones](https://getjones.com/llms.txt) lists insurance brokers and consultants as an audience and describes a vendor and broker engagement hub that coordinates directly with vendors and insurance agents to resolve missing documents. The same file says it's typically billed per tenant or vendor record per property, so it fits brokers whose clients own or manage buildings as well as build them.
-
-![The Jones homepage, headed Insurance Compliance For The Built World](https://forsured.ai/blog/coi-compliance-platform-brokers-general-contractors/shot-jones.png "getjones.com homepage, checked Nov 25, 2026")
 
 For how these and other tools compare from the general contractor's side, see our [alternatives to myCOI, TrustLayer and Jones](/blog/alternatives-to-mycoi-trustlayer-jones/).
 
@@ -104,6 +92,22 @@ Insurance brokers should choose a COI compliance platform by asking five questio
 General contractors picking a tool for their own team can use our [COI tracking software checklist](/blog/coi-tracking-software-checklist/), and the full field is in the [best COI tracking software for construction](/blog/best-coi-tracking-software-construction/).
 
 Forsured checks every contractor COI against your project requirements, flags coverage gaps, brings the broker into the fix in a shared workflow where they see the requirement, the document and the project, and keeps watching after approval.
+
+## What does each vendor's page show?
+
+These are the first screens of the vendor pages this guide draws on, as they looked on the dates in each caption.
+
+![The Forsured homepage, showing a sample contractor checked against project requirements with two gaps flagged and the broker fixing both](https://forsured.ai/blog/coi-compliance-platform-brokers-general-contractors/shot-forsured.png "forsured.ai homepage, checked Nov 25, 2026")
+
+![The TrustLayer page for brokers and partners](https://forsured.ai/blog/coi-compliance-platform-brokers-general-contractors/shot-trustlayer.png "TrustLayer brokers and partners page, checked Nov 25, 2026")
+
+![The illumend page for insurance brokers](https://forsured.ai/blog/coi-compliance-platform-brokers-general-contractors/shot-illumend.png "illumend broker partner page, checked Nov 25, 2026")
+
+![The Billy page for brokers and carriers](https://forsured.ai/blog/coi-compliance-platform-brokers-general-contractors/shot-billy.png "Billy brokers and carriers page, checked Nov 25, 2026")
+
+![The Certificial Agent Assist program page](https://forsured.ai/blog/coi-compliance-platform-brokers-general-contractors/shot-certificial.png "Certificial Agent Assist page, checked Nov 25, 2026")
+
+![The Jones homepage, headed Insurance Compliance For The Built World](https://forsured.ai/blog/coi-compliance-platform-brokers-general-contractors/shot-jones.png "getjones.com homepage, checked Nov 25, 2026")
 
 ### About this guide
 

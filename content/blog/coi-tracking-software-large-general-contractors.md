@@ -70,26 +70,6 @@ This guide looks at COI tracking software from that seat. It uses the eight tool
 | illumend | By contract | Procore, listed as myCOI | AI decides | illumend follows up |
 | Certificial | Project layer | Agent network | Your team | The vendor's agent keeps it current |
 
-## What each vendor's page shows
-
-These are the first screens of the vendor pages this guide draws on, as they looked on Dec 4, 2026.
-
-![The Forsured home page, headed Catch the gap before it's a jobsite problem, with a sample project showing endorsement and umbrella gaps](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/shot-forsured.png "Forsured home page, checked Dec 4, 2026")
-
-![The Billy home page, headed The all-in-one Construction Compliance Platform, with a coverage list filtered by Active, Expired, Expiring Soon and Waived](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/shot-billy.png "Billy home page, checked Dec 4, 2026")
-
-![The PINS Advantage AI COI review page, headed AI COI Review Software That Reads Every Endorsement](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/shot-pins-advantage.png "PINS Advantage AI COI review page, checked Dec 4, 2026")
-
-![The TrustLayer plans page, with a vendor management headline and Starter (Free), Pro and Complete tiers below](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/shot-trustlayer.png "TrustLayer plans page, checked Dec 4, 2026")
-
-![The Jones pricing page, headed Simple, Scalable Pricing, with the Jones Platform and Jones Operator tiers](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/shot-jones.png "Jones pricing page, checked Dec 4, 2026")
-
-![The bcs pricing page, headed COI Tracking Software: Pricing and Plans, with Free, Self-Service and Full-Service tiers](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/shot-bcs.png "bcs pricing page, checked Dec 4, 2026")
-
-![The illumend home page, headed COI tracking software, reimagined, with a sample 91.5% compliant dashboard](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/shot-illumend.png "illumend home page, checked Dec 4, 2026")
-
-![The Certificial home page, headed The all-in-one Smart COI Platform, with a tracked companies view](https://forsured.ai/blog/coi-tracking-software-large-general-contractors/shot-certificial.png "Certificial home page, checked Dec 4, 2026")
-
 ## What to look at closely
 
 ### Requirements per project, with exceptions
@@ -111,6 +91,26 @@ Every tool keeps history. The question is whether it shows the requirement, the 
 ## Where Forsured fits
 
 Forsured is built for requirements that change by project and owner. It reads each certificate and endorsement against that project's requirements, puts the broker in a shared workspace with the gap and the requirement, and records the person who approved or waived each result. It's newer than the others here: onboarding is by waitlist, the Procore integration is for early access customers, and there's no managed review service.
+
+## What each vendor's page shows
+
+These are the first screens of the vendor pages this guide draws on, as they looked on Dec 4, 2026.
+
+![The Forsured home page, headed Catch the gap before it's a jobsite problem, with a sample project showing endorsement and umbrella gaps](shot-forsured.png "Forsured home page, checked Dec 4, 2026")
+
+![The Billy home page, headed The all-in-one Construction Compliance Platform, with a coverage list filtered by Active, Expired, Expiring Soon and Waived](shot-billy.png "Billy home page, checked Dec 4, 2026")
+
+![The PINS Advantage AI COI review page, headed AI COI Review Software That Reads Every Endorsement](shot-pins-advantage.png "PINS Advantage AI COI review page, checked Dec 4, 2026")
+
+![The TrustLayer plans page, with a vendor management headline and Starter (Free), Pro and Complete tiers below](shot-trustlayer.png "TrustLayer plans page, checked Dec 4, 2026")
+
+![The Jones pricing page, headed Simple, Scalable Pricing, with the Jones Platform and Jones Operator tiers](shot-jones.png "Jones pricing page, checked Dec 4, 2026")
+
+![The bcs pricing page, headed COI Tracking Software: Pricing and Plans, with Free, Self-Service and Full-Service tiers](shot-bcs.png "bcs pricing page, checked Dec 4, 2026")
+
+![The illumend home page, headed COI tracking software, reimagined, with a sample 91.5% compliant dashboard](shot-illumend.png "illumend home page, checked Dec 4, 2026")
+
+![The Certificial home page, headed The all-in-one Smart COI Platform, with a tracked companies view](shot-certificial.png "Certificial home page, checked Dec 4, 2026")
 
 ## About this guide
 
