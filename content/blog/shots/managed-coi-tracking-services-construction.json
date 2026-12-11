@@ -1,0 +1,30 @@
+{
+  "slug": "managed-coi-tracking-services-construction",
+  "note": "Vendor page screenshots (Warren R2). This post predates the AEO gate and has no brief yet; when it gets one, move this list into the brief and delete this file.",
+  "screenshots": [
+    {
+      "file": "shot-forsured.png",
+      "url": "https://forsured.ai/"
+    },
+    {
+      "file": "shot-billy.png",
+      "url": "https://billyforinsurance.com/resources/faq/"
+    },
+    {
+      "file": "shot-bcs.png",
+      "url": "https://www.getbcs.com/pricing-and-plans"
+    },
+    {
+      "file": "shot-jones.png",
+      "url": "https://getjones.com/pricing/"
+    },
+    {
+      "file": "shot-trustlayer.png",
+      "url": "https://www.trustlayer.io/plans"
+    },
+    {
+      "file": "shot-pins-advantage.png",
+      "url": "https://www.pinsadvantage.com/pricing"
+    }
+  ]
+}

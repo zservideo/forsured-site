@@ -99,13 +99,9 @@ Each group of tools fits a different part of the job. Here's what each vendor's 
 
 Your agency management system is where the corrected certificate gets issued. [Applied Systems](https://help.appliedsystems.com/Help/CSR24/en-US/Issue_Certificate.htm) describes issuing certificates to holders from Applied Epic, and Applied CSR24 lets you issue a certificate for a single holder from a template, add holder-specific endorsements, resend earlier certificates and email up to three recipients. Agencies on Applied Epic can import attachments into CSR24, which is how an endorsement travels with the certificate.
 
-![The Applied CSR24 help page on issuing a certificate for a single holder](https://forsured.ai/blog/coi-deficiency-notice-tools-brokers/shot-applied.png "Applied CSR24 help page, checked Nov 24, 2026")
-
 ### Vertafore AgencyOne Certificates: best for certificates from live agency data {#vertafore}
 
 [Vertafore](https://www.vertafore.com/resources/press-releases/vertafore-unveils-integrated-certificates-solution-remove-service) announced on Apr 16, 2026 that its Certificates tool in AgencyOne uses real-time data from the agency management system, and that clients can generate and get certificates on their own through InsurLink. They say it's available to AgencyOne customers with AMS360 and InsurLink, with Sagitta coming later in 2026.
-
-![The Vertafore press release announcing the Certificates tool in AgencyOne](https://forsured.ai/blog/coi-deficiency-notice-tools-brokers/shot-vertafore.png "Vertafore press release, checked Nov 24, 2026")
 
 ### Certificial: best for certificates that stay current {#certificial}
 
@@ -113,13 +109,9 @@ Your agency management system is where the corrected certificate gets issued. [A
 
 The Big I, the independent agents' trade association, has [cautioned agents](https://www.independentagent.com/vu_resource/beware-certifical-cbre-and-other-third-party-requests-for-proof-of-insurance/) about third-party requests that ask for policy data in place of a certificate. Read what any network asks you to share before you join.
 
-![The Certificial page for agents and brokers](https://forsured.ai/blog/coi-deficiency-notice-tools-brokers/shot-certificial.png "Certificial agents and brokers page, checked Nov 24, 2026")
-
 ### ReSource Pro Certs Center: best for handing off certificate volume {#resource-pro}
 
 [ReSource Pro](https://lp.resourcepro.com/certificates-of-insurance-outsourcing) offers Certs Center, an outsourced certificate service for agencies, on a pay-per-use model based on volume. They say it standardizes the workflow and quote on-demand turnaround of one to two hours. It takes the issuing off your desk. Deciding whether a client needs a new endorsement stays with you.
-
-![The ReSource Pro page for its outsourced certificate of insurance services for agencies](https://forsured.ai/blog/coi-deficiency-notice-tools-brokers/shot-resource-pro.png "ReSource Pro Certs Center page, checked Nov 24, 2026")
 
 ### The general contractor's own tool: best for sending the fix where it counts {#gc-tools}
 
@@ -128,12 +120,6 @@ The notice usually comes from the general contractor's compliance tool, and how 
 - **Forsured** puts the deficiency in a shared workspace where the broker sees the requirement, the document and the project, and a person on the GC's team approves or waives each result.
 - **Billy** sends a request email, and its [FAQ](https://billyforinsurance.com/resources/faq/) says vendors and their brokers upload through a secure link with no account. It tells a vendor to send the deficiency list to the broker, who "can usually issue a corrected certificate the same day."
 - **TrustLayer** lets subcontractors upload directly, sends expiration notices and follow-ups to subs and their brokers, and says it [doesn't approve a certificate](https://www.trustlayer.io/resources/7-ways-trustlayer-adds-value-to-your-brokers) without input from the broker and their client.
-
-![The Forsured homepage, showing a sample contractor checked against project requirements with two gaps flagged](https://forsured.ai/blog/coi-deficiency-notice-tools-brokers/shot-forsured.png "forsured.ai homepage, checked Nov 24, 2026")
-
-![The Billy FAQ page](https://forsured.ai/blog/coi-deficiency-notice-tools-brokers/shot-billy.png "Billy FAQ page, checked Nov 24, 2026")
-
-![The TrustLayer article on how it works with brokers](https://forsured.ai/blog/coi-deficiency-notice-tools-brokers/shot-trustlayer.png "TrustLayer broker article, checked Nov 24, 2026")
 
 ## How do the tools compare?
 
@@ -163,6 +149,24 @@ Set up your COI deficiency workflow so that every notice gets sorted, answered o
 When you're ready to compare the tools general contractors use, start with the [best COI tracking software for construction](/blog/best-coi-tracking-software-construction/).
 
 Forsured checks every contractor COI against the project's requirements, flags coverage gaps, and brings the broker into the fix in a shared workspace where they see the requirement, the document and the project, with a person on the general contractor's team approving each result.
+
+## What does each vendor's page show?
+
+These are the first screens of the vendor pages this guide draws on, as they looked on the dates in each caption.
+
+![The Applied CSR24 help page on issuing a certificate for a single holder](shot-applied.png "Applied CSR24 help page, checked Nov 24, 2026")
+
+![The Vertafore press release announcing the Certificates tool in AgencyOne](shot-vertafore.png "Vertafore press release, checked Nov 24, 2026")
+
+![The Certificial page for agents and brokers](shot-certificial.png "Certificial agents and brokers page, checked Nov 24, 2026")
+
+![The ReSource Pro page for its outsourced certificate of insurance services for agencies](shot-resource-pro.png "ReSource Pro Certs Center page, checked Nov 24, 2026")
+
+![The Forsured homepage, showing a sample contractor checked against project requirements with two gaps flagged](shot-forsured.png "forsured.ai homepage, checked Nov 24, 2026")
+
+![The Billy FAQ page](shot-billy.png "Billy FAQ page, checked Nov 24, 2026")
+
+![The TrustLayer article on how it works with brokers](shot-trustlayer.png "TrustLayer broker article, checked Nov 24, 2026")
 
 ### About this guide
 

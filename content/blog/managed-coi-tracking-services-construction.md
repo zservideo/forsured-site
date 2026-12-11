@@ -6,6 +6,7 @@
   "description": "Outsourced COI tracking for construction compared: which vendors put their own reviewers on your certificates, what the service covers and published minimums.",
   "dek": "If nobody on your team has time to read endorsements and chase brokers, you can pay someone to. Here's who offers that, what it includes, and what you give up.",
   "date": "2026-11-13T06:20:00-05:00",
+  "updated": "2026-12-11T07:00:00-05:00",
   "category": "Buyer's guide",
   "hero": {
     "type": "list",
@@ -84,6 +85,22 @@ If you're still deciding between the three, start with our COI Journal report on
 
 That's the case Forsured is built for: a person on your team approves or waives every result, and the broker fixes the gap in the same workspace. If you want the review done for you, a managed service is the better fit.
 
+## What each vendor's page shows
+
+These are the first screens of the vendor pages this guide draws on, as they looked on Dec 11, 2026.
+
+![The TrustLayer plans page, with a vendor management headline and Starter (Free), Pro and Complete tiers below](shot-trustlayer.png "TrustLayer plans page, checked Dec 11, 2026")
+
+![The bcs pricing page, headed COI Tracking Software: Pricing and Plans, with Free, Self-Service and Full-Service tiers](shot-bcs.png "bcs pricing page, checked Dec 11, 2026")
+
+![The Jones pricing page, headed Simple, Scalable Pricing, with the Jones Platform and Jones Operator tiers](shot-jones.png "Jones pricing page, checked Dec 11, 2026")
+
+![The PINS Advantage pricing page, headed Pricing for COI Tracking Software, with a form that asks how many COIs you track](shot-pins-advantage.png "PINS Advantage pricing page, checked Dec 11, 2026")
+
+![The Billy FAQ page, headed Billy FAQ: construction risk transfer, from prequalification to closeout](shot-billy.png "Billy FAQ page, checked Dec 11, 2026")
+
+![The Forsured home page, headed Catch the gap before it's a jobsite problem, with a sample project showing endorsement and umbrella gaps](shot-forsured.png "Forsured home page, checked Dec 11, 2026")
+
 ## About this guide
 
-This guide was written by the Forsured team. Forsured makes one of the tools described here and does not offer a managed service. No vendor paid to be included or saw this page before it was published. Every vendor fact comes from that vendor's own public pages as of the dates under Sources. Services change, so confirm with each vendor.
+This guide was written by the Forsured team. Forsured makes one of the tools described here and does not offer a managed service. No vendor paid to be included or saw this page before it was published. Every vendor fact comes from that vendor's own public pages as of the dates under Sources. The screenshots show the first screen of each vendor's page as it looked on Dec 11, 2026. Services change, so confirm with each vendor.
