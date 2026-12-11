@@ -6,6 +6,7 @@ COI Journal (https://coijournal.com) is the editorial site published by Forsured
 
 ## White papers
 
+- [R-43: Lower-tier trades: insurance compliance below the first tier](https://coijournal.com/reports/lower-tier-trades-compliance/): Insurance compliance for lower-tier trades: flowing requirements down, what to collect, and where the gaps open below the first tier. Markdown: https://coijournal.com/reports/lower-tier-trades-compliance/index.md
 - [R-42: Closeout: proving completed operations coverage before final payment](https://coijournal.com/reports/closeout-completed-operations/): Insurance at closeout: completed operations additional insured coverage, how long it runs, and what to collect before final payment. Markdown: https://coijournal.com/reports/closeout-completed-operations/index.md
 - [R-41: Building a COI program from scratch in 90 days](https://coijournal.com/reports/coi-program-in-90-days/): Lays out a 90-day plan for a GC to build a contractor COI program: requirements, intake, review, follow-up, renewals and reporting. Markdown: https://coijournal.com/reports/coi-program-in-90-days/index.md
 - [R-40: COI 101 for trade contractors: how to get compliant fast and get paid](https://coijournal.com/reports/coi-101-for-trade-contractors/): For trade contractors on getting insurance approved by GCs fast: what to send, what to ask your broker for, and how to avoid holds. Markdown: https://coijournal.com/reports/coi-101-for-trade-contractors/index.md
