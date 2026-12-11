@@ -50,7 +50,7 @@ Each alternative below fits a different kind of construction COI tracking progra
 
 ### Forsured: best for requirements set by project, with the broker in the fix
 
-Forsured checks each contractor COI and endorsement against the requirements of the project it's for, including project-level exceptions. It flags gaps such as a missing additional insured endorsement for ongoing operations (CG 20 10) or an umbrella aggregate below the requirement, and explains what's wrong and what's needed. The broker sees the requirement, the document and the project in one shared workspace. Forsured keeps tracking renewals and coverage changes after approval, and a person on your team approves or waives every result.
+Forsured checks each contractor COI and endorsement against the requirements of the project it's for, including additions or alterations to your standard subcontract agreement. It flags gaps such as a missing additional insured endorsement for ongoing operations (CG 20 10) or an umbrella aggregate below the requirement, and explains what's wrong and what's needed. The broker sees the requirement, the document and the project in one shared workspace. Forsured keeps tracking renewals and coverage changes after approval, and a person on your team approves or waives every result.
 
 ![The Forsured homepage, showing a sample contractor checked against project requirements with two gaps flagged](https://forsured.ai/blog/alternatives-to-mycoi-trustlayer-jones/shot-forsured.png "forsured.ai homepage, checked Nov 16, 2026")
 
@@ -120,7 +120,7 @@ This comparison was written by the Forsured team. Forsured makes one of the five
 
 Forsured is construction insurance compliance software for general contractors and the brokers who insure their trade contractors. You set each project's insurance requirements once. Forsured reads every contractor COI and endorsement against them, flags each gap with the reason, and keeps checking through renewals until the job is done.
 
-- Project requirements with exceptions, not one template for every job
+- Each project's own requirements, including additions or alterations to your standard subcontract, not one template for every job
 - Endorsement review (additional insured, waiver of subrogation, primary and noncontributory), not just the certificate
 - A shared workspace where the contractor's broker sees exactly what's missing
 - A person on your team approves every result, with a full review history

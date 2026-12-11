@@ -102,7 +102,7 @@ Depth 3 is where most construction gaps get caught, because that's where blanket
 
 ### Forsured: reads the wording against the project's requirements {#forsured}
 
-Forsured reads each certificate and endorsement against the requirements of the project the contractor is on, including project-level exceptions. Each gap comes with its reason, such as a missing ongoing operations additional insured endorsement (CG 20 10) or an umbrella below the required aggregate. The contractor's broker sees the requirement, the document and the project in one shared workspace. AI finds and explains each issue, and a person on your team approves or waives it.
+Forsured reads each certificate and endorsement against the requirements of the project the contractor is on, including additions or alterations to your standard subcontract agreement. Each gap comes with its reason, such as a missing ongoing operations additional insured endorsement (CG 20 10) or an umbrella below the required aggregate. The contractor's broker sees the requirement, the document and the project in one shared workspace. AI finds and explains each issue, and a person on your team approves or waives it.
 
 ::video ZfDXobNtztQ
 

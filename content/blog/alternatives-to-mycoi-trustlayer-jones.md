@@ -110,7 +110,7 @@ Each alternative below fits a different kind of construction COI tracking progra
 
 ### Forsured: best for requirements set by project, with the broker in the fix {#forsured}
 
-Forsured checks each contractor COI and endorsement against the requirements of the project it's for, including project-level exceptions. It flags gaps such as a missing additional insured endorsement for ongoing operations (CG 20 10) or an umbrella aggregate below the requirement, and explains what's wrong and what's needed. The broker sees the requirement, the document and the project in one shared workspace. Forsured keeps tracking renewals and coverage changes after approval, and a person on your team approves or waives every result.
+Forsured checks each contractor COI and endorsement against the requirements of the project it's for, including additions or alterations to your standard subcontract agreement. It flags gaps such as a missing additional insured endorsement for ongoing operations (CG 20 10) or an umbrella aggregate below the requirement, and explains what's wrong and what's needed. The broker sees the requirement, the document and the project in one shared workspace. Forsured keeps tracking renewals and coverage changes after approval, and a person on your team approves or waives every result.
 
 ![The Forsured homepage, showing a sample contractor checked against project requirements with two gaps flagged](shot-forsured.png "forsured.ai homepage, checked Nov 16, 2026")
 

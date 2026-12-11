@@ -72,7 +72,7 @@ This guide compares the eight tools in our [full comparison of COI tracking soft
 
 **If mid-term cancellations worry you,** Certificial's model, with certificates from the agent of record, is built to flag changes as they happen. It depends on the agency being on their network.
 
-**If requirements change by owner and project, and the fix keeps dying in email,** that's what Forsured is built for: each project's requirements and exceptions, and a shared workspace where the broker sees the gap, the requirement and the project.
+**If requirements change by owner and project, and the fix keeps dying in email,** that's what Forsured is built for: each project's requirements, including additions or alterations to your standard subcontract agreement, and a shared workspace where the broker sees the gap, the requirement and the project.
 
 ## Where insurance compliance stops
 
