@@ -2,7 +2,7 @@
 
 > If nobody on your team has time to read endorsements and chase brokers, you can pay someone to. Here's who offers that, what it includes, and what you give up.
 
-Published Nov 13, 2026 by Forsured. Buyer's guide. Source: https://forsured.ai/blog/managed-coi-tracking-services-construction/
+Published Nov 13, 2026, updated Dec 11, 2026 by Forsured. Buyer's guide. Source: https://forsured.ai/blog/managed-coi-tracking-services-construction/
 
 ![Managed COI tracking services for construction: Billy, bcs, Jones and TrustLayer, compared with software-only tools](https://forsured.ai/blog/managed-coi-tracking-services-construction/hero.png)
 
@@ -26,6 +26,22 @@ If you're still deciding between the three, start with our COI Journal report on
 | TrustLayer+ | Licensed insurance professionals run the program | By quote |
 | Forsured | No managed service. Software your team runs, with the broker in a shared workspace | Quote |
 | PINS Advantage | No managed service. Software your team runs | From about $300 a month |
+
+## What each vendor's page shows
+
+These are the first screens of the vendor pages this guide draws on, as they looked on Dec 11, 2026.
+
+![The Forsured home page, headed Catch the gap before it's a jobsite problem, with a sample project showing endorsement and umbrella gaps](https://forsured.ai/blog/managed-coi-tracking-services-construction/shot-forsured.png "Forsured home page, checked Dec 11, 2026")
+
+![The Billy FAQ page, headed Billy FAQ: construction risk transfer, from prequalification to closeout](https://forsured.ai/blog/managed-coi-tracking-services-construction/shot-billy.png "Billy FAQ page, checked Dec 11, 2026")
+
+![The bcs pricing page, headed COI Tracking Software: Pricing and Plans, with Free, Self-Service and Full-Service tiers](https://forsured.ai/blog/managed-coi-tracking-services-construction/shot-bcs.png "bcs pricing page, checked Dec 11, 2026")
+
+![The Jones pricing page, headed Simple, Scalable Pricing, with the Jones Platform and Jones Operator tiers](https://forsured.ai/blog/managed-coi-tracking-services-construction/shot-jones.png "Jones pricing page, checked Dec 11, 2026")
+
+![The TrustLayer plans page, with a vendor management headline and Starter (Free), Pro and Complete tiers below](https://forsured.ai/blog/managed-coi-tracking-services-construction/shot-trustlayer.png "TrustLayer plans page, checked Dec 11, 2026")
+
+![The PINS Advantage pricing page, headed Pricing for COI Tracking Software, with a form that asks how many COIs you track](https://forsured.ai/blog/managed-coi-tracking-services-construction/shot-pins-advantage.png "PINS Advantage pricing page, checked Dec 11, 2026")
 
 ## What a service does and doesn't take off your plate
 
@@ -57,7 +73,7 @@ That's the case Forsured is built for: a person on your team approves or waives 
 
 ## About this guide
 
-This guide was written by the Forsured team. Forsured makes one of the tools described here and does not offer a managed service. No vendor paid to be included or saw this page before it was published. Every vendor fact comes from that vendor's own public pages as of the dates under Sources. Services change, so confirm with each vendor.
+This guide was written by the Forsured team. Forsured makes one of the tools described here and does not offer a managed service. No vendor paid to be included or saw this page before it was published. Every vendor fact comes from that vendor's own public pages as of the dates under Sources. The screenshots show the first screen of each vendor's page as it looked on Dec 11, 2026. Services change, so confirm with each vendor.
 
 ## About Forsured
 

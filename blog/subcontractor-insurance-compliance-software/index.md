@@ -2,7 +2,7 @@
 
 > Subcontractor compliance is bigger than the certificate. Here's which tools stop at the COI, and which also cover endorsements, prequalification, lien waivers, payroll or full policies.
 
-Published Nov 13, 2026 by Forsured. Buyer's guide. Source: https://forsured.ai/blog/subcontractor-insurance-compliance-software/
+Published Nov 13, 2026, updated Dec 11, 2026 by Forsured. Buyer's guide. Source: https://forsured.ai/blog/subcontractor-insurance-compliance-software/
 
 ![Contractor insurance compliance software compared on what each covers beyond the certificate](https://forsured.ai/blog/subcontractor-insurance-compliance-software/hero.png)
 
@@ -29,6 +29,26 @@ This guide compares the eight tools in our [full comparison of COI tracking soft
 | illumend | AI reads every endorsement and decides | No | No | Procore, as myCOI |
 | Certificial | Extracted details to accept or reject | No | Live data from the agent of record | Not listed |
 
+## What each vendor's page shows
+
+These are the first screens of the vendor pages this guide draws on, as they looked on Dec 11, 2026.
+
+![The Forsured home page, headed Catch the gap before it's a jobsite problem, with a sample project showing endorsement and umbrella gaps](https://forsured.ai/blog/subcontractor-insurance-compliance-software/shot-forsured.png "Forsured home page, checked Dec 11, 2026")
+
+![The Billy home page, headed The all-in-one Construction Compliance Platform, with a coverage list filtered by Active, Expired, Expiring Soon and Waived](https://forsured.ai/blog/subcontractor-insurance-compliance-software/shot-billy.png "Billy home page, checked Dec 11, 2026")
+
+![The PINS Advantage AI COI review page, headed AI COI Review Software That Reads Every Endorsement](https://forsured.ai/blog/subcontractor-insurance-compliance-software/shot-pins-advantage.png "PINS Advantage AI COI review page, checked Dec 11, 2026")
+
+![The TrustLayer Enhanced Endorsements page, which says the COI looked fine but the endorsement changed the meaning](https://forsured.ai/blog/subcontractor-insurance-compliance-software/shot-trustlayer.png "TrustLayer Enhanced Endorsements page, checked Dec 11, 2026")
+
+![The Jones pricing page, headed Simple, Scalable Pricing, with the Jones Platform and Jones Operator tiers](https://forsured.ai/blog/subcontractor-insurance-compliance-software/shot-jones.png "Jones pricing page, checked Dec 11, 2026")
+
+![The bcs pricing page, headed COI Tracking Software: Pricing and Plans, with Free, Self-Service and Full-Service tiers](https://forsured.ai/blog/subcontractor-insurance-compliance-software/shot-bcs.png "bcs pricing page, checked Dec 11, 2026")
+
+![The illumend home page, headed COI tracking software, reimagined, with a sample 91.5% compliant dashboard](https://forsured.ai/blog/subcontractor-insurance-compliance-software/shot-illumend.png "illumend home page, checked Dec 11, 2026")
+
+![The Certificial home page, headed The all-in-one Smart COI Platform, with a tracked companies view](https://forsured.ai/blog/subcontractor-insurance-compliance-software/shot-certificial.png "Certificial home page, checked Dec 11, 2026")
+
 ## Pick on the gap you can't close
 
 **If endorsements are the gap,** pick on review depth. PINS Advantage, TrustLayer, illumend and Forsured read wording; Billy and bcs check which forms are present. See [which COI tracking software checks endorsements](/blog/coi-tracking-software-endorsement-review/).
@@ -51,7 +71,7 @@ Prequalification, safety records and financial checks are part of subcontractor 
 
 ## About this guide
 
-This guide was written by the Forsured team. Forsured makes one of the tools described here. No vendor paid to be included or saw this page before it was published. Every vendor fact comes from that vendor's own public pages as of the dates under Sources. Products change, so confirm with each vendor.
+This guide was written by the Forsured team. Forsured makes one of the tools described here. No vendor paid to be included or saw this page before it was published. Every vendor fact comes from that vendor's own public pages as of the dates under Sources. The screenshots show the first screen of each vendor's page as it looked on Dec 11, 2026. Products change, so confirm with each vendor.
 
 ## About Forsured
 
