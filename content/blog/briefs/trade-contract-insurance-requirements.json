@@ -1,0 +1,125 @@
+{
+  "slug": "trade-contract-insurance-requirements",
+  "type": "evergreen",
+  "reader": "Commercial lines producer or account manager at an agency that writes trade contractors, whose clients sign contracts with general contractors and then ask for certificates that match",
+  "pillar": "/blog/how-to-check-a-contractor-coi/",
+  "questions": [
+    "What insurance requirements do general contractors put in trade contracts?",
+    "How should a broker review a contract's insurance requirements before the client signs?",
+    "Which requirements can a contractor's policy actually meet, and which need a change?"
+  ],
+  "target_keywords": [
+    {
+      "kw": "trade contract insurance requirements",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "additional insured",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "primary and noncontributory",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "completed operations",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "anti-indemnity",
+      "vol": null,
+      "kd": null
+    }
+  ],
+  "notes": "Sprint 7 New item (P7, brokers' angle). How-to category, contractor wording, no vendor names. Sources read Dec 14, 2026: HUB International, 'What to Know Before You Sign: The Contractor's Insurance Provision Checklist' (Jul 8, 2026: review limits, deductibles, additional insured requirements and indemnification language before signing; loop in the broker early while options are still on the table); IRMI, Gregory Podolak, 'Confirming Coverage: the Importance of Vetting Downstream Insurance' (Jan 19, 2018: contracts typically require additional insured status on a primary and noncontributory basis; problem endorsements include privity-limited AI wording, height exclusions above three stories and residential exclusions; certificates helpful but not a substitute for the policy; collect declarations, schedules of forms, AI and PNC endorsements); Marsh Agency, Jim Ralston (Feb 2, 2026: a COI doesn't define terms, limits or exclusions; completed operations limits and duration should align with the contract; AI supported by endorsements, not assumed from certificates); AssuredPartners, Gary Semmer (Sep 13, 2021: ISO additional insured forms CG 20 10 ongoing and CG 20 37 completed operations are the common standard, on a primary noncontributory basis; older or narrower editions may be rejected; have the agent review requirements before certificates are issued; anti-indemnity statutes in many states; exclusions such as silica, lead, EIFS and pollution); Faegre Drinker (Apr 24, 2017: AIA 2017 insurance exhibit keeps contractor insurance through the one-year correction period; dropped the insurer's 30-day notice of cancellation duty and moved notice to the contractor; deductibles and self-insured retentions disclosed; residential, roofing and EIFS exclusions prohibited); Insurance Journal (Jul 2, 2007: many states limit or bar indemnity agreements in construction contracts; a standalone insurance clause can still protect if indemnity is void; contractors are often sued years after completion). The thing none of the competing pages has: a clause-by-clause map from each common requirement to the endorsement or policy feature that meets it and where it shows on the certificate, written for the broker who has to say yes or no before the client signs.",
+  "competing_sources": [
+    {
+      "url": "https://www.hubinternational.com/en-us/insights/articles/2026/07/contractor-insurance-provision-checklist-for-construction-contracts/",
+      "title": "What to Know Before You Sign (HUB International, Jul 2026)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Short intro to a gated PDF; no clause detail, no forms."
+    },
+    {
+      "url": "https://www.irmi.com/articles/expert-commentary/importance-of-vetting-downstream-insurance",
+      "title": "Confirming Coverage (IRMI, Jan 2018)",
+      "h2s": [
+        "Ensuring Compliance",
+        "Challenges to Comprehensive Vetting",
+        "Conclusion"
+      ],
+      "faqs": [],
+      "gap": "Written for the GC vetting downstream policies, not for the broker reviewing before signature."
+    },
+    {
+      "url": "https://www.marshmma.com/us/insights/details/subcontractor-contracts.html",
+      "title": "Are your contracts putting you at risk? (Marsh Agency, Feb 2026)",
+      "h2s": [
+        "Steps to stronger contracts",
+        "Avoid coverage gaps with the right insurance"
+      ],
+      "faqs": [],
+      "gap": "GC-side checklist; no mapping to endorsement forms."
+    },
+    {
+      "url": "https://www.assuredpartners.com/news-insights/blogs/construction/2023/does-your-insurance-program-cover-all-insurance-requirements-in-the-contracts-youre-signing",
+      "title": "Does Your Insurance Program Cover All Insurance Requirements in the Contracts You're Signing? (AssuredPartners, Sep 2021)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Covers indemnity, AI and exclusions only; nothing on completed operations duration, notice or waivers."
+    },
+    {
+      "url": "https://www.faegredrinker.com/en/insights/publications/2017/4/in-new-contract-documents-aia-bolsters-insurance-requirements-an-indepth-look",
+      "title": "In New Contract Documents, AIA Bolsters Insurance Requirements (Faegre Drinker, Apr 2017)",
+      "h2s": [
+        "Tailoring Coverage by Exercising Options and Specifying Limits and Durations",
+        "Insurance Requirements Contained in the 2017 General Conditions Document",
+        "Summary of Major Changes"
+      ],
+      "faqs": [],
+      "gap": "Owner-contractor form only; not the trade contract or the broker's review."
+    }
+  ],
+  "plan": {
+    "h2s": [
+      "What are trade contract insurance requirements?",
+      "What does a typical insurance clause ask the contractor to carry?",
+      "How does additional insured and primary and noncontributory wording show up?",
+      "Why do completed operations terms run past the end of the job?",
+      "How do anti-indemnity laws change what the contract can require?",
+      "How should a broker review trade contract insurance requirements before signing?"
+    ],
+    "table": "Trade contract insurance requirements: what each clause asks for, and what meets it",
+    "internal_links": [
+      "/blog/how-to-check-a-contractor-coi/",
+      "/coi-requirements/",
+      "/coi-requirements/texas/",
+      "/blog/project-insurance-requirements/",
+      "/blog/per-written-contract-additional-insured/",
+      "/blog/primary-and-noncontributory/",
+      "/blog/completed-operations-additional-insured/",
+      "/blog/coi-deficiency-notice-tools-brokers/"
+    ],
+    "external_links": [
+      "https://www.hubinternational.com/en-us/insights/articles/2026/07/contractor-insurance-provision-checklist-for-construction-contracts/",
+      "https://www.irmi.com/articles/expert-commentary/importance-of-vetting-downstream-insurance",
+      "https://www.marshmma.com/us/insights/details/subcontractor-contracts.html",
+      "https://www.assuredpartners.com/news-insights/blogs/construction/2023/does-your-insurance-program-cover-all-insurance-requirements-in-the-contracts-youre-signing",
+      "https://www.faegredrinker.com/en/insights/publications/2017/4/in-new-contract-documents-aia-bolsters-insurance-requirements-an-indepth-look",
+      "https://www.insurancejournal.com/magazines/mag-features/2007/07/02/154395.htm"
+    ],
+    "faqs": [
+      "When should a contractor send the contract to their broker?",
+      "Can a certificate of insurance meet a contract's requirements by itself?",
+      "What if the client's policy can't meet a requirement?",
+      "Do the same insurance requirements apply on every project?",
+      "Who is responsible for notice of cancellation under the contract?",
+      "Does an anti-indemnity law cancel the additional insured requirement?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI against your project requirements, reads endorsements, not just the ACORD 25, flags coverage gaps for your team to approve, brings the broker into the fix and keeps watching after approval."
+  }
+}
