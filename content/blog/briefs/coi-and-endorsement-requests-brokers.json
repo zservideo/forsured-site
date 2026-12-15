@@ -1,0 +1,93 @@
+{
+  "slug": "coi-and-endorsement-requests-brokers",
+  "type": "evergreen",
+  "reader": "Commercial lines account manager or producer at an agency with contractor clients, buried in certificate requests from general contractors, owners and lenders, many of which ask for wording or endorsements the policy doesn't have",
+  "pillar": "/blog/how-to-check-a-contractor-coi/",
+  "questions": [
+    "How can brokers handle constant COI and endorsement requests from contractor clients?",
+    "Which certificate requests need an endorsement, and which can't be met at all?",
+    "How do agencies cut certificate errors and E&O exposure?"
+  ],
+  "target_keywords": [
+    { "kw": "COI and endorsement requests", "vol": null, "kd": null },
+    { "kw": "certificate holder", "vol": null, "kd": null },
+    { "kw": "additional insured", "vol": null, "kd": null },
+    { "kw": "description of operations", "vol": null, "kd": null },
+    { "kw": "agency E&O", "vol": null, "kd": null }
+  ],
+  "notes": "Sprint 7 New item (P8). How-to category, contractor wording, no vendor names (vendor-authored sources are cited by publisher only, and their vendor savings claims are left out). Zach did not name a broker workflow to describe, so this is written from published sources only. Sources read Dec 15, 2026: IA Magazine, Ilya Filipov, 'Magic in a Bottle' (Feb 28, 2026: about 3.5 hours a day at two minutes each for 100 certificates; more than 400 million COIs a year in the US per EXL; 45% to 55% of initial construction COI submissions rejected per industry estimates; many agency E&O claims begin with a certificate error; verify an AI or waiver request is endorsed on the policy, not just added to the form); IA Magazine, Chris Boggs, 'Certificates of Insurance: FAQs and Answers' (Feb 28, 2022: there isn't a blanket AI endorsement, ISO automatic forms CG 20 33 and CG 20 38; per project aggregates come from endorsements CG 25 03 and CG 25 04; some requirements can't be met regardless; releasing a full policy needs the insured's permission); IA Magazine, Big I Virtual University faculty, 'How to Handle a Request to Add Indemnified Parties to a COI' (Dec 16, 2022: contracts often require 07 04 editions; construction insurers may offer older or proprietary forms, others may refuse; the coverage on the policy is all you can provide); IRMI, David Dybdahl (Jul 17, 2015: a certificate is not a policy; CG 20 10 and CG 20 37 schedules completed by the underwriter; blanket AI needs a written contract before work begins; laws in over 45 states bar certificates that misrepresent coverage); Insurance Journal, Bill Wilson, 'Random Thoughts About Certificates of Insurance' (Sep 8, 2025: limit wording in Description of Operations; many states restrict COI content; disclaimers may not protect the agency); Insurance Journal, Bill Wilson, 'The Additional Insured Illusion' (Mar 23, 2026: ACORD 25 12/25 edition language on limits inclusive of amounts requested; state laws in about 90% of states; hundreds of non-ISO AI endorsements, some excess-only or vicarious-only). The thing none of the sources has: a triage table that sorts each common request into issue now, endorse first, or say no, plus the upstream fix of reviewing the contract before the client signs so the requests stop arriving as surprises.",
+  "competing_sources": [
+    {
+      "url": "https://www.iamagazine.com/2026/02/28/magic-in-a-bottle-challenges-and-opportunities-with-certificates-of-insurance/",
+      "title": "Magic in a Bottle (IA Magazine, Feb 2026)",
+      "h2s": ["Heavy workload and lost time", "High volume and seasonality", "Manual processes and errors", "Administrative cost and compliance burden", "Opportunities to Streamline COI Fulfillment", "A Practical Path Forward"],
+      "faqs": [],
+      "gap": "Volume and cost; pitches outsourcing; little on which requests need an endorsement."
+    },
+    {
+      "url": "https://www.iamagazine.com/2022/02/28/certificates-of-insurance-faqs-and-answers/",
+      "title": "Certificates of Insurance: FAQs and Answers (IA Magazine, Feb 2022)",
+      "h2s": [],
+      "faqs": ["How to advise the insured on contract requirements after the COI is issued", "Blanket additional insured and holder details", "How to cancel a COI", "Requests for declarations pages or full policies"],
+      "gap": "Q&A only; no workflow for volume."
+    },
+    {
+      "url": "https://www.irmi.com/articles/expert-commentary/avoiding-common-insurance-certificate-errors-in-contracting-services",
+      "title": "Avoiding Common Insurance Certificate Errors (IRMI, Jul 2015)",
+      "h2s": ["Insurance Certificates Do Not Alter Insurance Coverage", "Misrepresentations on Insurance Certificates Are Still Common", "Powerful Additional Insured Tools", "Staying Out of the Professional Errors and Omissions Trap"],
+      "faqs": [],
+      "gap": "Older; environmental focus; no request triage."
+    },
+    {
+      "url": "https://www.insurancejournal.com/magazines/mag-features/2025/09/08/838019.htm",
+      "title": "Random Thoughts About Certificates of Insurance (Insurance Journal, Sep 2025)",
+      "h2s": ["Belts and Suspenders", "Dealing With Onerous COI Requests", "What Can/Should Be Entered in the ACORD 25 Description of Operations Field?", "Should Agents Send Copies of COIs to Insurers?", "What Are the Liability Implications of Adding AIs and Issuing COIs?"],
+      "faqs": [],
+      "gap": "Column format; no process for a team handling volume."
+    },
+    {
+      "url": "https://www.insurancejournal.com/magazines/mag-features/2026/03/23/862422.htm",
+      "title": "The Additional Insured Illusion (Insurance Journal, Mar 2026)",
+      "h2s": ["Belt and Suspenders", "Downsides"],
+      "faqs": [],
+      "gap": "AI coverage analysis; not the request workflow."
+    }
+  ],
+  "plan": {
+    "h2s": [
+      "How can brokers handle constant COI and endorsement requests?",
+      "Why do COI and endorsement requests keep coming back?",
+      "Which requests need an endorsement, and which can't be met?",
+      "What can go in the description of operations?",
+      "How do you keep agency E&O exposure down?",
+      "How do you cut COI and endorsement requests at the source?"
+    ],
+    "table": "COI and endorsement requests: issue now, endorse first or say no",
+    "internal_links": [
+      "/blog/how-to-check-a-contractor-coi/",
+      "/blog/trade-contract-insurance-requirements/",
+      "/blog/what-is-a-certificate-of-insurance/",
+      "/blog/per-written-contract-additional-insured/",
+      "/blog/coi-deficiency-notice-tools-brokers/",
+      "/blog/coi-compliance-platform-brokers-general-contractors/",
+      "/coi-requirements/"
+    ],
+    "external_links": [
+      "https://www.iamagazine.com/2026/02/28/magic-in-a-bottle-challenges-and-opportunities-with-certificates-of-insurance/",
+      "https://www.iamagazine.com/2022/02/28/certificates-of-insurance-faqs-and-answers/",
+      "https://www.iamagazine.com/2022/12/16/how-to-handle-a-request-to-add-indemnified-parties-to-a-coi/",
+      "https://www.irmi.com/articles/expert-commentary/avoiding-common-insurance-certificate-errors-in-contracting-services",
+      "https://www.insurancejournal.com/magazines/mag-features/2025/09/08/838019.htm",
+      "https://www.insurancejournal.com/magazines/mag-features/2026/03/23/862422.htm"
+    ],
+    "faqs": [
+      "Is there a blanket additional insured endorsement?",
+      "Can a broker add wording to a certificate because the contract asks for it?",
+      "Should a broker send a full policy when a certificate holder asks for one?",
+      "Does a disclaimer on the certificate protect the agency?",
+      "Do certificates need to be canceled when a policy changes?",
+      "What should a broker do when the carrier won't issue a required endorsement?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI against your project requirements, reads endorsements, not just the ACORD 25, flags coverage gaps for your team to approve, brings the broker into the fix and keeps watching after approval."
+  }
+}
