@@ -2216,7 +2216,7 @@ Published Nov 19, 2026, updated Nov 21, 2026 by Zach Servideo, Founder and Chief
 
 - Forsured launched Nov 19, 2026, on stage at BuiltWorlds Demo Day in Boston, opening its continuous insurance compliance software to general contractors and their brokers nationwide. It's approaching 10 general contractor pilots, with the first several now paying customers.
 - The Boston Business Journal and Banker & Tradesman covered the launch, and our network showed up on LinkedIn. This page collects the Built Week video, the stories and the comments in one place.
-- Forsured checks every contractor COI and endorsement against the project requirements it's for, routes each gap to the contractor's broker, and keeps checking renewals and coverage changes for the life of the job.
+- Forsured checks every contractor COI and endorsement against the project requirements it's for, routes each gap to the contractor's broker, and keeps checking renewals and updated certificates for the life of the job.
 
 Video: [Forsured Launches at Boston Built Week 2026 | The Big Reveal](https://www.youtube.com/shorts/ZESXiH2sUcg) (2:29).
 
@@ -2329,7 +2329,7 @@ The Boston Business Journal and Banker & Tradesman covered the Forsured launch o
 
 #### What is continuous insurance compliance?
 
-Continuous insurance compliance means a contractor COI isn't checked once and filed. Policies lapse, renew with lower limits or drop endorsements mid-project, so Forsured keeps tracking renewals and coverage changes, with alerts well ahead of expirations, until the job is done. Compliant stays a current answer, not a date in a spreadsheet.
+Continuous insurance compliance means a contractor COI isn't checked once and filed. Policies lapse, renew with lower limits or drop endorsements mid-project, so Forsured keeps tracking renewals and updated certificates, with alerts well ahead of expirations, until the job is done. Compliant stays a current answer, not a date in a spreadsheet.
 
 #### How do general contractors pay for Forsured?
 
@@ -2979,7 +2979,7 @@ Each alternative below fits a different kind of construction COI tracking progra
 
 #### Forsured: best for requirements set by project, with the broker in the fix
 
-Forsured checks each contractor COI and endorsement against the requirements of the project it's for, including additions or alterations to your standard subcontract agreement. It flags gaps such as a missing additional insured endorsement for ongoing operations (CG 20 10) or an umbrella aggregate below the requirement, and explains what's wrong and what's needed. The broker sees the requirement, the document and the project in one shared workspace. Forsured keeps tracking renewals and coverage changes after approval, and a person on your team approves or waives every result.
+Forsured checks each contractor COI and endorsement against the requirements of the project it's for, including additions or alterations to your standard subcontract agreement. It flags gaps such as a missing additional insured endorsement for ongoing operations (CG 20 10) or an umbrella aggregate below the requirement, and explains what's wrong and what's needed. The broker sees the requirement, the document and the project in one shared workspace. Forsured keeps tracking renewals and updated certificates after approval, and a person on your team approves or waives every result.
 
 ![The Forsured homepage, showing a sample contractor checked against project requirements with two gaps flagged](https://forsured.ai/blog/alternatives-to-mycoi-trustlayer-jones/shot-forsured.png "forsured.ai homepage, checked Nov 16, 2026")
 
@@ -4551,7 +4551,7 @@ We looked at the same six things for every tool, in this order of weight:
 
 #### 1. Forsured: best for checking every COI against the project it's for
 
-Forsured is construction insurance compliance software for general contractors, trade contractors and the brokers who insure them. You set your insurance standards once, then add each project's specific requirements, including additions or alterations to your standard subcontract agreement. Forsured reads each certificate and endorsement against that project's requirements and flags each gap with the reason, such as a missing ongoing operations additional insured endorsement (CG 20 10) or an umbrella below the required aggregate. The broker gets the gap in a shared workspace where they see the requirement, the document and the project, instead of another email chain. After approval, Forsured keeps tracking renewals and coverage changes across active projects. AI finds and explains each issue, and a person on your team approves or waives it.
+Forsured is construction insurance compliance software for general contractors, trade contractors and the brokers who insure them. You set your insurance standards once, then add each project's specific requirements, including additions or alterations to your standard subcontract agreement. Forsured reads each certificate and endorsement against that project's requirements and flags each gap with the reason, such as a missing ongoing operations additional insured endorsement (CG 20 10) or an umbrella below the required aggregate. The broker gets the gap in a shared workspace where they see the requirement, the document and the project, instead of another email chain. After approval, Forsured keeps tracking renewals and updated certificates across active projects. AI finds and explains each issue, and a person on your team approves or waives it.
 
 ![The Forsured homepage, showing a sample contractor checked against project requirements with two gaps flagged](https://forsured.ai/blog/best-coi-tracking-software-construction/shot-forsured.png "forsured.ai homepage, checked Nov 20, 2026")
 
