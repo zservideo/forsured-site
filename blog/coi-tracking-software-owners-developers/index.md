@@ -32,7 +32,7 @@ Most COI tracking software was built for one side of that. This guide compares t
 | [Billy](https://forsured.ai/blog/coi-tracking-software-owners-developers/#billy) | Yes, construction only | No | Endorsement checks | Starting price |
 | [Certificial](https://forsured.ai/blog/coi-tracking-software-owners-developers/#certificial) | Project layer | Supplier programs | Endorsement details | Yes |
 | [TrustLayer](https://forsured.ai/blog/coi-tracking-software-owners-developers/#trustlayer) | Yes | Yes, many industries | Endorsement language | Free tier only |
-| [Forsured](https://forsured.ai/blog/coi-tracking-software-owners-developers/#forsured) | Yes, with exceptions | No | Endorsements against each project | Quote |
+| [Forsured](https://forsured.ai/blog/coi-tracking-software-owners-developers/#forsured) | Yes, project by project | No | Endorsements against each project | Quote |
 | PINS Advantage | Yes | No | Endorsement wording | Yes |
 | illumend | By contract | Not stated | AI reads every endorsement | Quote |
 
@@ -96,7 +96,7 @@ This guide was written by the Forsured team. Forsured makes one of the tools des
 
 Forsured is construction insurance compliance software for general contractors and the brokers who insure their trade contractors. You set each project's insurance requirements once. Forsured reads every contractor COI and endorsement against them, flags each gap with the reason, and keeps checking through renewals until the job is done.
 
-- Project requirements with exceptions, not one template for every job
+- Each project's own requirements, including additions or alterations to your standard subcontract, not one template for every job
 - Endorsement review (additional insured, waiver of subrogation, primary and noncontributory), not just the certificate
 - A shared workspace where the contractor's broker sees exactly what's missing
 - A person on your team approves every result, with a full review history

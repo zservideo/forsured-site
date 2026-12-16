@@ -43,7 +43,7 @@ Video: [One platform for GCs, contractors and their brokers](https://www.youtube
 
 **If mid-term cancellations worry you,** Certificial's model, with certificates from the agent of record, is built to flag changes as they happen. It depends on the agency being on their network.
 
-**If requirements change by owner and project, and the fix keeps dying in email,** that's what Forsured is built for: each project's requirements and exceptions, and a shared workspace where the broker sees the gap, the requirement and the project.
+**If requirements change by owner and project, and the fix keeps dying in email,** that's what Forsured is built for: each project's requirements, including additions or alterations to your standard subcontract agreement, and a shared workspace where the broker sees the gap, the requirement and the project.
 
 ## Where insurance compliance stops
 
@@ -77,7 +77,7 @@ This guide was written by the Forsured team. Forsured makes one of the tools des
 
 Forsured is construction insurance compliance software for general contractors and the brokers who insure their trade contractors. You set each project's insurance requirements once. Forsured reads every contractor COI and endorsement against them, flags each gap with the reason, and keeps checking through renewals until the job is done.
 
-- Project requirements with exceptions, not one template for every job
+- Each project's own requirements, including additions or alterations to your standard subcontract, not one template for every job
 - Endorsement review (additional insured, waiver of subrogation, primary and noncontributory), not just the certificate
 - A shared workspace where the contractor's broker sees exactly what's missing
 - A person on your team approves every result, with a full review history

@@ -18,7 +18,7 @@ This guide looks at COI tracking software from that seat. It uses the eight tool
 
 ## Five things that break at scale
 
-1. **One template for every project.** Owners and lenders ask for different limits, endorsements and completed operations periods. A tool needs requirements per project, with exceptions.
+1. **One template for every project.** Owners and lenders ask for different limits, endorsements and completed operations periods. A tool needs requirements per project, including what each one adds to or changes from your standard subcontract agreement.
 2. **Status that stops at the COI tool.** If accounting can't see it, a non-compliant trade gets paid.
 3. **No record of the decision.** When a gap is waived, you need who, when and why.
 4. **Email as the fix channel.** At 500 trades, every deficiency becomes a thread.
@@ -32,16 +32,16 @@ This guide looks at COI tracking software from that seat. It uses the eight tool
 | PINS Advantage | Yes, from contracts | Procore, with status on the commitment | Your team | Upload link and revised endorsement requests |
 | TrustLayer | Yes | Procore, CMiC and Vista from the Pro tier | AI confirmed by a person, or TrustLayer+ | Broker access |
 | Jones | By record, project or property | Procore | AI and Jones specialists | Concierge on the Operator tier |
-| Forsured | Yes, with exceptions | Procore for early access customers | Your team | Shared GC and broker workspace |
+| Forsured | Yes, including project additions | Procore for early access customers | Your team | Shared GC and broker workspace |
 | bcs | Yes | Procore, Yardi, MRI | AI with a person on disagreements, or bcs full service | Analyst outreach on full service |
 | illumend | By contract | Procore, listed as myCOI | AI decides | illumend follows up |
 | Certificial | Project layer | Agent network | Your team | The vendor's agent keeps it current |
 
 ## What to look at closely
 
-### Requirements per project, with exceptions
+### Requirements per project, and how waivers work
 
-Ask each vendor to load two of your real owner exhibits and show you the same trade checked against both. Watch for how exceptions work: a waived umbrella limit on one small scope shouldn't lower the bar on the next job. Our COI Journal report on [setting requirements per project and tracking renewals](https://coijournal.com/reports/per-project-requirements-and-renewals/?utm_source=forsured) covers how to structure them.
+Ask each vendor to load two of your real owner exhibits and show you the same trade checked against both. Watch for how waivers work: a waived umbrella limit on one small scope shouldn't lower the bar on the next job. Our COI Journal report on [setting requirements per project and tracking renewals](https://coijournal.com/reports/per-project-requirements-and-renewals/?utm_source=forsured) covers how to structure them.
 
 ### Status in the systems that pay
 
@@ -87,7 +87,7 @@ This guide was written by the Forsured team. Forsured makes one of the tools des
 
 Forsured is construction insurance compliance software for general contractors and the brokers who insure their trade contractors. You set each project's insurance requirements once. Forsured reads every contractor COI and endorsement against them, flags each gap with the reason, and keeps checking through renewals until the job is done.
 
-- Project requirements with exceptions, not one template for every job
+- Each project's own requirements, including additions or alterations to your standard subcontract, not one template for every job
 - Endorsement review (additional insured, waiver of subrogation, primary and noncontributory), not just the certificate
 - A shared workspace where the contractor's broker sees exactly what's missing
 - A person on your team approves every result, with a full review history

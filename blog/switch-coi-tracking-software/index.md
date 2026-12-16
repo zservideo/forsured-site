@@ -32,7 +32,7 @@ Closed projects matter. A completed operations claim can arrive years after clos
 Don't copy your old templates straight across. Use the move to fix them:
 
 - Start from each owner's insurance exhibit and your subcontract language.
-- Set one standard, then project-level exceptions where an owner asks for more.
+- Set one standard, then add project-specific requirements where an owner asks for more.
 - Check [contractor insurance requirements by state](/coi-requirements/) for anti-indemnity and workers' comp rules.
 
 ## Step 3: Re-check active subcontractors, don't import old results
@@ -78,7 +78,7 @@ This guide was written by the Forsured team. Forsured makes COI tracking softwar
 
 Forsured is construction insurance compliance software for general contractors and the brokers who insure their trade contractors. You set each project's insurance requirements once. Forsured reads every contractor COI and endorsement against them, flags each gap with the reason, and keeps checking through renewals until the job is done.
 
-- Project requirements with exceptions, not one template for every job
+- Each project's own requirements, including additions or alterations to your standard subcontract, not one template for every job
 - Endorsement review (additional insured, waiver of subrogation, primary and noncontributory), not just the certificate
 - A shared workspace where the contractor's broker sees exactly what's missing
 - A person on your team approves every result, with a full review history

@@ -60,7 +60,7 @@ Closed projects matter. A completed operations claim can arrive years after clos
 Don't copy your old templates straight across. Use the move to fix them:
 
 - Start from each owner's insurance exhibit and your subcontract language.
-- Set one standard, then project-level exceptions where an owner asks for more.
+- Set one standard, then add project-specific requirements where an owner asks for more.
 - Check [contractor insurance requirements by state](/coi-requirements/) for anti-indemnity and workers' comp rules.
 
 ## Step 3: Re-check active subcontractors, don't import old results

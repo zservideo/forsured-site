@@ -32,7 +32,7 @@
   "takeaways": [
     "Forsured launched Nov 19, 2026, on stage at BuiltWorlds Demo Day in Boston, opening its continuous insurance compliance software to general contractors and their brokers nationwide. It's approaching 10 general contractor pilots, with the first several now paying customers.",
     "The Boston Business Journal and Banker & Tradesman covered the launch, and our network showed up on LinkedIn. This page collects the Built Week video, the stories and the comments in one place.",
-    "Forsured checks every contractor COI and endorsement against the project requirements it's for, routes each gap to the contractor's broker, and keeps checking renewals and coverage changes for the life of the job."
+    "Forsured checks every contractor COI and endorsement against the project requirements it's for, routes each gap to the contractor's broker, and keeps checking renewals and updated certificates for the life of the job."
   ],
   "faq": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "q": "What is continuous insurance compliance?",
-      "a": "Continuous insurance compliance means a contractor COI isn't checked once and filed. Policies lapse, renew with lower limits or drop endorsements mid-project, so Forsured keeps tracking renewals and coverage changes, with alerts well ahead of expirations, until the job is done. Compliant stays a current answer, not a date in a spreadsheet."
+      "a": "Continuous insurance compliance means a contractor COI isn't checked once and filed. Policies lapse, renew with lower limits or drop endorsements mid-project, so Forsured keeps tracking renewals and updated certificates, with alerts well ahead of expirations, until the job is done. Compliant stays a current answer, not a date in a spreadsheet."
     },
     {
       "q": "How do general contractors pay for Forsured?",
