@@ -53,7 +53,7 @@ Video: [One platform for GCs, contractors and their brokers](https://www.youtube
 
 > Transcript: Before this, it's like a dysfunctional family reunion. One of my favorite features of Forsured is the platform. Historically, we'd have the broker, subcontractor, general contractor, their broker, all in. I have text messages, I've got emails going round and round, and there's fragments of information all over. Information gets lost. It gets misconstrued. It creates a mess. With Forsured's single platform, we have the subcontractor, the subcontractor's broker, the general contractor, the general contractor's broker. Everything gets solved before invitation to bid. If there's any issues with compliance, with coverage, everyone is notified at the same time, and all the information stays on one platform.
 
-That's the case Forsured is built for: a person on your team approves or waives every result, and the broker fixes the gap in the same workspace. If you want the review done for you, a managed service is the better fit.
+That's the case Forsured is built for: your team makes the calls the rules can't, and the broker fixes the gap in the same workspace. If you want the review done for you, a managed service is the better fit.
 
 ## What each vendor's page shows
 
@@ -82,7 +82,7 @@ Forsured is construction insurance compliance software for general contractors a
 - Each project's own requirements, including additions or alterations to your standard subcontract, not one template for every job
 - Endorsement review (additional insured, waiver of subrogation, primary and noncontributory), not just the certificate
 - A shared workspace where the contractor's broker sees exactly what's missing
-- A person on your team approves every result, with a full review history
+- Your team makes the calls the rules can't (overrides, waivers and acknowledgements), with a full review history
 
 > "What stood out to us is that Forsured doesn't just organize the paperwork. It helps us understand what meets the project requirements, what needs attention, and what needs to happen next. That clarity across the GC, subcontractor, and broker is where we see the real value." -- Stephanie Massei, Milestone Construction
 

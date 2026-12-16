@@ -99,7 +99,7 @@ Forsured is construction insurance compliance software for general contractors a
 - Each project's own requirements, including additions or alterations to your standard subcontract, not one template for every job
 - Endorsement review (additional insured, waiver of subrogation, primary and noncontributory), not just the certificate
 - A shared workspace where the contractor's broker sees exactly what's missing
-- A person on your team approves every result, with a full review history
+- Your team makes the calls the rules can't (overrides, waivers and acknowledgements), with a full review history
 
 > "What stood out to us is that Forsured doesn't just organize the paperwork. It helps us understand what meets the project requirements, what needs attention, and what needs to happen next. That clarity across the GC, subcontractor, and broker is where we see the real value." -- Stephanie Massei, Milestone Construction
 

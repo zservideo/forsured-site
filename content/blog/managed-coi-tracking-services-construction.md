@@ -83,7 +83,7 @@ If you're still deciding between the three, start with our COI Journal report on
 
 ::video nQtgE0uRkPI
 
-That's the case Forsured is built for: a person on your team approves or waives every result, and the broker fixes the gap in the same workspace. If you want the review done for you, a managed service is the better fit.
+That's the case Forsured is built for: your team makes the calls the rules can't, and the broker fixes the gap in the same workspace. If you want the review done for you, a managed service is the better fit.
 
 ## What each vendor's page shows
 
