@@ -1,0 +1,133 @@
+{
+  "slug": "fix-coverage-gaps-brokers-gcs",
+  "type": "evergreen",
+  "reader": "GC compliance coordinator or risk manager who sends deficiency emails to contractors' brokers, and the broker's account manager on the other end, both tired of threads that run for weeks",
+  "pillar": "/blog/how-to-check-a-contractor-coi/",
+  "questions": [
+    "How do brokers and GCs fix coverage gaps without the email back and forth?",
+    "What should a coverage gap notice say so the broker can fix it the first time?",
+    "When should a GC hold work or payment while a gap is open?"
+  ],
+  "target_keywords": [
+    {
+      "kw": "fix coverage gaps",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "coverage gap notice",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "endorsement",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "shared record",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "project requirements",
+      "vol": null,
+      "kd": null
+    }
+  ],
+  "notes": "Sprint 8 New item (P15). How-to category, contractor wording, no vendor names. Sources read Dec 16, 2026: InsuranceNewsNet, Michael Kovalev, 'Risk transfer has become compliance theater' (Oct 15, 2026: one client's certificate rejected eight times by a third-party verification company for a $1 million requirement despite a $5 million excess policy; excess sat over GL but not auto; 'Everyone verified compliance without verifying the risk transfer'; a certificate creates no coverage, an endorsement or added insurance does); Rough Notes, Randy Boss (Oct 2, 2025: a COI is a snapshot; ask for both the COI and the underlying contract; CG 20 10 and CG 20 37 04/13 or later; sample 30-day cancellation notice language); IRMI, James Mahurin, 'The Insurance Certificate Looked Fine' (Oct 4, 2019: policy with 27 endorsements, 2 limiting and 22 excluding coverage, not identified until after a loss); IA Magazine, Ilya Filipov (Feb 28, 2026: 45% to 55% of initial construction COI submissions rejected per industry estimates); Insurance Journal, Marjorie Segale (Apr 21, 2008: a certificate is not an endorsement; only an appointed agent should issue certificates; don't change pre-printed ACORD language; attach pertinent endorsements). The thing none of the sources has: a gap notice format that names the clause, the shortfall and the exact proof that closes it, one shared record per contractor per project, and a re-check rule so a fix is approved against the requirement, not the email.",
+  "competing_sources": [
+    {
+      "url": "https://insurancenewsnet.com/innarticle/risk-transfer-has-become-compliance-theater",
+      "title": "Risk transfer has become compliance theater (InsuranceNewsNet, Oct 2026)",
+      "h2s": [
+        "A sensible concept evolves into a compliance exercise",
+        "An answer that isn't working",
+        "Who is responsible?"
+      ],
+      "faqs": [],
+      "gap": "Diagnoses the problem from the agent's side; no notice format or process."
+    },
+    {
+      "url": "https://roughnotes.com/why-certificates-of-insurance-arent-enough/",
+      "title": "Why certificates of insurance aren't enough (Rough Notes, Oct 2025)",
+      "h2s": [
+        "Why this gap persists",
+        "Example contract updates to consider",
+        "Case in point: When the COI wasn't enough",
+        "Prevention-first perspective"
+      ],
+      "faqs": [],
+      "gap": "Contract language; nothing on resolving a gap once found."
+    },
+    {
+      "url": "https://www.irmi.com/articles/expert-commentary/the-insurance-certificate-looked-fine",
+      "title": "The Insurance Certificate Looked Fine (IRMI, Oct 2019)",
+      "h2s": [
+        "A Contractor Example",
+        "Exclusions and Limitations Approached 50 Pages",
+        "What Coverage Was Included?",
+        "The COI Looked Fine"
+      ],
+      "faqs": [],
+      "gap": "Case study of a missed gap; no fix workflow."
+    },
+    {
+      "url": "https://www.iamagazine.com/2026/02/28/magic-in-a-bottle-challenges-and-opportunities-with-certificates-of-insurance/",
+      "title": "Magic in a Bottle (IA Magazine, Feb 2026)",
+      "h2s": [
+        "Heavy workload and lost time",
+        "High volume and seasonality",
+        "Manual processes and errors"
+      ],
+      "faqs": [],
+      "gap": "Agency workload; nothing on the GC side of the exchange."
+    },
+    {
+      "url": "https://www.insurancejournal.com/magazines/mag-features/2008/04/21/156122.htm",
+      "title": "Contractors and Certificates of Liability Insurance (Insurance Journal, Apr 2008)",
+      "h2s": [
+        "Who Should Issue Certificates?",
+        "Why Issue Certificates?",
+        "When Issuing Certificates"
+      ],
+      "faqs": [],
+      "gap": "Issuing rules for agents; no two-sided process."
+    }
+  ],
+  "plan": {
+    "h2s": [
+      "How do brokers and GCs fix coverage gaps without the email back and forth?",
+      "Why do gaps against project requirements turn into long email threads?",
+      "What should a coverage gap notice say?",
+      "What does the broker need to fix coverage gaps with the right endorsement?",
+      "How does a shared record cut the back and forth?",
+      "When should a GC hold work or payment while a gap is open?"
+    ],
+    "table": "Coverage gap notice: what to name, what to ask for and what closes each gap",
+    "internal_links": [
+      "/blog/how-to-check-a-contractor-coi/",
+      "/blog/common-contractor-coi-gaps/",
+      "/blog/coi-and-endorsement-requests-brokers/",
+      "/blog/trade-contract-insurance-requirements/",
+      "/blog/contractor-insurance-lapse-mid-project/",
+      "/blog/coi-compliance-platform-brokers-general-contractors/"
+    ],
+    "external_links": [
+      "https://insurancenewsnet.com/innarticle/risk-transfer-has-become-compliance-theater",
+      "https://roughnotes.com/why-certificates-of-insurance-arent-enough/",
+      "https://www.irmi.com/articles/expert-commentary/the-insurance-certificate-looked-fine",
+      "https://www.iamagazine.com/2026/02/28/magic-in-a-bottle-challenges-and-opportunities-with-certificates-of-insurance/",
+      "https://www.insurancejournal.com/magazines/mag-features/2008/04/21/156122.htm"
+    ],
+    "faqs": [
+      "Who should the GC send a coverage gap notice to?",
+      "Is a corrected certificate enough to close a gap?",
+      "How long should a broker have to fix a coverage gap?",
+      "What if the gap can't be fixed?",
+      "Should the GC ask for the full policy?",
+      "Who should approve the fix?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI against your project requirements, reads endorsements, not just the ACORD 25, flags coverage gaps for your team to approve, brings the broker into the fix and keeps watching after approval."
+  }
+}
