@@ -17,6 +17,7 @@ Key facts:
 
 ## Blog
 
+- [How brokers and GCs fix coverage gaps without the email back and forth](https://forsured.ai/blog/fix-coverage-gaps-brokers-gcs/): How brokers and GCs fix coverage gaps without the email back and forth: one specific gap notice, the proof that closes it and one shared record per project. Markdown: https://forsured.ai/blog/fix-coverage-gaps-brokers-gcs/index.md
 - [How brokers can handle constant COI and endorsement requests from contractor clients](https://forsured.ai/blog/coi-and-endorsement-requests-brokers/): How brokers can handle constant COI and endorsement requests from contractor clients: sort each request, endorse before you certify and cut requests at the source. Markdown: https://forsured.ai/blog/coi-and-endorsement-requests-brokers/index.md
 - [Trade contract insurance requirements: what GCs ask for and how brokers review them](https://forsured.ai/blog/trade-contract-insurance-requirements/): Trade contract insurance requirements explained for brokers: the usual limits, additional insured, waiver and completed operations terms, and how to review them. Markdown: https://forsured.ai/blog/trade-contract-insurance-requirements/index.md
 - [CMiC COI tracking: where contractor insurance lives in CMiC and what it checks](https://forsured.ai/blog/cmic-coi-tracking/): CMiC COI tracking, mapped: compliance codes, the insurance fields CMiC stores, Date Sensitive holds on vouchers and checks, and what CMiC doesn't check. Markdown: https://forsured.ai/blog/cmic-coi-tracking/index.md
