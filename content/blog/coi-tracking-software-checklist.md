@@ -129,4 +129,4 @@ Use the COI tracking software checklist as a score sheet. Mark each of the 12 po
 
 Our [COI tracking software demo questions](/blog/coi-tracking-software-demo-questions/) give you the exact wording to use, and our COI Journal report on [what to require from any COI tool](https://coijournal.com/reports/coi-tool-specification/?utm_source=forsured) turns this checklist into a 20-line specification for a formal evaluation. When you're ready to compare tools, start with the [best COI tracking software for construction](/blog/best-coi-tracking-software-construction/).
 
-Forsured checks every contractor COI against your project requirements, flags coverage gaps, brings the broker into the fix and keeps watching after approval, with a person on your team approving each result.
+Forsured checks every contractor COI against your project requirements, flags coverage gaps, brings the broker into the fix and keeps watching after approval, with your team making the calls the rules can't, such as overrides and waivers.

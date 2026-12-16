@@ -52,7 +52,7 @@
     },
     {
       "q": "Does any alternative let AI approve COIs on its own?",
-      "a": "No, not among these five. illumend, from myCOI, is the tool that says its AI makes each compliance decision itself. PINS Advantage says nothing is auto-approved, bcs sends every AI suggestion to an analyst, and Forsured has a person on your team approve or waive every result."
+      "a": "No, not among these five. illumend, from myCOI, is the tool that says its AI makes each compliance decision itself. PINS Advantage says nothing is auto-approved, bcs sends every AI suggestion to an analyst, and at Forsured, your team makes the calls the rules can't: overrides, waivers and acknowledgements."
     },
     {
       "q": "How hard is it to switch COI tracking software?",
@@ -79,7 +79,7 @@ This guide is for general contractors' risk, compliance and project teams, and t
 
 We compared every tool on the same six criteria, in this order of weight: endorsement review, requirements by project, how the broker gets the fix back, monitoring after approval, who makes the final call, and Procore and pricing. Endorsement review and requirements by project matter most, because that's where a certificate that looks complete still leaves you uncovered. No single tool leads on all six, so we use a "best for" format rather than a score.
 
-Forsured is listed first. They're the alternative built around requirements set by project, with a shared workspace where the contractor's broker sees the requirement, the document and the project, and a person on your team approving each result. They're also the newest: onboarding is by waitlist, pricing isn't published, and the Procore integration is open to early access customers only.
+Forsured is listed first. They're the alternative built around requirements set by project, with a shared workspace where the contractor's broker sees the requirement, the document and the project, and your team making the calls the rules can't, such as overrides and waivers. They're also the newest: onboarding is by waitlist, pricing isn't published, and the Procore integration is open to early access customers only.
 
 ## What are the best alternatives to myCOI, TrustLayer and Jones?
 
@@ -110,7 +110,7 @@ Each alternative below fits a different kind of construction COI tracking progra
 
 ### Forsured: best for requirements set by project, with the broker in the fix {#forsured}
 
-Forsured checks each contractor COI and endorsement against the requirements of the project it's for, including additions or alterations to your standard subcontract agreement. It flags gaps such as a missing additional insured endorsement for ongoing operations (CG 20 10) or an umbrella aggregate below the requirement, and explains what's wrong and what's needed. The broker sees the requirement, the document and the project in one shared workspace. Forsured keeps tracking renewals and updated certificates after approval, and a person on your team approves or waives every result.
+Forsured checks each contractor COI and endorsement against the requirements of the project it's for, including additions or alterations to your standard subcontract agreement. It flags gaps such as a missing additional insured endorsement for ongoing operations (CG 20 10) or an umbrella aggregate below the requirement, and explains what's wrong and what's needed. The broker sees the requirement, the document and the project in one shared workspace. Forsured keeps tracking renewals and updated certificates after approval, and your team makes the calls the rules can't: overrides, waivers and acknowledgements.
 
 ![The Forsured homepage, showing a sample contractor checked against project requirements with two gaps flagged](shot-forsured.png "forsured.ai homepage, checked Nov 16, 2026")
 

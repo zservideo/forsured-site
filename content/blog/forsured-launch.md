@@ -32,7 +32,7 @@
   "takeaways": [
     "Forsured launched Nov 19, 2026, on stage at BuiltWorlds Demo Day in Boston, opening its continuous insurance compliance software to general contractors and their brokers nationwide. It's approaching 10 general contractor pilots, with the first several now paying customers.",
     "The Boston Business Journal and Banker & Tradesman covered the launch, and our network showed up on LinkedIn. This page collects the Built Week video, the stories and the comments in one place.",
-    "Forsured checks every contractor COI and endorsement against the project requirements it's for, routes each gap to the contractor's broker, and keeps checking renewals and updated certificates for the life of the job."
+    "Forsured checks every contractor COI and endorsement against the project requirements it's for, lets your team send each gap to the contractor's broker, and keeps checking renewals and updated certificates for the life of the job."
   ],
   "faq": [
     {
@@ -57,7 +57,7 @@
     },
     {
       "q": "Who makes the final call on a contractor COI in Forsured?",
-      "a": "People do. AI reads the documents, and the general contractor's team can review and approve every result. Each decision is auditable, so you can see what was checked, what was flagged, who approved it and when, on every contractor across every project."
+      "a": "People do. AI reads the documents against a proprietary rules engine, and the general contractor's team makes the calls the rules can't: overrides, waivers and acknowledgements. Each decision is auditable, so you can see what was checked, what was flagged, who approved it and when, on every contractor across every project."
     },
     {
       "q": "Where did Forsured launch?",
@@ -240,7 +240,7 @@ A few of the comments that made our week:
 
 ## What is Forsured?
 
-Forsured is continuous insurance compliance software for construction. It checks every contractor COI against the project requirements of the job it's for, before the contractor steps on site, then keeps checking and routes every fix to the broker.
+Forsured is continuous insurance compliance software for construction. It checks every contractor COI against the project requirements of the job it's for, before the contractor steps on site, then keeps checking and lets you send each gap to the broker.
 
 Continuous insurance compliance answers one question: does this contractor's coverage meet the project requirements, today and for the life of the job?
 

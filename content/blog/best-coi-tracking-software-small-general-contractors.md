@@ -94,7 +94,7 @@ Skip the feature grid for a minute. For a small general contractor, four things 
 
 ### Quote only: Forsured, Jones and illumend {#forsured}
 
-**Forsured** reads each COI and endorsement against the requirements of the project the subcontractor is on, and puts the broker in a shared workspace where they see the gap, the requirement and the project. A person on your team approves or waives every result. Onboarding is by waitlist, pricing is by quote, and there's no managed review service. You can test it free with a [free COI risk check](/#demo): send one project's requirements and a contractor COI or two.
+**Forsured** reads each COI and endorsement against the requirements of the project the subcontractor is on, and puts the broker in a shared workspace where they see the gap, the requirement and the project. Your team makes the calls the rules can't: overrides, waivers and acknowledgements. Onboarding is by waitlist, pricing is by quote, and there's no managed review service. You can test it free with a [free COI risk check](/#demo): send one project's requirements and a contractor COI or two.
 
 ::video FpMactV_neg
 

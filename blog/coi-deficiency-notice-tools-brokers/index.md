@@ -61,7 +61,7 @@ The Big I, the independent agents' trade association, has [cautioned agents](htt
 
 The notice usually comes from the general contractor's compliance tool, and how that tool works decides how many rounds it takes. Three examples:
 
-- **Forsured** puts the deficiency in a shared workspace where the broker sees the requirement, the document and the project, and a person on the GC's team approves or waives each result.
+- **Forsured** puts the deficiency in a shared workspace where the broker sees the requirement, the document and the project, and the GC's team makes the calls the rules can't, such as overrides and waivers.
 - **Billy** sends a request email, and its [FAQ](https://billyforinsurance.com/resources/faq/) says vendors and their brokers upload through a secure link with no account. It tells a vendor to send the deficiency list to the broker, who "can usually issue a corrected certificate the same day."
 - **TrustLayer** lets subcontractors upload directly, sends expiration notices and follow-ups to subs and their brokers, and says it [doesn't approve a certificate](https://www.trustlayer.io/resources/7-ways-trustlayer-adds-value-to-your-brokers) without input from the broker and their client.
 
@@ -123,7 +123,7 @@ Forsured is construction insurance compliance software for general contractors a
 - Each project's own requirements, including additions or alterations to your standard subcontract, not one template for every job
 - Endorsement review (additional insured, waiver of subrogation, primary and noncontributory), not just the certificate
 - A shared workspace where the contractor's broker sees exactly what's missing
-- A person on your team approves every result, with a full review history
+- Your team makes the calls the rules can't (overrides, waivers and acknowledgements), with a full review history
 
 > "What stood out to us is that Forsured doesn't just organize the paperwork. It helps us understand what meets the project requirements, what needs attention, and what needs to happen next. That clarity across the GC, subcontractor, and broker is where we see the real value." -- Stephanie Massei, Milestone Construction
 

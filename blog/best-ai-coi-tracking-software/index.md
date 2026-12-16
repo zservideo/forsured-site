@@ -22,7 +22,7 @@ This guide sorts AI-powered COI tracking software by that question. It covers th
 |---|---|---|---|
 | AI decides | illumend | Reads every COI and endorsement and makes the compliance call | AI, with escalation on items it can't resolve |
 | AI with a second check | bcs, TrustLayer | Reads and flags, then a second model or a person checks | A person on disagreements or confirmations |
-| AI explains, your team decides | Forsured, PINS Advantage | Finds each gap and shows the reasoning and the page | Your team, on every result |
+| AI explains, your team decides | Forsured, PINS Advantage | Finds each gap and shows the reasoning and the page | Your team |
 | AI plus a service | Billy, Jones, and bcs and TrustLayer service plans | Reads and flags, and the vendor's reviewers work the result | The vendor's reviewers, or your team |
 | AI extracts, you judge | Certificial | Pulls carrier, form number, policy number and exclusions | Your team accepts or rejects |
 
@@ -42,7 +42,7 @@ This guide sorts AI-powered COI tracking software by that question. It covers th
 
 ### AI explains, your team decides: Forsured and PINS Advantage
 
-[PINS Advantage](https://www.pinsadvantage.com/product/ai-coi-review) says its AI reads every endorsement in full and answers pass, fail or needs review, with its reasoning and a link to the exact page. Nothing is auto-approved. Forsured reads each certificate and endorsement against the requirements of the project the subcontractor is on, explains each gap, and a person on your team approves or waives it. The broker sees the same gap in a shared workspace.
+[PINS Advantage](https://www.pinsadvantage.com/product/ai-coi-review) says its AI reads every endorsement in full and answers pass, fail or needs review, with its reasoning and a link to the exact page. Nothing is auto-approved. Forsured reads each certificate and endorsement against the requirements of the project the subcontractor is on, explains each gap, and your team makes the calls the rules can't: overrides, waivers and acknowledgements. The broker sees the same gap in a shared workspace.
 
 **Good fit if** you want a named person behind every accepted gap.
 
@@ -100,7 +100,7 @@ Forsured is construction insurance compliance software for general contractors a
 - Each project's own requirements, including additions or alterations to your standard subcontract, not one template for every job
 - Endorsement review (additional insured, waiver of subrogation, primary and noncontributory), not just the certificate
 - A shared workspace where the contractor's broker sees exactly what's missing
-- A person on your team approves every result, with a full review history
+- Your team makes the calls the rules can't (overrides, waivers and acknowledgements), with a full review history
 
 > "What stood out to us is that Forsured doesn't just organize the paperwork. It helps us understand what meets the project requirements, what needs attention, and what needs to happen next. That clarity across the GC, subcontractor, and broker is where we see the real value." -- Stephanie Massei, Milestone Construction
 

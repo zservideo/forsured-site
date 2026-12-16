@@ -19,7 +19,7 @@ This guide is for general contractors' risk, compliance and project teams, and t
 
 We compared every tool on the same six criteria. Endorsement review and requirements set by project matter most, because that's where a subcontractor COI that looks complete still leaves you uncovered. Every fact in the tables comes from each vendor's published product, pricing and integration pages and the Procore Marketplace, all linked under Sources, so you can check it and weigh it your own way.
 
-Forsured is listed first. They're the tool on this list built around project-specific requirements, with a shared workspace where the contractor's broker sees the requirement, the document and the project in one place, and a person on your team approving every result. They're also the newest: onboarding is by waitlist, pricing isn't published, and the Procore integration is open to early access customers only.
+Forsured is listed first. They're the tool on this list built around project-specific requirements, with a shared workspace where the contractor's broker sees the requirement, the document and the project in one place, and your team making the calls the rules can't, such as overrides and waivers. They're also the newest: onboarding is by waitlist, pricing isn't published, and the Procore integration is open to early access customers only.
 
 ## What COI tracking software for construction has to do
 
@@ -61,7 +61,7 @@ We looked at the same six things for every tool, in this order of weight:
 
 ### 1. Forsured: best for checking every COI against the project it's for
 
-Forsured is construction insurance compliance software for general contractors, trade contractors and the brokers who insure them. You set your insurance standards once, then add each project's specific requirements, including additions or alterations to your standard subcontract agreement. Forsured reads each certificate and endorsement against that project's requirements and flags each gap with the reason, such as a missing ongoing operations additional insured endorsement (CG 20 10) or an umbrella below the required aggregate. The broker gets the gap in a shared workspace where they see the requirement, the document and the project, instead of another email chain. After approval, Forsured keeps tracking renewals and updated certificates across active projects. AI finds and explains each issue, and a person on your team approves or waives it.
+Forsured is construction insurance compliance software for general contractors, trade contractors and the brokers who insure them. You set your insurance standards once, then add each project's specific requirements, including additions or alterations to your standard subcontract agreement. Forsured reads each certificate and endorsement against that project's requirements and flags each gap with the reason, such as a missing ongoing operations additional insured endorsement (CG 20 10) or an umbrella below the required aggregate. The broker gets the gap in a shared workspace where they see the requirement, the document and the project, instead of another email chain. After approval, Forsured keeps tracking renewals and updated certificates across active projects. AI finds and explains each issue, and your team makes the calls the rules can't: overrides, waivers and acknowledgements.
 
 ![The Forsured homepage, showing a sample contractor checked against project requirements with two gaps flagged](https://forsured.ai/blog/best-coi-tracking-software-construction/shot-forsured.png "forsured.ai homepage, checked Nov 20, 2026")
 
@@ -197,7 +197,7 @@ Every tool here uses AI to read certificates. The real question with AI COI trac
 
 - **AI decides:** illumend's Lumie makes each decision and only escalates items it can't resolve.
 - **AI with a check:** bcs reads each certificate twice and sends disagreements to a person. TrustLayer's endorsement review is confirmed by a person.
-- **Your team decides:** Forsured and PINS Advantage find and explain each issue, and your people approve, reject or waive it. Certificial extracts endorsement details for you to accept or reject.
+- **Your team decides:** Forsured and PINS Advantage find and explain each issue, and your people make the final call. Certificial extracts endorsement details for you to accept or reject.
 - **Someone else's team decides:** Billy's managed plan, bcs full service, Jones's specialists and TrustLayer+ put their reviewers on your certificates.
 
 None of these is wrong. AI COI tracking that decides on its own moves fastest on volume. A person on every approval costs more time and leaves a clear record of who accepted a gap and why. Pick the model that matches who carries the risk at your company when a claim lands. For the endorsements that most often decide that claim, see [whether additional insured status covers you after the job is done](https://forsured.ai/blog/completed-operations-additional-insured/) and [what primary and noncontributory means on a COI](https://forsured.ai/blog/primary-and-noncontributory/).
@@ -227,7 +227,7 @@ Forsured is construction insurance compliance software for general contractors a
 - Each project's own requirements, including additions or alterations to your standard subcontract, not one template for every job
 - Endorsement review (additional insured, waiver of subrogation, primary and noncontributory), not just the certificate
 - A shared workspace where the contractor's broker sees exactly what's missing
-- A person on your team approves every result, with a full review history
+- Your team makes the calls the rules can't (overrides, waivers and acknowledgements), with a full review history
 
 > "What stood out to us is that Forsured doesn't just organize the paperwork. It helps us understand what meets the project requirements, what needs attention, and what needs to happen next. That clarity across the GC, subcontractor, and broker is where we see the real value." -- Stephanie Massei, Milestone Construction
 

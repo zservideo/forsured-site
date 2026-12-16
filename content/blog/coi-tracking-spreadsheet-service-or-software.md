@@ -117,7 +117,7 @@ Not every tool does all of that. Some read endorsement wording and some only che
 
 Price is rarely the deciding factor. Several tools publish free tiers or per-vendor rates, and you can see [what COI tracking software costs](/blog/coi-tracking-software-cost/) at 50, 200 and 500 contractors before you book a demo.
 
-Forsured checks every contractor COI against your project requirements, flags coverage gaps, brings the broker into the fix and keeps watching after approval, with a person on your team approving each result.
+Forsured checks every contractor COI against your project requirements, flags coverage gaps, brings the broker into the fix and keeps watching after approval, with your team making the calls the rules can't, such as overrides and waivers.
 
 ## How do you decide for your company?
 
