@@ -1,0 +1,78 @@
+{
+  "slug": "sage-intacct-construction-coi-tracking",
+  "type": "evergreen",
+  "reader": "GC controller, AP lead, compliance manager or risk lead who runs Sage Intacct Construction and wants to know where contractor insurance lives in it and what it does and doesn't check",
+  "pillar": "/blog/how-to-check-a-contractor-coi/",
+  "questions": [
+    "Can Sage Intacct Construction track certificates of insurance?",
+    "Does Sage Intacct block payments when a contractor's insurance expires?",
+    "Does Sage Intacct check what a contractor COI says?"
+  ],
+  "target_keywords": [
+    { "kw": "Sage Intacct Construction COI tracking", "vol": null, "kd": null },
+    { "kw": "vendor compliance", "vol": null, "kd": null },
+    { "kw": "compliance definition", "vol": null, "kd": null },
+    { "kw": "compliance record", "vol": null, "kd": null },
+    { "kw": "expiration date", "vol": null, "kd": null }
+  ],
+  "notes": "Thursday 'What's in your stack' post #5 (Sage Intacct Construction). Category Tech stack. Every Sage claim comes from Sage Intacct's own help pages, checked Dec 17, 2026: Vendor compliance overview (last modified Nov 5, 2026: tracks insurance and misc items like licenses; validated when bills are paid in AP; subscription turned on under Company > Admin > Subscriptions; block or warn), Create vendor compliance definitions (Oct 23, 2026: categories Insurance, Miscellaneous, Lien waiver; generation rule Do not generate / Automatic by type, Track by Vendor or Primary document; validation rule selectable only for Miscellaneous; notifications Error blocks paying the vendor, Warning does not prevent paying, Ignore; regions US, Canada, Australia), Create vendor compliance types (Oct 23, 2026: examples GL, workers' comp, licenses, certifications; fields type ID, name, definition ID, numbering), Create vendor compliance records (Oct 8, 2026: one record per document; vendor or primary document; insurance always validated by expiration date; Attachment menu; import from Compliance records page; auto-generated when vendor or primary document created), Track vendor compliance (Oct 23, 2026: Pay bills Vendor compliance column blank/Error/Warning), 2024 R1 release note (Commitment compliance tab on Purchase order and Subcontract). Sage pricing pages returned errors, so no pricing claim. Names no COI vendors and no GC's stack. The thing none of the competing pages has: the record holds one expiration date per document and the docs name no limit, insurer or endorsement fields, so a green column means a date, not coverage that matches project requirements.",
+  "competing_sources": [
+    {
+      "url": "https://www.intacct.com/ia/docs/en_US/help_action/Construction/compliance/vendor-compliance-overview.htm",
+      "title": "Vendor compliance overview (Sage Intacct help)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Setup mechanics only; no view of what a compliance record proves about coverage."
+    },
+    {
+      "url": "https://www.intacct.com/ia/docs/en_US/help_action/Construction/compliance/track-vendor-compliance.htm",
+      "title": "Track vendor compliance (Sage Intacct help)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Steps only; doesn't say what to check before entering the expiration date."
+    },
+    {
+      "url": "https://www.cbh.com/technologies/sage/sage-intacct/sage-intacct-construction/",
+      "title": "Sage Intacct Construction (reseller page)",
+      "h2s": [],
+      "faqs": [],
+      "gap": "Feature overview; no detail on vendor compliance or COIs."
+    }
+  ],
+  "plan": {
+    "h2s": [
+      "Can Sage Intacct Construction track certificates of insurance?",
+      "How do compliance definitions, types and records fit together?",
+      "Does Sage Intacct block payments when a compliance record's expiration date passes?",
+      "Can vendor compliance follow a subcontract or purchase order?",
+      "What doesn't Sage Intacct Construction COI tracking check?"
+    ],
+    "table": "Sage Intacct Construction COI tracking, piece by piece: what each part does and where it lives",
+    "internal_links": [
+      "/blog/procore-coi-tracking/",
+      "/blog/autodesk-construction-cloud-coi-tracking/",
+      "/blog/oracle-textura-coi-tracking/",
+      "/blog/cmic-coi-tracking/",
+      "/blog/how-to-check-a-contractor-coi/",
+      "/blog/contractor-insurance-expirations/",
+      "/blog/project-insurance-requirements/"
+    ],
+    "external_links": [
+      "https://www.intacct.com/ia/docs/en_US/help_action/Construction/compliance/vendor-compliance-overview.htm",
+      "https://www.intacct.com/ia/docs/en_US/help_action/Construction/compliance/Compliance_definitions/create-vendor-compliance-definitions.htm",
+      "https://www.intacct.com/ia/docs/en_US/help_action/Construction/compliance/Compliance_types/create-vendor-compliance-types.htm",
+      "https://www.intacct.com/ia/docs/en_US/help_action/Construction/compliance/Compliance_records/create-vendor-compliance-records.htm",
+      "https://www.intacct.com/ia/docs/en_US/help_action/Construction/compliance/track-vendor-compliance.htm",
+      "https://www.intacct.com/ia/docs/en_US/releasenotes/2024/2024_Release_1/Construction/2024-R1-commitment-compliance-primary-doc.htm"
+    ],
+    "faqs": [
+      "Does Sage Intacct read the limits or endorsements on a COI?",
+      "Can Sage Intacct remind me before insurance expires?",
+      "Can I import insurance records into Sage Intacct?",
+      "Is vendor compliance included with Sage Intacct Construction?",
+      "Should insurance use Error or Warning?",
+      "Who can change a compliance record?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI against your project requirements, reads endorsements, not just the ACORD 25, flags coverage gaps for your team to approve, brings the broker into the fix and keeps watching after approval."
+  }
+}
