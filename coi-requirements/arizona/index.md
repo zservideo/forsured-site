@@ -33,6 +33,8 @@ Arizona's private construction statute (Ariz. Rev. Stat. § 32-1159) voids claus
 3. **Additional insured.** The endorsement is a separate promise from the indemnity clause, so check both. Ask for the endorsement itself, not just a box ticked on the certificate.
 4. **Dates.** Every policy should run through the end of the job. A COI only shows coverage on the day it was issued, so check again at each renewal.
 
+State law sets the floor. Your contracts set the rest, and they often change from job to job. See how to [set project insurance requirements for each job and track every contractor against them](https://forsured.ai/blog/project-insurance-requirements/), and how to [monitor contractor insurance expirations across every active project](https://forsured.ai/blog/contractor-insurance-expirations/).
+
 ## Check your Arizona contractor COIs with Forsured
 
 Forsured is construction insurance compliance software for general contractors and the brokers who insure their trade contractors. You set each project's insurance requirements once. Forsured reads every contractor COI and endorsement against them, flags each gap with the reason, and keeps checking through renewals until the job is done.

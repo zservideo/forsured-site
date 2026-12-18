@@ -217,6 +217,7 @@ ${nav('states')}
 ${(s.notes || []).map((n) => `<h2 id="${slugify(n.h)}">${esc(n.h)}</h2>\n<p>${esc(n.p)}</p>`).join('\n')}
 <h2 id="checklist">What to check on a contractor COI for a ${esc(s.name)} project</h2>
 <ol>${checks(s).map((c) => `<li>${md(c)}</li>`).join('')}</ol>
+<p>State law sets the floor. Your contracts set the rest, and they often change from job to job. See how to <a href="/blog/project-insurance-requirements/">set project insurance requirements for each job and track every contractor against them</a>, and how to <a href="/blog/contractor-insurance-expirations/">monitor contractor insurance expirations across every active project</a>.</p>
 <p>Forsured checks every contractor COI against your project requirements, then keeps checking for the life of the project. Send us one project's requirements and a contractor COI or two for a <a href="/#demo">free COI risk check</a>.</p>
     </div>
     <section class="extra" aria-labelledby="faq">
@@ -276,6 +277,8 @@ ${(s.notes || []).map((n) => `\n## ${n.h}\n\n${n.p}\n`).join('')}
 ## What to check on a contractor COI for a ${s.name} project
 
 ${checks(s).map((c, i) => `${i + 1}. ${c}`).join('\n')}
+
+State law sets the floor. Your contracts set the rest, and they often change from job to job. See how to [set project insurance requirements for each job and track every contractor against them](${SITE}/blog/project-insurance-requirements/), and how to [monitor contractor insurance expirations across every active project](${SITE}/blog/contractor-insurance-expirations/).
 
 ## Check your ${s.name} contractor COIs with Forsured
 
@@ -371,6 +374,10 @@ ${STATES.map((s) => `        <tr><th scope="row"><a href="${url(s)}">${esc(s.nam
     <p>Each guide covers workers' comp, licensing insurance and indemnity in that state, plus a checklist for the contractor COIs on a project there.</p>
     <ul class="states">${STATES.map((s) => `<li><a href="${url(s)}">${esc(s.name)}</a></li>`).join('')}</ul>
   </section>
+  <section class="hub-intro" aria-labelledby="projects" style="padding-bottom:56px">
+    <h2 id="projects">How do state rules fit with each project's insurance requirements?</h2>
+    <p>State law sets the floor. Your contracts set the rest, and they often change from job to job. See how to <a href="/blog/project-insurance-requirements/">set project insurance requirements for each job and track every contractor against them</a>, and how to <a href="/blog/contractor-insurance-expirations/">monitor contractor insurance expirations across every active project</a>.</p>
+  </section>
 </main>
 
 ${BAND}
@@ -390,6 +397,10 @@ ${NOTICE}
 | State | Workers' comp required at | License insurance minimum | Anti-indemnity statute voids |
 | --- | --- | --- | --- |
 ${STATES.map((s) => `| [${s.name}](${SITE}${url(s)}) | ${s.wc.at} | ${s.lic.at} | ${aiAt(s)} |`).join('\n')}
+
+## How do state rules fit with each project's insurance requirements?
+
+State law sets the floor. Your contracts set the rest, and they often change from job to job. See how to [set project insurance requirements for each job and track every contractor against them](${SITE}/blog/project-insurance-requirements/), and how to [monitor contractor insurance expirations across every active project](${SITE}/blog/contractor-insurance-expirations/).
 
 General information, not legal or insurance advice. Forsured is a software company, not a law firm or an insurance agency. Each state guide lists its sources.
 

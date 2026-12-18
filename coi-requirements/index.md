@@ -60,6 +60,10 @@ General information, not legal or insurance advice. Forsured is a software compa
 | [Wisconsin](https://forsured.ai/coi-requirements/wisconsin/) | 3 employees, or $500 a quarter | $250K (dwelling contractors) | Own negligence, even in part |
 | [Wyoming](https://forsured.ai/coi-requirements/wyoming/) | Required work (state fund) | No statewide minimum | No general statute |
 
+## How do state rules fit with each project's insurance requirements?
+
+State law sets the floor. Your contracts set the rest, and they often change from job to job. See how to [set project insurance requirements for each job and track every contractor against them](https://forsured.ai/blog/project-insurance-requirements/), and how to [monitor contractor insurance expirations across every active project](https://forsured.ai/blog/contractor-insurance-expirations/).
+
 General information, not legal or insurance advice. Forsured is a software company, not a law firm or an insurance agency. Each state guide lists its sources.
 
 ---

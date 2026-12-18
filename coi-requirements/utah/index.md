@@ -33,6 +33,8 @@ Utah Code § 13-8-1 voids construction contract clauses that require a contracto
 3. **Additional insured.** In Utah, the anti-indemnity statute also limits what an additional insured requirement can do. Ask your broker or attorney which wording holds up, then check that the endorsement on file matches it.
 4. **Dates.** Every policy should run through the end of the job. A COI only shows coverage on the day it was issued, so check again at each renewal.
 
+State law sets the floor. Your contracts set the rest, and they often change from job to job. See how to [set project insurance requirements for each job and track every contractor against them](https://forsured.ai/blog/project-insurance-requirements/), and how to [monitor contractor insurance expirations across every active project](https://forsured.ai/blog/contractor-insurance-expirations/).
+
 ## Check your Utah contractor COIs with Forsured
 
 Forsured is construction insurance compliance software for general contractors and the brokers who insure their trade contractors. You set each project's insurance requirements once. Forsured reads every contractor COI and endorsement against them, flags each gap with the reason, and keeps checking through renewals until the job is done.
