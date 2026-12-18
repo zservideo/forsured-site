@@ -22,8 +22,9 @@
 const REVIEWED = '2026-10-28';
 // When the pages themselves last changed (dateModified, sitemap lastmod, the visible Updated date).
 // REVIEWED is when the state facts were last checked against the sources; bump UPDATED on any
-// content change (Nov 11 2026: the About Forsured close), REVIEWED only on a fact check.
-const UPDATED = '2026-11-11';
+// content change (Nov 11 2026: the About Forsured close; Dec 18 2026: links to the project
+// requirements and expirations guides), REVIEWED only on a fact check.
+const UPDATED = '2026-12-18';
 
 const SHARED = {
   dol: { title: 'State Workers\' Compensation Officials', publisher: 'U.S. Department of Labor', url: 'https://www.dol.gov/agencies/owcp/wc' },
