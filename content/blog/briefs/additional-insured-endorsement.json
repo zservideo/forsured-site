@@ -1,0 +1,142 @@
+{
+  "slug": "additional-insured-endorsement",
+  "type": "pillar",
+  "reader": "GC risk or compliance manager, project manager or owner's rep who asks contractors for additional insured status and wants to know what the endorsement does and which forms to ask for",
+  "pillar": "/blog/additional-insured-endorsement/",
+  "questions": [
+    "What is an additional insured endorsement like CG 20 10 and why does a construction project need it?",
+    "What's the difference between CG 20 10, CG 20 37 and a blanket additional insured endorsement?",
+    "How do I check the additional insured endorsement behind a contractor COI?"
+  ],
+  "target_keywords": [
+    {
+      "kw": "additional insured endorsement",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "CG 20 10",
+      "vol": 30,
+      "kd": 0
+    },
+    {
+      "kw": "CG 20 37",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "blanket additional insured",
+      "vol": null,
+      "kd": null
+    },
+    {
+      "kw": "ongoing operations",
+      "vol": null,
+      "kd": null
+    }
+  ],
+  "notes": "Backlog Section 10 #2 (Pillar), the additional insured cluster's pillar; the completed-operations brief said to link up once it ships. Sprint queue was empty or blocked on Dec 21 (Sprint 6 PLAN ONLY, carrier series needs GC validation), so this came from Section 10. Sources read Dec 21, 2026: IRMI, Mark Bell, Aug 1, 2013 (direct access, defense, 1985 'arising out of', 1993 completed ops removed, 2001 CG 20 37, 2004 'caused in whole or in part', 2013 permitted by law / no broader than contract / lesser of contract or limits, seven states restricting AI in 2013); Amwins, Jennifer Walker, Nov 13, 2018 (why owners ask, vicarious liability, CG 20 10 ongoing only and project stated, no written contract required, both 20 10 and 20 37 needed, CG 20 33 and 20 38 blanket); AssuredPartners, Gary Semmer, Jan 8, 2025 (definition, indemnity vs AI, manuscript 100% liable forms, specify edition, request the endorsement with the certificate); Insurance Journal, Bill Wilson, Feb 7, 2022 (two dozen ISO AI forms, 300+ non-ISO on file at IRMI, limits restricted, primary and noncontributory, limits as minimums); Construction Executive, Christine Cowan, Sep 20, 2018 (definition, defense, reasons upstream parties ask, edition history, 04/13 'limited form', contract wording fix). No premium or loss-history claims (no source). The thing none of the sources has: one map of which form answers which question (who, when, how much), and a five-step check of the endorsement behind the COI against the project requirements.",
+  "competing_sources": [
+    {
+      "url": "https://www.irmi.com/articles/expert-commentary/2013-iso-additional-insured-endorsements-putting-the-changes-into-context-for-the-construction-industry",
+      "title": "2013 ISO Additional Insured Endorsements: Putting the Changes into Context for the Construction Industry (IRMI, 2013)",
+      "h2s": [
+        "History of the Additional Insured Endorsement",
+        "The 2013 Revisions",
+        "Conclusion"
+      ],
+      "faqs": [],
+      "what_they_cover_that_we_dont": "Deeper treatment of the AIA A201 language and state-specific forms.",
+      "what_we_cover_that_they_dont": "Blanket forms, CG 20 37 alongside, checking the endorsement on a contractor COI."
+    },
+    {
+      "url": "https://www.amwins.com/resources-insights/article/four-key-additional-insured-endorsements-for-contractors_11-18",
+      "title": "Four Key Additional Insured Endorsements for Contractors (Amwins, 2018)",
+      "h2s": [
+        "Additional Insureds",
+        "Additional Insured Endorsements",
+        "CG2010 4/13",
+        "CG2037 4/13",
+        "CG2033 4/13",
+        "CG2038 4/13",
+        "Conclusion"
+      ],
+      "faqs": [],
+      "what_they_cover_that_we_dont": "Scaffolding example.",
+      "what_we_cover_that_they_dont": "Edition history, primary and noncontributory, verification steps, FAQ."
+    },
+    {
+      "url": "https://www.assuredpartners.com/News-Insights/Blogs/construction/2025/Understanding-Additional-Insured-Endorsements-in-Construction-Contracts",
+      "title": "Understanding Additional Insured Endorsements in Construction Contracts (AssuredPartners, 2025)",
+      "h2s": [
+        "What is an Additional Insured Endorsement?",
+        "Why Do Construction Contracts Require Additional Insured Endorsements?",
+        "Types of Additional Insured Endorsements",
+        "Key Components to Understand in AI Endorsements",
+        "Tips for Ensuring Adequate Coverage"
+      ],
+      "faqs": [],
+      "what_they_cover_that_we_dont": "Privity discussion in more depth.",
+      "what_we_cover_that_they_dont": "2004 and 2013 wording, blanket forms, form-by-form table."
+    },
+    {
+      "url": "https://www.insurancejournal.com/magazines/mag-features/2022/02/07/652549.htm",
+      "title": "All Additional Insureds Aren't the Same (Insurance Journal, 2022)",
+      "h2s": [],
+      "faqs": [],
+      "what_they_cover_that_we_dont": "Non-construction AI relationships.",
+      "what_we_cover_that_they_dont": "Construction forms, edition history, checklist."
+    },
+    {
+      "url": "https://www.constructionexec.com/article/the-right-endorsement-additional-insureds",
+      "title": "The Right Endorsement: Additional Insureds (Construction Executive, 2018)",
+      "h2s": [
+        "What is an additional insured?",
+        "Who typically asks to have additional insured status and why?",
+        "What are the major changes that have occurred in the CG 20 10 and CG 20 37 endorsements?",
+        "Potential implications of the latest CG2010 & CG2037 editions"
+      ],
+      "faqs": [],
+      "what_they_cover_that_we_dont": "Lockton's broker-side fixes.",
+      "what_we_cover_that_they_dont": "Blanket forms, anti-indemnity limits, checklist, FAQ."
+    }
+  ],
+  "plan": {
+    "h2s": [
+      "What is an additional insured endorsement?",
+      "Why does a construction project need an additional insured endorsement?",
+      "What does CG 20 10 cover during ongoing operations?",
+      "How has CG 20 10 changed since 1985?",
+      "Why do you need CG 20 37 as well as CG 20 10?",
+      "What is a blanket additional insured endorsement?",
+      "What should project requirements say about the additional insured endorsement?",
+      "How do you check the additional insured endorsement behind a contractor COI?"
+    ],
+    "table": "ISO additional insured endorsements on construction projects: who each one covers and when",
+    "internal_links": [
+      "/blog/what-is-a-certificate-of-insurance/",
+      "/blog/how-to-check-a-contractor-coi/",
+      "/blog/completed-operations-additional-insured/",
+      "/blog/per-written-contract-additional-insured/",
+      "/blog/primary-and-noncontributory/",
+      "/blog/trade-contract-insurance-requirements/",
+      "/coi-requirements/"
+    ],
+    "external_links": [
+      "https://www.irmi.com/articles/expert-commentary/2013-iso-additional-insured-endorsements-putting-the-changes-into-context-for-the-construction-industry",
+      "https://www.amwins.com/resources-insights/article/four-key-additional-insured-endorsements-for-contractors_11-18",
+      "https://www.assuredpartners.com/News-Insights/Blogs/construction/2025/Understanding-Additional-Insured-Endorsements-in-Construction-Contracts",
+      "https://www.insurancejournal.com/magazines/mag-features/2022/02/07/652549.htm",
+      "https://www.constructionexec.com/article/the-right-endorsement-additional-insureds"
+    ],
+    "faqs": [
+      "Is an additional insured the same as a certificate holder?",
+      "Does CG 20 10 cover the GC's own negligence?",
+      "Can a state law void an additional insured requirement?",
+      "What if a contractor's carrier uses its own form instead of an ISO form?",
+      "Which edition of CG 20 10 should project requirements ask for?",
+      "Does additional insured status mean the contractor's policy pays first?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI against your project requirements, reads endorsements, not just the ACORD 25, flags coverage gaps for your team to approve, brings the broker into the fix and keeps watching after approval."
+  }
+}
