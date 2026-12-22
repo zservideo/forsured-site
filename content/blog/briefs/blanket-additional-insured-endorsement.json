@@ -1,0 +1,59 @@
+{
+  "slug": "blanket-additional-insured-endorsement",
+  "type": "evergreen",
+  "reader": "GC risk or compliance manager, or owner's rep, who sees 'blanket additional insured' on contractor COIs and needs to know whether it actually covers them",
+  "pillar": "/blog/additional-insured-endorsement/",
+  "questions": [
+    "What is a blanket additional insured endorsement?",
+    "Is a blanket additional insured endorsement as good as being named on a scheduled endorsement?",
+    "How do I check a contractor's blanket additional insured endorsement?"
+  ],
+  "target_keywords": [
+    { "kw": "blanket additional insured endorsement", "vol": 260, "kd": 14 },
+    { "kw": "scheduled additional insured", "vol": null, "kd": null },
+    { "kw": "written contract", "vol": null, "kd": null },
+    { "kw": "CG 20 38", "vol": null, "kd": null },
+    { "kw": "completed operations", "vol": null, "kd": null }
+  ],
+  "notes": "Backlog Section 10 #15 (evergreen), cluster post under the additional insured pillar (Dec 21). Sprint queue empty or blocked. Distinct from per-written-contract-additional-insured (privity and timing of 'per written contract' wording, CG 20 33 vs 20 38): this post answers the broader definition question, scheduled vs blanket, coverage gaps, and how to check; it links to the per-written-contract post for privity detail rather than repeating it. Sources read Dec 22, 2026: IRMI, Ann Hickman, Feb 1, 2001 (blanket = automatic; 1997 ISO blanket form; status ends when operations complete; certificates may not bind insurer; keep contracts 3-5 years); Insurance Journal, Dwight Kealy, Jun 15, 2015 (CG 20 33 written contract with named insured; CG 20 38 other parties required by the contract; agencies can send blanket endorsements without carrier permission; owner example); Big I New York E&O Report, Debra Krebs (post-2019; blanket vs scheduled definitions; carriers can create a blanket via 'as required by written contract' in a schedule; CG 20 39 and CG 20 40 added 2019; oral agreements; misconception blanket always better; supplement with scheduled); Katten, Mar 13, 2025 (certificates informational only; Gilbane; NYCHA v Harleysville 2024, excess; name each AI or direct written agreement); FC&S / PropertyCasualty360, Apr 2013 (only advantage administrative efficiency; CG 20 38 no completed ops; certificate not a written agreement). Wexford (agency marketing) read for structure only.",
+  "competing_sources": [
+    { "url": "https://www.wexfordins.com/post/blanket-additional-insured-endorsements-how-they-work", "title": "Blanket Additional Insured Endorsements: How They Work (Wexford Insurance, 2026)", "h2s": ["What is a blanket additional insured endorsement?", "How does a blanket endorsement work in practice?", "How is blanket different from scheduled?", "What related terms appear in contracts?", "Frequently asked questions"], "faqs": [], "what_they_cover_that_we_dont": "Contractor-side administration.", "what_we_cover_that_they_dont": "Form numbers, case law on privity and excess, GC verification steps." },
+    { "url": "https://biginy.org/eo/TLC/2021/110321.aspx", "title": "The E&O Report on scheduled vs blanket AI (Big I New York)", "h2s": ["Scheduled vs. Blanket Endorsement", "'Blanket' Coverage Limited to Only Those in Contractual Privity with the Insured", "Scope of Coverage Limited to Acts or Omissions of the Named Insured", "Ongoing Operations vs. Completed Operations"], "faqs": [], "what_they_cover_that_we_dont": "Long New York case list.", "what_we_cover_that_they_dont": "Certificate checks and project requirement wording." },
+    { "url": "https://www.insurancejournal.com/magazines/mag-features/2015/06/15/371046.htm", "title": "Additional Insured Endorsements in Construction (Insurance Journal, 2015)", "h2s": ["Additional Insured Endorsement CG 20 10-11/85 and beyond", "Additional Insured Endorsement CG 20 37: Completed Operations", "Blanket Additional Insured Endorsements", "Blanket Additional Insured Endorsement CG 20 33", "Blanket Additional Insured Endorsement CG 20 38"], "faqs": [], "what_they_cover_that_we_dont": "Occurrence examples.", "what_we_cover_that_they_dont": "2019 forms, certificate checks, FAQ." },
+    { "url": "https://katten.com/insights/advisories/are-you-really-covered-as-an-additional-insured", "title": "Are You Really Covered as an Additional Insured? (Katten, 2025)", "h2s": [], "faqs": [], "what_they_cover_that_we_dont": "Case detail.", "what_we_cover_that_they_dont": "Form map, checklist." },
+    { "url": "https://www.irmi.com/articles/expert-commentary/how-well-does-that-blanket-cover-you", "title": "How Well Does That Blanket Cover You? (IRMI, 2001)", "h2s": ["Summary"], "faqs": [], "what_they_cover_that_we_dont": "1997 form text.", "what_we_cover_that_they_dont": "Current forms." }
+  ],
+  "plan": {
+    "h2s": [
+      "What is a blanket additional insured endorsement?",
+      "How is a blanket additional insured endorsement different from a scheduled additional insured endorsement?",
+      "Why does a blanket endorsement depend on a written contract?",
+      "Does a blanket endorsement cover completed operations, and what about CG 20 38?",
+      "How do you check a contractor's blanket additional insured endorsement?"
+    ],
+    "table": "Blanket vs scheduled additional insured endorsements: how each one adds you and what to check",
+    "internal_links": [
+      "/blog/additional-insured-endorsement/",
+      "/blog/per-written-contract-additional-insured/",
+      "/blog/completed-operations-additional-insured/",
+      "/blog/primary-and-noncontributory/",
+      "/blog/how-to-check-a-contractor-coi/",
+      "/blog/trade-contract-insurance-requirements/"
+    ],
+    "external_links": [
+      "https://www.irmi.com/articles/expert-commentary/how-well-does-that-blanket-cover-you",
+      "https://www.insurancejournal.com/magazines/mag-features/2015/06/15/371046.htm",
+      "https://biginy.org/eo/TLC/2021/110321.aspx",
+      "https://katten.com/insights/advisories/are-you-really-covered-as-an-additional-insured",
+      "https://www.propertycasualty360.com/fcs/2013/04/13/the-plight-of-blanket-additional-insureds/"
+    ],
+    "faqs": [
+      "Is a blanket additional insured endorsement better than a scheduled one?",
+      "Does a certificate saying blanket additional insured prove I'm covered?",
+      "Does a blanket endorsement cover the owner if the contractor's contract is with the GC?",
+      "Does a verbal agreement trigger a blanket endorsement?",
+      "Is blanket additional insured coverage primary?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI against your project requirements, reads endorsements, not just the ACORD 25, flags coverage gaps for your team to approve, brings the broker into the fix and keeps watching after approval."
+  }
+}
