@@ -1,0 +1,61 @@
+{
+  "slug": "caused-in-whole-or-in-part-additional-insured",
+  "type": "evergreen",
+  "reader": "GC risk or compliance manager, or owner's rep, whose additional insured tender was denied or who wants to know when a contractor's CG 20 10 or CG 20 37 actually responds",
+  "pillar": "/blog/additional-insured-endorsement/",
+  "questions": [
+    "What does caused in whole or in part mean in an additional insured endorsement?",
+    "Does additional insured coverage cover the GC's own negligence?",
+    "Can an insurer deny an additional insured tender because the complaint only alleges the GC was negligent?"
+  ],
+  "target_keywords": [
+    { "kw": "caused in whole or in part", "vol": null, "kd": null },
+    { "kw": "sole negligence", "vol": null, "kd": null },
+    { "kw": "proximate cause", "vol": null, "kd": null },
+    { "kw": "duty to defend", "vol": null, "kd": null },
+    { "kw": "tender", "vol": null, "kd": null }
+  ],
+  "notes": "Sprint queue empty or blocked; evergreen cluster post under the additional insured pillar (Dec 21), prompted by the NJ Appellate Division's Dec 4, 2026 Toll Bros. v. Ohio Casualty decision (McCormick & Priore alert Dec 7, updated Dec 21). Not a news post: the decision is older than 48 hours, so it's used as a recent example inside an evergreen answer. Distinct from the pillar (form history, one paragraph on 2004 wording) and blanket post (who gets added). This post answers what the causation wording requires, defense vs indemnity, and what a GC does when a tender is denied. Sources read Dec 23, 2026: Burlington Ins. Co. v. NYC Transit Auth., 29 NY3d 313 (NY Ct. App. June 6, 2017) via nycourts.gov; Cozen O'Connor alert (Brill, Dowgin) Jun 7, 2017; IRMI (Craig Stanovich) May 1, 2004; New York Law Journal (Sparling, Shapiro, Stanton of Cullen and Dykman) Oct 14, 2017; McCormick & Priore alert on Toll Bros. v. Ohio Casualty, Dec 7, 2026. The NJ opinion PDF (njcourts.gov) could not be fetched, so Toll facts come from the McCormick & Priore summary and are attributed to it.",
+  "competing_sources": [
+    { "url": "https://www.cozen.com/news-resources/publications/2017/new-york-high-court-no-coverage-for-additional-insured-where-named-insured-is-not-partially-liable", "title": "New York High Court: No Coverage for Additional Insured Where Named Insured Is Not Partially Liable (Cozen O'Connor, 2017)", "h2s": [], "faqs": [], "what_they_cover_that_we_dont": "Insurer-side procedural detail.", "what_we_cover_that_they_dont": "Defense vs indemnity steps for a GC, 2026 New Jersey ruling, wording table." },
+    { "url": "https://www.irmi.com/articles/expert-commentary/additional-insured-changes-in-the-cgl", "title": "Additional Insured Changes in the CGL (IRMI, 2004)", "h2s": ["Background", "Sole Negligence of the Additional Insured", "ISO Newly Revised Additional Insured Endorsements", "Amendment of Insured Contract Definition", "Broad Form Blanket Contractual Liability Coverage", "Conclusion"], "faqs": [], "what_they_cover_that_we_dont": "Insured contract definition change, worked illustrations.", "what_we_cover_that_they_dont": "How courts have read the wording since, and the tender playbook." },
+    { "url": "https://law.com/newyorklawjournal/2017/10/14/burlington-duty-to-defend-additional-insureds-still-going-strong", "title": "'Burlington': Duty to Defend Additional Insureds Still Going Strong (New York Law Journal, 2017)", "h2s": ["Duty to Defend", "Subrogation, Anti-Subrogation, And Voluntary Payment", "Additional Insured Coverage Post-'Burlington'", "Coverage Implications"], "faqs": [], "what_they_cover_that_we_dont": "Subrogation and New York Labor Law detail.", "what_we_cover_that_they_dont": "Plain-English definitions, checklist, FAQ." },
+    { "url": "https://mccormickpriore.com/2026/12/new-jersey-appellate-division-holds-additional-insured-coverage-does-not-depend-on-vicarious-liability-allegations-and-insurers-must-look-beyond-the-complaint/", "title": "New Jersey Appellate Division Holds Additional Insured Coverage Does Not Depend on Vicarious Liability Allegations (McCormick & Priore, 2026)", "h2s": [], "faqs": [], "what_they_cover_that_we_dont": "Procedural history and fee award.", "what_we_cover_that_they_dont": "How it fits with Burlington and the 2004 wording." },
+    { "url": "https://nycourts.gov/REPORTER/3dseries/2017/2017_04384.htm", "title": "Burlington Ins. Co. v New York City Tr. Auth. (NY Court of Appeals, 2017)", "h2s": [], "faqs": [], "what_they_cover_that_we_dont": "Full reasoning and dissent.", "what_we_cover_that_they_dont": "Practical steps." }
+  ],
+  "plan": {
+    "h2s": [
+      "What does caused in whole or in part mean in an additional insured endorsement?",
+      "Does caused in whole or in part cover the GC's sole negligence?",
+      "Is caused in whole or in part the same as proximate cause?",
+      "Does the duty to defend depend on what the complaint says?",
+      "What should a GC do when an additional insured tender is denied?"
+    ],
+    "table": "Additional insured wording: what each phrase asks before coverage applies",
+    "internal_links": [
+      "/blog/additional-insured-endorsement/",
+      "/blog/blanket-additional-insured-endorsement/",
+      "/blog/completed-operations-additional-insured/",
+      "/blog/primary-and-noncontributory/",
+      "/blog/how-to-check-a-contractor-coi/",
+      "/coi-requirements/new-york/",
+      "/coi-requirements/new-jersey/"
+    ],
+    "external_links": [
+      "https://nycourts.gov/REPORTER/3dseries/2017/2017_04384.htm",
+      "https://www.cozen.com/news-resources/publications/2017/new-york-high-court-no-coverage-for-additional-insured-where-named-insured-is-not-partially-liable",
+      "https://www.irmi.com/articles/expert-commentary/additional-insured-changes-in-the-cgl",
+      "https://law.com/newyorklawjournal/2017/10/14/burlington-duty-to-defend-additional-insureds-still-going-strong",
+      "https://mccormickpriore.com/2026/12/new-jersey-appellate-division-holds-additional-insured-coverage-does-not-depend-on-vicarious-liability-allegations-and-insurers-must-look-beyond-the-complaint/"
+    ],
+    "faqs": [
+      "Does caused in whole or in part require the contractor to be found negligent?",
+      "Can an insurer deny a tender because the complaint names only the GC?",
+      "What did Burlington v. NYC Transit decide?",
+      "Is arising out of wording still available?",
+      "Does this wording apply to completed operations too?",
+      "Does the certificate tell me which wording applies?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI against your project requirements, reads endorsements, not just the ACORD 25, flags coverage gaps for your team to approve, brings the broker into the fix and keeps watching after approval."
+  }
+}
