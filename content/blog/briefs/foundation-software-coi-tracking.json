@@ -1,0 +1,62 @@
+{
+  "slug": "foundation-software-coi-tracking",
+  "type": "evergreen",
+  "reader": "Controller, AP lead or project accountant at a contractor running FOUNDATION construction accounting who wants to know where subcontractor insurance certificates live in it and what it does and doesn't check",
+  "pillar": "/blog/how-to-check-a-contractor-coi/",
+  "questions": [
+    "Can Foundation Software track certificates of insurance?",
+    "Does FOUNDATION alert me when a subcontractor's insurance expires?",
+    "Does FOUNDATION check what a contractor COI says?"
+  ],
+  "target_keywords": [
+    { "kw": "Foundation Software COI tracking", "vol": null, "kd": null },
+    { "kw": "insurance certificates", "vol": null, "kd": null },
+    { "kw": "expired insurance", "vol": null, "kd": null },
+    { "kw": "subcontract", "vol": null, "kd": null },
+    { "kw": "lien waiver", "vol": null, "kd": null }
+  ],
+  "notes": "Thursday 'What's in your stack' post #6 (FOUNDATION by Foundation Software). Category Tech stack. Every FOUNDATION claim comes from foundationsoft.com, checked Dec 24, 2026: About (since 1985, more than 43,000 construction professionals, construction only); PO & Subcontracts page ('Receive alerts for expired insurance certificates'; 'Add documents and custom information fields to subcontractor records'; 'Save key information, documents and emails to your purchasing and subcontractor records'; retainage); Document Imaging ('Insurance certificates' listed as storable; custom inbox alerts; vendor search filter); Accounts Payable (create and print lien waivers; select payments by due dates, discounts and holds; lien waiver management in FAQ); Pricing (no standard pricing, quote form; PO and Subcontracts listed as built-in); Partners page (integration tiles, no COI vendor named). Not found on public pages: payment holds tied to insurance, expiration fields, limits, endorsements, additional insured fields, COI vendor integration, public help articles. Post says so plainly and tells readers to ask in a demo. Names no COI vendors and no GC's stack. The thing none of the competing pages has: a map of what the public pages do and don't say, with the questions to ask Foundation.",
+  "competing_sources": [
+    { "url": "https://www.foundationsoft.com/software/purchase-orders-subcontract/", "title": "Construction Purchase Order & Subcontract Software (FOUNDATION)", "h2s": ["PO and Subcontract Management"], "faqs": [], "gap": "One bullet on expired insurance alerts; nothing on what the record holds." },
+    { "url": "https://www.foundationsoft.com/software/construction-document-imaging/", "title": "Construction Document Management Software (FOUNDATION)", "h2s": [], "faqs": [], "gap": "Lists insurance certificates as storable; no expiration or coverage fields." },
+    { "url": "https://www.foundationsoft.com/software/accounts-payable/", "title": "Construction Accounts Payable Software (FOUNDATION)", "h2s": [], "faqs": ["What features does construction AP software include?"], "gap": "Payment holds and lien waivers, no insurance link." },
+    { "url": "https://www.selecthub.com/construction-accounting-software/foundation-software/", "title": "Foundation Software review (SelectHub)", "h2s": [], "faqs": [], "gap": "Third-party overview, read for structure only, not cited." },
+    { "url": "https://www.sikich.com/insight/managing-insurance-certificates-with-construction-management-software/", "title": "Managing Insurance Certificates with Construction Management Software (Sikich, 2020)", "h2s": [], "faqs": [], "gap": "About a different product; read for structure only, not cited." }
+  ],
+  "plan": {
+    "h2s": [
+      "Can Foundation Software track insurance certificates?",
+      "Where do insurance certificates live in a FOUNDATION subcontract record?",
+      "Does FOUNDATION alert you to expired insurance?",
+      "Does an expired insurance certificate hold a payment or a lien waiver in FOUNDATION?",
+      "What doesn't Foundation Software COI tracking check?"
+    ],
+    "table": "Foundation Software COI tracking: what its public pages say each part does",
+    "internal_links": [
+      "/blog/how-to-check-a-contractor-coi/",
+      "/blog/sage-intacct-construction-coi-tracking/",
+      "/blog/cmic-coi-tracking/",
+      "/blog/procore-coi-tracking/",
+      "/blog/contractor-insurance-expirations/",
+      "/blog/project-insurance-requirements/",
+      "/blog/additional-insured-endorsement/"
+    ],
+    "external_links": [
+      "https://www.foundationsoft.com/about/",
+      "https://www.foundationsoft.com/software/purchase-orders-subcontract/",
+      "https://www.foundationsoft.com/software/construction-document-imaging/",
+      "https://www.foundationsoft.com/software/accounts-payable/",
+      "https://www.foundationsoft.com/pricing/",
+      "https://www.foundationsoft.com/partners/"
+    ],
+    "faqs": [
+      "Does FOUNDATION read the limits or endorsements on a COI?",
+      "How much does FOUNDATION cost?",
+      "Can FOUNDATION remind me before insurance expires?",
+      "Does FOUNDATION integrate with COI tracking software?",
+      "Is PO and subcontract management included in FOUNDATION?",
+      "Where should a FOUNDATION user keep the project's insurance requirements?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI against your project requirements, reads endorsements, not just the ACORD 25, flags coverage gaps for your team to approve, brings the broker into the fix and keeps watching after approval."
+  }
+}
