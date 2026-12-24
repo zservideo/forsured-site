@@ -1,6 +1,6 @@
-# Foundation Software COI tracking: where subcontractor insurance lives in FOUNDATION and what it checks
+# Foundation Software COI tracking: where contractor insurance lives in FOUNDATION and what it checks
 
-> Foundation Software COI tracking sits in FOUNDATION's PO and subcontract module and its document imaging. You attach insurance certificates and custom fields to subcontractor records, and FOUNDATION alerts you to expired insurance certificates. Its public pages don't describe payment holds tied to insurance, or reading limits and endorsements, so a person still checks coverage.
+> Foundation Software COI tracking sits in FOUNDATION's PO and subcontract module and its document imaging. You attach insurance certificates and custom fields to the records of each contractor you hire, and FOUNDATION alerts you to expired insurance certificates. Its public pages don't describe payment holds tied to insurance, or reading limits and endorsements, so a person still checks coverage.
 
 Published Dec 24, 2026 by Forsured. Tech stack. Source: https://forsured.ai/blog/foundation-software-coi-tracking/
 
@@ -8,7 +8,7 @@ Published Dec 24, 2026 by Forsured. Tech stack. Source: https://forsured.ai/blog
 
 ## The short version
 
-- Foundation Software COI tracking lives in FOUNDATION's PO and subcontract module, where you add documents and custom fields to subcontractor records, and in document imaging, which stores insurance certificates. FOUNDATION's subcontract page says it alerts you to expired insurance certificates.
+- Foundation Software COI tracking lives in FOUNDATION's PO and subcontract module, where you add documents and custom fields to each contractor's record, and in document imaging, which stores insurance certificates. FOUNDATION's subcontract page says it alerts you to expired insurance certificates.
 - FOUNDATION's public pages don't say whether an expired insurance certificate holds a payment, and they name no fields for limits, endorsements or additional insured status. A person still compares each contractor COI to the project's insurance requirements.
 
 FOUNDATION is construction accounting software from Foundation Software, which says on its [About page](https://www.foundationsoft.com/about/) that it has served contractors since 1985 and helped "more than 43,000 construction professionals." For many contractors it's where subcontracts, payments and job cost live, so it's a natural place to look for insurance. This post maps Foundation Software COI tracking from the vendor's own public pages, checked Dec 24, 2026, and marks what those pages don't say. It's part of our series on where contractor insurance sits in each tool, alongside [Sage Intacct Construction](/blog/sage-intacct-construction-coi-tracking/) and [CMiC](/blog/cmic-coi-tracking/).
