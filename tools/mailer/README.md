@@ -36,6 +36,12 @@ message's sender, which is Zach himself. Add `"replyInThread": true` plus `"to"`
 The draft goes to `to`, sits in the same thread with the earlier message quoted (`"quote": false` to
 skip), and keeps links clean. Needs the Gmail API advanced service (already added).
 
+**Attachments** (added 2026-12-04): add `"attachments": [{"driveFileId": "<id>", "name": "Deck.pdf", "asPdf": true}]`.
+`asPdf` exports a Slides or Docs file as a fresh PDF when the draft is made, so the deck is always
+current (Strategic Seed Deck Version D: `1LGTddnZXfd2IgOwRHhv_BM3tZKDD5ThoYn4pKwcUDKE`). Works with
+plain drafts, `replyToMessageId` and `replyInThread`. This removes the last reason to draft through the
+Gmail connector: never use it for outbound drafts, even with an attachment.
+
 ## One-time setup (about 5 minutes)
 
 1. Go to https://script.new while signed in as zach@forsured.ai. Name the project "Forsured Mailer".
