@@ -2,7 +2,7 @@
 
 > It means the contractor's policy pays first and doesn't ask your policy to share the loss. Primary and noncontributory comes from an endorsement such as CG 20 01, not from the certificate, and that endorsement applies only when a written contract requires it and only to the general liability policy.
 
-Published Oct 28, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/primary-and-noncontributory/
+Published Oct 28, 2026, updated Dec 25, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/primary-and-noncontributory/
 
 ![Primary and noncontributory, checked. A sample contractor certificate of insurance: General liability $1M / $2M, meets the requirement; Additional insured CG 20 10 / CG 20 37, meets the requirement; Primary and noncontributory CG 20 01, meets the requirement; Umbrella $10M, Not primary wording. CG 20 01 covers the general liability policy only. The umbrella needs its own primary and noncontributory wording.](https://forsured.ai/blog/primary-and-noncontributory/hero.png)
 
@@ -13,7 +13,7 @@ Published Oct 28, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: ht
 - It's created by an endorsement on the contractor's general liability policy, such as ISO's CG 20 01. The ACORD 25 has no field for it.
 - CG 20 01 applies only when a written contract requires it, and only to the general liability policy, not an attached umbrella.
 
-Read the insurance section of almost any construction contract and you'll find the same phrase: additional insured coverage "on a primary and noncontributory basis." It's so common it reads like boilerplate. It isn't. Primary and noncontributory decides whose insurance pays first when a contractor's work causes a loss, and whether your own policy gets pulled in to share it.
+Read the insurance section of almost any construction contract and you'll find the same phrase: additional insured coverage "on a primary and noncontributory basis." It's so common it reads like boilerplate. It isn't. Primary and noncontributory decides whose insurance pays first when a contractor's work causes a loss, and whether your own policy gets pulled in to share it. It works hand in hand with the additional insured coverage explained in our guide to the [additional insured endorsement](/blog/additional-insured-endorsement/).
 
 ## What does primary and noncontributory mean?
 

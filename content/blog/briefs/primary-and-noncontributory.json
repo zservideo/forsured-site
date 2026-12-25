@@ -34,7 +34,7 @@
       "kd": null
     }
   ],
-  "notes": "Section 11 #3 (Warren, Nov 13 2026), third post of the additional insured cluster. Facts from IRMI, Claims Journal (2013), County of Sonoma, Jones Day, ACORD 25 2025/12. Umbrella P&NC and vertical exhaustion not sourced yet; add when a reputable source is read.",
+  "notes": "Section 11 #3 (Warren, Nov 13 2026), third post of the additional insured cluster. Facts from IRMI, Claims Journal (2013), County of Sonoma, Jones Day, ACORD 25 2025/12. Umbrella P&NC and vertical exhaustion not sourced yet; add when a reputable source is read. Dec 25, 2026 refresh (AEO-RECOMMENDATIONS Section 11 #3): linked up to the additional insured pillar and new sibling posts; updated set.",
   "competing_sources": [
     {
       "url": "https://www.irmi.com/term/insurance-definitions/primary-and-noncontributory",
@@ -72,7 +72,8 @@
       "/blog/completed-operations-additional-insured/",
       "/blog/waiver-of-subrogation-coi/",
       "/blog/per-project-aggregate-coi/",
-      "/blog/how-to-check-a-contractor-coi/"
+      "/blog/how-to-check-a-contractor-coi/",
+      "/blog/additional-insured-endorsement/"
     ],
     "external_links": [
       "https://www.irmi.com/",
@@ -82,5 +83,6 @@
       "https://www.dfs.ny.gov/"
     ],
     "forsured_paragraph": "Forsured checks the primary and noncontributory endorsement behind every contractor COI against each project's requirements."
-  }
+  },
+  "pillar": "/blog/additional-insured-endorsement/"
 }

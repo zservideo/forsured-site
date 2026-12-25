@@ -2,7 +2,7 @@
 
 > It means your project gets its own general aggregate limit instead of sharing one with every job the contractor works that year. A per project aggregate comes from an endorsement such as CG 25 03, and the certificate's PRO-JECT box only summarizes it. Completed operations claims still share a separate aggregate.
 
-Published Nov 10, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/per-project-aggregate-coi/
+Published Nov 10, 2026, updated Dec 25, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/per-project-aggregate-coi/
 
 ![Sample: whose $2M is it?. A sample contractor certificate of insurance: Each occurrence $1M, meets the requirement; General aggregate $2M, Shared by every job; Per project aggregate PRO-JECT not checked, Ask for CG 25 03. Sample data only.](https://forsured.ai/blog/per-project-aggregate-coi/hero.png)
 
@@ -13,7 +13,7 @@ Published Nov 10, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: ht
 - ISO's standard form is CG 25 03. It covers ongoing operations at the scheduled projects and doesn't change the products-completed operations aggregate.
 - On the ACORD 25, look for the PRO-JECT box under GEN'L AGGREGATE LIMIT APPLIES PER, then ask for the endorsement and check its schedule names your project.
 
-Per project aggregate means the contractor's general liability aggregate applies separately to your project. Without it, one general aggregate limit covers every job the contractor works during the policy year, and claims on those other jobs use up the same limit your project is counting on.
+Per project aggregate means the contractor's general liability aggregate applies separately to your project. Without it, one general aggregate limit covers every job the contractor works during the policy year, and claims on those other jobs use up the same limit your project is counting on. Additional insured coverage draws on that same limit, which is why this post sits with our guide to the [additional insured endorsement](/blog/additional-insured-endorsement/).
 
 ## What is the general aggregate?
 

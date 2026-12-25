@@ -5520,7 +5520,7 @@ Forsured: construction insurance compliance software. https://forsured.ai · hel
 
 > It means your project gets its own general aggregate limit instead of sharing one with every job the contractor works that year. A per project aggregate comes from an endorsement such as CG 25 03, and the certificate's PRO-JECT box only summarizes it. Completed operations claims still share a separate aggregate.
 
-Published Nov 10, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/per-project-aggregate-coi/
+Published Nov 10, 2026, updated Dec 25, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/per-project-aggregate-coi/
 
 ![Sample: whose $2M is it?. A sample contractor certificate of insurance: Each occurrence $1M, meets the requirement; General aggregate $2M, Shared by every job; Per project aggregate PRO-JECT not checked, Ask for CG 25 03. Sample data only.](https://forsured.ai/blog/per-project-aggregate-coi/hero.png)
 
@@ -5531,7 +5531,7 @@ Published Nov 10, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: ht
 - ISO's standard form is CG 25 03. It covers ongoing operations at the scheduled projects and doesn't change the products-completed operations aggregate.
 - On the ACORD 25, look for the PRO-JECT box under GEN'L AGGREGATE LIMIT APPLIES PER, then ask for the endorsement and check its schedule names your project.
 
-Per project aggregate means the contractor's general liability aggregate applies separately to your project. Without it, one general aggregate limit covers every job the contractor works during the policy year, and claims on those other jobs use up the same limit your project is counting on.
+Per project aggregate means the contractor's general liability aggregate applies separately to your project. Without it, one general aggregate limit covers every job the contractor works during the policy year, and claims on those other jobs use up the same limit your project is counting on. Additional insured coverage draws on that same limit, which is why this post sits with our guide to the [additional insured endorsement](/blog/additional-insured-endorsement/).
 
 ### What is the general aggregate?
 
@@ -5758,7 +5758,7 @@ Forsured: construction insurance compliance software. https://forsured.ai · hel
 
 > Not with CG 20 10 alone. Since 1993, the standard additional insured endorsement covers only the contractor's ongoing operations. For claims about finished work, you need completed operations coverage from a second endorsement, usually CG 20 37, and it's the form most often missing from a contractor COI.
 
-Published Nov 6, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/completed-operations-additional-insured/
+Published Nov 6, 2026, updated Dec 25, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/completed-operations-additional-insured/
 
 ![Sample: AI box checked, only half the job covered. A sample contractor certificate of insurance: Additional insured Box checked, meets the requirement; CG 20 10: during the work Attached, meets the requirement; CG 20 37: after completion Not attached, No cover after the job. Sample data only.](https://forsured.ai/blog/completed-operations-additional-insured/hero.png)
 
@@ -5769,7 +5769,7 @@ Published Nov 6, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: htt
 - The 2013 editions cap both forms at what your contract requires, so the contract wording now matters as much as the form.
 - Check the products and completed operations aggregate on the certificate, and keep collecting certificates after turnover.
 
-A checked additional insured box on a contractor COI usually means CG 20 10, and CG 20 10 stops covering you the day the work is done. The claims a GC or owner worries about most often show up later: a roof that leaks after turnover, a stair that fails a year in. Covering those takes completed operations coverage, and that takes its own endorsement.
+A checked additional insured box on a contractor COI usually means CG 20 10, and CG 20 10 stops covering you the day the work is done. The claims a GC or owner worries about most often show up later: a roof that leaks after turnover, a stair that fails a year in. Covering those takes completed operations coverage, and that takes its own endorsement. This post is part of our guide to the [additional insured endorsement](/blog/additional-insured-endorsement/), and CG 20 37 uses the same caused in whole or in part test as CG 20 10.
 
 ### Why does CG 20 10 stop covering you at completion?
 
@@ -6028,7 +6028,7 @@ Forsured: construction insurance compliance software. https://forsured.ai · hel
 
 > It's the insurer's promise not to come after you once it pays a claim. A waiver of subrogation comes from an endorsement such as WC 00 03 13, not from the SUBR WVD box on the certificate, and it has to match a contract the contractor signed before the loss.
 
-Published Nov 4, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/waiver-of-subrogation-coi/
+Published Nov 4, 2026, updated Dec 25, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/waiver-of-subrogation-coi/
 
 ![Four checks on a waiver of subrogation: Does the contract require it, in writing?; Is there an endorsement behind the checkbox?; Does it name you, or apply blanket?; Is it on every policy the contract lists?](https://forsured.ai/blog/waiver-of-subrogation-coi/hero.png)
 
@@ -6039,7 +6039,7 @@ Published Nov 4, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: htt
 - The SUBR WVD box on the ACORD 25 is a summary. The waiver comes from the policy wording or an endorsement.
 - The workers' comp form, NCCI's WC 00 03 13, applies only to parties named in its schedule, and a premium charge may apply.
 
-A waiver of subrogation is an insurer's agreement not to go after a third party to recover what it paid on a claim. On a construction project, that third party is usually you: the owner or GC. Without the waiver, a contractor's insurer that pays for a loss could turn around and sue you to get its money back, even though the contractor promised in its contract not to.
+A waiver of subrogation is an insurer's agreement not to go after a third party to recover what it paid on a claim. On a construction project, that third party is usually you: the owner or GC. Without the waiver, a contractor's insurer that pays for a loss could turn around and sue you to get its money back, even though the contractor promised in its contract not to. Most project requirements ask for the waiver alongside the [additional insured endorsement](/blog/additional-insured-endorsement/), so the two are usually checked together.
 
 ### What is subrogation?
 
@@ -6321,7 +6321,7 @@ Forsured: construction insurance compliance software. https://forsured.ai · hel
 
 > It means the policy adds whoever a written contract requires, without naming anyone. Whether "per written contract" covers you depends on the endorsement's wording, whether your contract is with the named insured, and whether it was signed before the loss. CG 20 33 and CG 20 38 answer the first question differently.
 
-Published Oct 30, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/per-written-contract-additional-insured/
+Published Oct 30, 2026, updated Dec 25, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/per-written-contract-additional-insured/
 
 ![Four checks on a “per written contract” endorsement: Whose contract counts?; Signed before the loss?; Does it require you as additional insured?; Endorsement in hand, not just the certificate?](https://forsured.ai/blog/per-written-contract-additional-insured/hero.png)
 
@@ -6333,7 +6333,7 @@ Published Oct 30, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: ht
 - Courts also look at whether the agreement was in writing, signed before the loss, and actually required additional insured status.
 - A certificate doesn't create additional insured status. Get the endorsement and keep the signed contract on file.
 
-"Per written contract" means the policy adds as an additional insured whoever a written contract requires it to add, instead of naming each party on a schedule. That's what makes an endorsement a blanket additional insured endorsement. It's convenient: one endorsement covers every owner and GC a contractor works for. But it only covers you if your project fits the endorsement's exact words, and those words differ more than most people expect.
+"Per written contract" means the policy adds as an additional insured whoever a written contract requires it to add, instead of naming each party on a schedule. That's what makes an endorsement a blanket additional insured endorsement. It's convenient: one endorsement covers every owner and GC a contractor works for. But it only covers you if your project fits the endorsement's exact words, and those words differ more than most people expect. This post is part of our guide to the [additional insured endorsement](/blog/additional-insured-endorsement/), and our post on the [blanket additional insured endorsement](/blog/blanket-additional-insured-endorsement/) covers how blanket forms compare with scheduled ones.
 
 As [IA Magazine](https://www.iamagazine.com/strategies/coi-requests-is-there-a-blanket-additional-insured-endorsement) put it, "There is no such thing as a blanket additional insured endorsement." ISO offers several automatic forms, and they differ greatly. Insurers write their own versions too. The [County of Sonoma's insurance guide](https://sonomacounty.gov/administrative-support-and-fiscal-services/human-resources/divisions-and-units/liability-and-insurance/insurance/help-and-support/contract-insurance-requirements-reference-guide/additional-insured-endorsements) notes that many blanket additional insured endorsements are insurer proprietary forms, not ISO forms, and that each one has to be read against the contract.
 
@@ -6535,7 +6535,7 @@ Forsured: construction insurance compliance software. https://forsured.ai · hel
 
 > It means the contractor's policy pays first and doesn't ask your policy to share the loss. Primary and noncontributory comes from an endorsement such as CG 20 01, not from the certificate, and that endorsement applies only when a written contract requires it and only to the general liability policy.
 
-Published Oct 28, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/primary-and-noncontributory/
+Published Oct 28, 2026, updated Dec 25, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/primary-and-noncontributory/
 
 ![Primary and noncontributory, checked. A sample contractor certificate of insurance: General liability $1M / $2M, meets the requirement; Additional insured CG 20 10 / CG 20 37, meets the requirement; Primary and noncontributory CG 20 01, meets the requirement; Umbrella $10M, Not primary wording. CG 20 01 covers the general liability policy only. The umbrella needs its own primary and noncontributory wording.](https://forsured.ai/blog/primary-and-noncontributory/hero.png)
 
@@ -6546,7 +6546,7 @@ Published Oct 28, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: ht
 - It's created by an endorsement on the contractor's general liability policy, such as ISO's CG 20 01. The ACORD 25 has no field for it.
 - CG 20 01 applies only when a written contract requires it, and only to the general liability policy, not an attached umbrella.
 
-Read the insurance section of almost any construction contract and you'll find the same phrase: additional insured coverage "on a primary and noncontributory basis." It's so common it reads like boilerplate. It isn't. Primary and noncontributory decides whose insurance pays first when a contractor's work causes a loss, and whether your own policy gets pulled in to share it.
+Read the insurance section of almost any construction contract and you'll find the same phrase: additional insured coverage "on a primary and noncontributory basis." It's so common it reads like boilerplate. It isn't. Primary and noncontributory decides whose insurance pays first when a contractor's work causes a loss, and whether your own policy gets pulled in to share it. It works hand in hand with the additional insured coverage explained in our guide to the [additional insured endorsement](/blog/additional-insured-endorsement/).
 
 ### What does primary and noncontributory mean?
 
@@ -6756,7 +6756,7 @@ Forsured: construction insurance compliance software. https://forsured.ai · hel
 
 > No. A certificate of insurance is evidence that a contractor bought certain policies on the day it was issued, and the form says it confers no rights on you. Proof of coverage lives in the policy and its endorsements, so a contractor COI only works as a starting point for checking them.
 
-Published Oct 27, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/compliance-isnt-coverage/
+Published Oct 27, 2026, updated Dec 25, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/compliance-isnt-coverage/
 
 ![A COI on file isn't proof of coverage. A sample contractor certificate of insurance: General liability $1M / $2M, meets the requirement; Auto liability $1M, meets the requirement; Umbrella $5M, Below $10M required; Additional insured Box checked, No endorsement; Workers' comp Statutory, meets the requirement. The certificate says additional insured. The policy has no endorsement that makes it true.](https://forsured.ai/blog/compliance-isnt-coverage/hero.png)
 
@@ -6823,6 +6823,8 @@ The only proof of coverage for those risks is the policy itself: the declaration
 A checked additional insured box doesn't make you an additional insured. The ACORD 25 says that if the certificate holder is an additional insured, the policy must have additional insured provisions or be endorsed, and that a statement on the certificate doesn't replace the endorsement.
 
 The endorsement's wording matters too. Forms change often, a point Christopher Ruggiero of [Cullen and Dykman](https://www.cullenllp.com/blog/partner-and-construction-litigation-chair-christopher-ruggiero-to-speak-at-the-2026-irmi-construction-risk-conference-crc/) made at IRMI's 2026 Construction Risk Conference: the coverage you negotiate only holds if the endorsement on the policy matches it. Check that additional insured status covers [completed operations](/blog/completed-operations-additional-insured/), and whether it applies only where a [written contract requires it](/blog/per-written-contract-additional-insured/).
+
+Our guide to the [additional insured endorsement](/blog/additional-insured-endorsement/) covers which forms to ask for, from CG 20 10 for ongoing work to blanket forms.
 
 ### What should you check against your project requirements instead?
 

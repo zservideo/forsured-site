@@ -92,10 +92,10 @@
       "url": "https://www.dfs.ny.gov/system/files/documents/2025/12/acord-25-2025-12-liability.pdf"
     }
   ],
-  "updated": "2026-11-13T13:00:00-05:00"
+  "updated": "2026-12-25T07:00:00-05:00"
 }
 ---
-A checked additional insured box on a contractor COI usually means CG 20 10, and CG 20 10 stops covering you the day the work is done. The claims a GC or owner worries about most often show up later: a roof that leaks after turnover, a stair that fails a year in. Covering those takes completed operations coverage, and that takes its own endorsement.
+A checked additional insured box on a contractor COI usually means CG 20 10, and CG 20 10 stops covering you the day the work is done. The claims a GC or owner worries about most often show up later: a roof that leaks after turnover, a stair that fails a year in. Covering those takes completed operations coverage, and that takes its own endorsement. This post is part of our guide to the [additional insured endorsement](/blog/additional-insured-endorsement/), and CG 20 37 uses the same caused in whole or in part test as CG 20 10.
 
 ## Why does CG 20 10 stop covering you at completion?
 

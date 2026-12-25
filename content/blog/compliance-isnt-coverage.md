@@ -114,7 +114,7 @@
       "url": "https://www.wtwco.com/en-us/insights/2026/10/insurance-marketplace-realities-2027-construction"
     }
   ],
-  "updated": "2026-11-13T12:00:00-05:00"
+  "updated": "2026-12-25T07:00:00-05:00"
 }
 ---
 Every general contractor has a folder of contractor COIs. Most were looked at once, by someone in a hurry, when the contractor was onboarded. That folder feels like proof of coverage. It isn't, and the reasons are written on the certificate itself.
@@ -169,6 +169,8 @@ The only proof of coverage for those risks is the policy itself: the declaration
 A checked additional insured box doesn't make you an additional insured. The ACORD 25 says that if the certificate holder is an additional insured, the policy must have additional insured provisions or be endorsed, and that a statement on the certificate doesn't replace the endorsement.
 
 The endorsement's wording matters too. Forms change often, a point Christopher Ruggiero of [Cullen and Dykman](https://www.cullenllp.com/blog/partner-and-construction-litigation-chair-christopher-ruggiero-to-speak-at-the-2026-irmi-construction-risk-conference-crc/) made at IRMI's 2026 Construction Risk Conference: the coverage you negotiate only holds if the endorsement on the policy matches it. Check that additional insured status covers [completed operations](/blog/completed-operations-additional-insured/), and whether it applies only where a [written contract requires it](/blog/per-written-contract-additional-insured/).
+
+Our guide to the [additional insured endorsement](/blog/additional-insured-endorsement/) covers which forms to ask for, from CG 20 10 for ongoing work to blanket forms.
 
 ## What should you check against your project requirements instead?
 

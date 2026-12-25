@@ -84,10 +84,10 @@
       "url": "https://www.dfs.ny.gov/system/files/documents/2025/12/acord-25-2025-12-liability.pdf"
     }
   ],
-  "updated": "2026-11-13T17:00:00-05:00"
+  "updated": "2026-12-25T07:00:00-05:00"
 }
 ---
-A waiver of subrogation is an insurer's agreement not to go after a third party to recover what it paid on a claim. On a construction project, that third party is usually you: the owner or GC. Without the waiver, a contractor's insurer that pays for a loss could turn around and sue you to get its money back, even though the contractor promised in its contract not to.
+A waiver of subrogation is an insurer's agreement not to go after a third party to recover what it paid on a claim. On a construction project, that third party is usually you: the owner or GC. Without the waiver, a contractor's insurer that pays for a loss could turn around and sue you to get its money back, even though the contractor promised in its contract not to. Most project requirements ask for the waiver alongside the [additional insured endorsement](/blog/additional-insured-endorsement/), so the two are usually checked together.
 
 ## What is subrogation?
 

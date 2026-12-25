@@ -2,7 +2,7 @@
 
 > No. A certificate of insurance is evidence that a contractor bought certain policies on the day it was issued, and the form says it confers no rights on you. Proof of coverage lives in the policy and its endorsements, so a contractor COI only works as a starting point for checking them.
 
-Published Oct 27, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/compliance-isnt-coverage/
+Published Oct 27, 2026, updated Dec 25, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/compliance-isnt-coverage/
 
 ![A COI on file isn't proof of coverage. A sample contractor certificate of insurance: General liability $1M / $2M, meets the requirement; Auto liability $1M, meets the requirement; Umbrella $5M, Below $10M required; Additional insured Box checked, No endorsement; Workers' comp Statutory, meets the requirement. The certificate says additional insured. The policy has no endorsement that makes it true.](https://forsured.ai/blog/compliance-isnt-coverage/hero.png)
 
@@ -69,6 +69,8 @@ The only proof of coverage for those risks is the policy itself: the declaration
 A checked additional insured box doesn't make you an additional insured. The ACORD 25 says that if the certificate holder is an additional insured, the policy must have additional insured provisions or be endorsed, and that a statement on the certificate doesn't replace the endorsement.
 
 The endorsement's wording matters too. Forms change often, a point Christopher Ruggiero of [Cullen and Dykman](https://www.cullenllp.com/blog/partner-and-construction-litigation-chair-christopher-ruggiero-to-speak-at-the-2026-irmi-construction-risk-conference-crc/) made at IRMI's 2026 Construction Risk Conference: the coverage you negotiate only holds if the endorsement on the policy matches it. Check that additional insured status covers [completed operations](/blog/completed-operations-additional-insured/), and whether it applies only where a [written contract requires it](/blog/per-written-contract-additional-insured/).
+
+Our guide to the [additional insured endorsement](/blog/additional-insured-endorsement/) covers which forms to ask for, from CG 20 10 for ongoing work to blanket forms.
 
 ## What should you check against your project requirements instead?
 

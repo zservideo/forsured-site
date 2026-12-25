@@ -88,10 +88,10 @@
       "url": "https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/berkleys-lawsuit-accuses-trisura-of-refusing-a-project-owners-defense-580981.aspx"
     }
   ],
-  "updated": "2026-11-13T15:00:00-05:00"
+  "updated": "2026-12-25T07:00:00-05:00"
 }
 ---
-"Per written contract" means the policy adds as an additional insured whoever a written contract requires it to add, instead of naming each party on a schedule. That's what makes an endorsement a blanket additional insured endorsement. It's convenient: one endorsement covers every owner and GC a contractor works for. But it only covers you if your project fits the endorsement's exact words, and those words differ more than most people expect.
+"Per written contract" means the policy adds as an additional insured whoever a written contract requires it to add, instead of naming each party on a schedule. That's what makes an endorsement a blanket additional insured endorsement. It's convenient: one endorsement covers every owner and GC a contractor works for. But it only covers you if your project fits the endorsement's exact words, and those words differ more than most people expect. This post is part of our guide to the [additional insured endorsement](/blog/additional-insured-endorsement/), and our post on the [blanket additional insured endorsement](/blog/blanket-additional-insured-endorsement/) covers how blanket forms compare with scheduled ones.
 
 As [IA Magazine](https://www.iamagazine.com/strategies/coi-requests-is-there-a-blanket-additional-insured-endorsement) put it, "There is no such thing as a blanket additional insured endorsement." ISO offers several automatic forms, and they differ greatly. Insurers write their own versions too. The [County of Sonoma's insurance guide](https://sonomacounty.gov/administrative-support-and-fiscal-services/human-resources/divisions-and-units/liability-and-insurance/insurance/help-and-support/contract-insurance-requirements-reference-guide/additional-insured-endorsements) notes that many blanket additional insured endorsements are insurer proprietary forms, not ISO forms, and that each one has to be read against the contract.
 

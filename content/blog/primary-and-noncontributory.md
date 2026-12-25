@@ -113,10 +113,10 @@
       "url": "https://www.cullenllp.com/blog/partner-and-construction-litigation-chair-christopher-ruggiero-to-speak-at-the-2026-irmi-construction-risk-conference-crc/"
     }
   ],
-  "updated": "2026-11-13T16:00:00-05:00"
+  "updated": "2026-12-25T07:00:00-05:00"
 }
 ---
-Read the insurance section of almost any construction contract and you'll find the same phrase: additional insured coverage "on a primary and noncontributory basis." It's so common it reads like boilerplate. It isn't. Primary and noncontributory decides whose insurance pays first when a contractor's work causes a loss, and whether your own policy gets pulled in to share it.
+Read the insurance section of almost any construction contract and you'll find the same phrase: additional insured coverage "on a primary and noncontributory basis." It's so common it reads like boilerplate. It isn't. Primary and noncontributory decides whose insurance pays first when a contractor's work causes a loss, and whether your own policy gets pulled in to share it. It works hand in hand with the additional insured coverage explained in our guide to the [additional insured endorsement](/blog/additional-insured-endorsement/).
 
 ## What does primary and noncontributory mean?
 

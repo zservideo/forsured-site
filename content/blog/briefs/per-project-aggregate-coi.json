@@ -34,7 +34,7 @@
       "kd": null
     }
   ],
-  "notes": "Section 11 #3 (Warren, Nov 13 2026), fifth post of the additional insured cluster. Facts from IRMI (2 terms), CG 25 03 05 09 (NY OGS), Insureon (Jul 20 2026), ACORD 25 2025/12. Removed the earlier claim that a schedule can say 'all projects': the form doesn't say that. Products-completed per project form not named; IRMI names no number.",
+  "notes": "Section 11 #3 (Warren, Nov 13 2026), fifth post of the additional insured cluster. Facts from IRMI (2 terms), CG 25 03 05 09 (NY OGS), Insureon (Jul 20 2026), ACORD 25 2025/12. Removed the earlier claim that a schedule can say 'all projects': the form doesn't say that. Products-completed per project form not named; IRMI names no number. Dec 25, 2026 refresh (AEO-RECOMMENDATIONS Section 11 #3): linked up to the additional insured pillar and new sibling posts; updated set.",
   "competing_sources": [
     {
       "url": "https://www.insureon.com/small-business-insurance/general-liability/per-project-aggregate-endorsement",
@@ -77,7 +77,8 @@
       "/blog/per-written-contract-additional-insured/",
       "/blog/primary-and-noncontributory/",
       "/blog/waiver-of-subrogation-coi/",
-      "/blog/how-to-check-a-contractor-coi/"
+      "/blog/how-to-check-a-contractor-coi/",
+      "/blog/additional-insured-endorsement/"
     ],
     "external_links": [
       "https://www.irmi.com/",
@@ -86,5 +87,6 @@
       "https://www.dfs.ny.gov/"
     ],
     "forsured_paragraph": "Forsured checks each contractor COI against your project requirements, including the per project aggregate endorsement behind the limits shown."
-  }
+  },
+  "pillar": "/blog/additional-insured-endorsement/"
 }

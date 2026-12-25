@@ -2,7 +2,7 @@
 
 > It means the policy adds whoever a written contract requires, without naming anyone. Whether "per written contract" covers you depends on the endorsement's wording, whether your contract is with the named insured, and whether it was signed before the loss. CG 20 33 and CG 20 38 answer the first question differently.
 
-Published Oct 30, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/per-written-contract-additional-insured/
+Published Oct 30, 2026, updated Dec 25, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/per-written-contract-additional-insured/
 
 ![Four checks on a “per written contract” endorsement: Whose contract counts?; Signed before the loss?; Does it require you as additional insured?; Endorsement in hand, not just the certificate?](https://forsured.ai/blog/per-written-contract-additional-insured/hero.png)
 
@@ -14,7 +14,7 @@ Published Oct 30, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: ht
 - Courts also look at whether the agreement was in writing, signed before the loss, and actually required additional insured status.
 - A certificate doesn't create additional insured status. Get the endorsement and keep the signed contract on file.
 
-"Per written contract" means the policy adds as an additional insured whoever a written contract requires it to add, instead of naming each party on a schedule. That's what makes an endorsement a blanket additional insured endorsement. It's convenient: one endorsement covers every owner and GC a contractor works for. But it only covers you if your project fits the endorsement's exact words, and those words differ more than most people expect.
+"Per written contract" means the policy adds as an additional insured whoever a written contract requires it to add, instead of naming each party on a schedule. That's what makes an endorsement a blanket additional insured endorsement. It's convenient: one endorsement covers every owner and GC a contractor works for. But it only covers you if your project fits the endorsement's exact words, and those words differ more than most people expect. This post is part of our guide to the [additional insured endorsement](/blog/additional-insured-endorsement/), and our post on the [blanket additional insured endorsement](/blog/blanket-additional-insured-endorsement/) covers how blanket forms compare with scheduled ones.
 
 As [IA Magazine](https://www.iamagazine.com/strategies/coi-requests-is-there-a-blanket-additional-insured-endorsement) put it, "There is no such thing as a blanket additional insured endorsement." ISO offers several automatic forms, and they differ greatly. Insurers write their own versions too. The [County of Sonoma's insurance guide](https://sonomacounty.gov/administrative-support-and-fiscal-services/human-resources/divisions-and-units/liability-and-insurance/insurance/help-and-support/contract-insurance-requirements-reference-guide/additional-insured-endorsements) notes that many blanket additional insured endorsements are insurer proprietary forms, not ISO forms, and that each one has to be read against the contract.
 
