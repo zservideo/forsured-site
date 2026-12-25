@@ -103,7 +103,14 @@ function previewWeeklyDigest(monday) {
 //                                       in that thread, with the earlier message quoted below. Use it to
 //                                       follow up on Zach's OWN sent mail (a plain reply would go to Zach).
 //   "images": [{"cid": "hero", "url": "https://..."}]   optional inline images, use src="cid:hero"
+//   "attachments": [{"driveFileId": "1LGT...", "name": "Deck.pdf", "asPdf": true}]
+//                                       optional file attachments from Drive. asPdf exports a Slides/Docs
+//                                       file as a fresh PDF at draft time; otherwise the file is attached as is.
 // }
+//
+// Sheet refresh job (added 2026-12-05). No email; replaces a Google Sheet's first tab with a CSV:
+// { "sheetUpdate": { "spreadsheetId": "1Uud...", "csv": "rule,category,...\n..." } }
+// Used for the live do-not-contact list Upwind reads, so its link never changes.
 function processOutbox() {
   const lock = LockService.getScriptLock();
   if (!lock.tryLock(5000)) return;
@@ -117,8 +124,13 @@ function processOutbox() {
       if (!/\.json$/i.test(file.getName())) continue;
       try {
         const job = JSON.parse(file.getBlob().getDataAsString('UTF-8'));
-        const draft = makeDraft_(job);
-        file.setDescription('Draft created ' + new Date().toISOString() + ' id ' + draft.getId());
+        if (job.sheetUpdate) {
+          const rows = updateSheet_(job.sheetUpdate);
+          file.setDescription('Sheet updated ' + new Date().toISOString() + ' rows ' + rows);
+        } else {
+          const draft = makeDraft_(job);
+          file.setDescription('Draft created ' + new Date().toISOString() + ' id ' + draft.getId());
+        }
         file.moveTo(done);
       } catch (err) {
         file.setDescription('Failed ' + new Date().toISOString() + ': ' + err);
@@ -140,6 +152,8 @@ function makeDraft_(job) {
   if (job.bcc) opts.bcc = job.bcc;
   const images = inlineImages_(job.images);
   if (images) opts.inlineImages = images;
+  const files = attachments_(job.attachments);
+  if (files.length) opts.attachments = files;
 
   if (job.replyToMessageId && job.replyInThread) return threadedDraft_(job, html, text);
   if (job.replyToMessageId) {
@@ -171,6 +185,8 @@ function threadedDraft_(job, html, text) {
   }
   const b64 = (str) => Utilities.base64Encode(str, Utilities.Charset.UTF_8).replace(/.{76}/g, '$&\r\n');
   const boundary = 'fsd' + Utilities.getUuid().replace(/-/g, '');
+  const files = attachments_(job.attachments);
+  const outer = files.length ? 'fsm' + Utilities.getUuid().replace(/-/g, '') : null;
   const mime = [
     'From: "' + FROM_NAME + '" <' + Session.getActiveUser().getEmail() + '>',
     'To: ' + job.to,
@@ -179,6 +195,7 @@ function threadedDraft_(job, html, text) {
     'Subject: ' + encodedWords_(subject),
     ...(ref ? ['In-Reply-To: ' + ref, 'References: ' + (prior ? prior + ' ' : '') + ref] : []),
     'MIME-Version: 1.0',
+    ...(outer ? ['Content-Type: multipart/mixed; boundary="' + outer + '"', '', '--' + outer] : []),
     'Content-Type: multipart/alternative; boundary="' + boundary + '"',
     '',
     '--' + boundary,
@@ -192,6 +209,15 @@ function threadedDraft_(job, html, text) {
     '',
     b64(body),
     '--' + boundary + '--',
+    ...files.flatMap((f) => [
+      '--' + outer,
+      'Content-Type: ' + f.getContentType() + '; name="' + f.getName() + '"',
+      'Content-Disposition: attachment; filename="' + f.getName() + '"',
+      'Content-Transfer-Encoding: base64',
+      '',
+      Utilities.base64Encode(f.getBytes()).replace(/.{76}/g, '$&\r\n'),
+    ]),
+    ...(outer ? ['--' + outer + '--'] : []),
   ].join('\r\n');
   const draft = Gmail.Users.Drafts.create(
     { message: { raw: Utilities.base64EncodeWebSafe(mime), threadId: msg.getThread().getId() } }, 'me');
@@ -457,6 +483,31 @@ function inlineImages_(list) {
   const out = {};
   list.forEach((img) => { out[img.cid] = UrlFetchApp.fetch(img.url).getBlob().setName(img.cid); });
   return out;
+}
+
+// Drive files to attach. asPdf exports Slides/Docs/Sheets as a PDF at draft time, so a deck is
+// always the latest version. Anything else is attached as stored.
+function attachments_(list) {
+  if (!list || !list.length) return [];
+  return list.map((a) => {
+    const file = DriveApp.getFileById(a.driveFileId);
+    const blob = a.asPdf ? file.getAs('application/pdf') : file.getBlob();
+    return blob.setName(a.name || (a.asPdf ? file.getName() + '.pdf' : file.getName()));
+  });
+}
+
+// Replace the first tab of a spreadsheet with CSV rows. Returns the row count written.
+function updateSheet_(u) {
+  if (!u.spreadsheetId || !u.csv) throw new Error('sheetUpdate needs spreadsheetId and csv');
+  const rows = Utilities.parseCsv(u.csv);
+  if (!rows.length) throw new Error('sheetUpdate csv is empty');
+  const width = Math.max.apply(null, rows.map((r) => r.length));
+  const data = rows.map((r) => r.concat(Array(width - r.length).fill('')));
+  const sheet = SpreadsheetApp.openById(u.spreadsheetId).getSheets()[0];
+  sheet.clearContents();
+  sheet.getRange(1, 1, data.length, width).setValues(data);
+  SpreadsheetApp.flush();
+  return data.length;
 }
 
 function subfolder_(parent, name) {
