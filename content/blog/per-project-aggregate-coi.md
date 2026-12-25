@@ -96,10 +96,10 @@
       "url": "https://www.dfs.ny.gov/system/files/documents/2025/12/acord-25-2025-12-liability.pdf"
     }
   ],
-  "updated": "2026-11-13T17:30:00-05:00"
+  "updated": "2026-12-25T07:00:00-05:00"
 }
 ---
-Per project aggregate means the contractor's general liability aggregate applies separately to your project. Without it, one general aggregate limit covers every job the contractor works during the policy year, and claims on those other jobs use up the same limit your project is counting on.
+Per project aggregate means the contractor's general liability aggregate applies separately to your project. Without it, one general aggregate limit covers every job the contractor works during the policy year, and claims on those other jobs use up the same limit your project is counting on. Additional insured coverage draws on that same limit, which is why this post sits with our guide to the [additional insured endorsement](/blog/additional-insured-endorsement/).
 
 ## What is the general aggregate?
 

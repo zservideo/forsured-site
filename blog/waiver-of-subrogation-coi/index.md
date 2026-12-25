@@ -2,7 +2,7 @@
 
 > It's the insurer's promise not to come after you once it pays a claim. A waiver of subrogation comes from an endorsement such as WC 00 03 13, not from the SUBR WVD box on the certificate, and it has to match a contract the contractor signed before the loss.
 
-Published Nov 4, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/waiver-of-subrogation-coi/
+Published Nov 4, 2026, updated Dec 25, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/waiver-of-subrogation-coi/
 
 ![Four checks on a waiver of subrogation: Does the contract require it, in writing?; Is there an endorsement behind the checkbox?; Does it name you, or apply blanket?; Is it on every policy the contract lists?](https://forsured.ai/blog/waiver-of-subrogation-coi/hero.png)
 
@@ -13,7 +13,7 @@ Published Nov 4, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: htt
 - The SUBR WVD box on the ACORD 25 is a summary. The waiver comes from the policy wording or an endorsement.
 - The workers' comp form, NCCI's WC 00 03 13, applies only to parties named in its schedule, and a premium charge may apply.
 
-A waiver of subrogation is an insurer's agreement not to go after a third party to recover what it paid on a claim. On a construction project, that third party is usually you: the owner or GC. Without the waiver, a contractor's insurer that pays for a loss could turn around and sue you to get its money back, even though the contractor promised in its contract not to.
+A waiver of subrogation is an insurer's agreement not to go after a third party to recover what it paid on a claim. On a construction project, that third party is usually you: the owner or GC. Without the waiver, a contractor's insurer that pays for a loss could turn around and sue you to get its money back, even though the contractor promised in its contract not to. Most project requirements ask for the waiver alongside the [additional insured endorsement](/blog/additional-insured-endorsement/), so the two are usually checked together.
 
 ## What is subrogation?
 

@@ -34,7 +34,7 @@
       "kd": null
     }
   ],
-  "notes": "Section 11 #3 (Warren, Nov 13 2026), second post of the additional insured cluster. Facts from Jones Day (Gilbane), IRMI (case survey), IA Magazine (CG 20 33 vs CG 20 38), County of Sonoma, Insurance Business (Berkley v. Trisura). IRMI's case list is from 2014; cases not re-checked for later history. Neither source states ongoing vs completed operations scope for CG 20 33 or CG 20 38.",
+  "notes": "Section 11 #3 (Warren, Nov 13 2026), second post of the additional insured cluster. Facts from Jones Day (Gilbane), IRMI (case survey), IA Magazine (CG 20 33 vs CG 20 38), County of Sonoma, Insurance Business (Berkley v. Trisura). IRMI's case list is from 2014; cases not re-checked for later history. Neither source states ongoing vs completed operations scope for CG 20 33 or CG 20 38. Dec 25, 2026 refresh (AEO-RECOMMENDATIONS Section 11 #3): linked up to the additional insured pillar and new sibling posts; updated set.",
   "competing_sources": [
     {
       "url": "https://www.jonesday.com/en/insights/2018/04/dont-sleep-on-this-new-york-high-court-addresses-s",
@@ -93,7 +93,9 @@
       "/blog/completed-operations-additional-insured/",
       "/blog/primary-and-noncontributory/",
       "/blog/how-to-check-a-contractor-coi/",
-      "/coi-requirements/"
+      "/coi-requirements/",
+      "/blog/additional-insured-endorsement/",
+      "/blog/blanket-additional-insured-endorsement/"
     ],
     "external_links": [
       "https://www.jonesday.com/",
@@ -103,5 +105,6 @@
       "https://www.insurancebusinessmag.com/"
     ],
     "forsured_paragraph": "Forsured reads the endorsements behind each contractor COI and flags per written contract wording that doesn't reach every party the project requirements name."
-  }
+  },
+  "pillar": "/blog/additional-insured-endorsement/"
 }

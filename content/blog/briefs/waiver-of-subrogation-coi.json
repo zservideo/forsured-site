@@ -34,7 +34,7 @@
       "kd": null
     }
   ],
-  "notes": "Section 11 #3 (Warren, Nov 13 2026), fourth post of the additional insured cluster. Facts from IRMI, NCRB WC 00 03 13 instructions, Tennessee bulletin (May 2015), ACORD 25 2025/12. ISO's general liability waiver form not named: its source page failed to load. Add once read.",
+  "notes": "Section 11 #3 (Warren, Nov 13 2026), fourth post of the additional insured cluster. Facts from IRMI, NCRB WC 00 03 13 instructions, Tennessee bulletin (May 2015), ACORD 25 2025/12. ISO's general liability waiver form not named: its source page failed to load. Add once read. Dec 25, 2026 refresh (AEO-RECOMMENDATIONS Section 11 #3): linked up to the additional insured pillar and new sibling posts; updated set.",
   "competing_sources": [
     {
       "url": "https://www.irmi.com/term/insurance-definitions/waiver-of-subrogation",
@@ -69,7 +69,8 @@
       "/blog/per-written-contract-additional-insured/",
       "/blog/primary-and-noncontributory/",
       "/blog/completed-operations-additional-insured/",
-      "/blog/how-to-check-a-contractor-coi/"
+      "/blog/how-to-check-a-contractor-coi/",
+      "/blog/additional-insured-endorsement/"
     ],
     "external_links": [
       "https://www.irmi.com/",
@@ -78,5 +79,6 @@
       "https://www.dfs.ny.gov/"
     ],
     "forsured_paragraph": "Forsured checks each contractor COI against the coverage a project actually requires, including the waiver of subrogation endorsements behind the checkboxes."
-  }
+  },
+  "pillar": "/blog/additional-insured-endorsement/"
 }

@@ -2,7 +2,7 @@
 
 > Not with CG 20 10 alone. Since 1993, the standard additional insured endorsement covers only the contractor's ongoing operations. For claims about finished work, you need completed operations coverage from a second endorsement, usually CG 20 37, and it's the form most often missing from a contractor COI.
 
-Published Nov 6, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/completed-operations-additional-insured/
+Published Nov 6, 2026, updated Dec 25, 2026 by Forsured. COI basics. Source: https://forsured.ai/blog/completed-operations-additional-insured/
 
 ![Sample: AI box checked, only half the job covered. A sample contractor certificate of insurance: Additional insured Box checked, meets the requirement; CG 20 10: during the work Attached, meets the requirement; CG 20 37: after completion Not attached, No cover after the job. Sample data only.](https://forsured.ai/blog/completed-operations-additional-insured/hero.png)
 
@@ -13,7 +13,7 @@ Published Nov 6, 2026, updated Nov 13, 2026 by Forsured. COI basics. Source: htt
 - The 2013 editions cap both forms at what your contract requires, so the contract wording now matters as much as the form.
 - Check the products and completed operations aggregate on the certificate, and keep collecting certificates after turnover.
 
-A checked additional insured box on a contractor COI usually means CG 20 10, and CG 20 10 stops covering you the day the work is done. The claims a GC or owner worries about most often show up later: a roof that leaks after turnover, a stair that fails a year in. Covering those takes completed operations coverage, and that takes its own endorsement.
+A checked additional insured box on a contractor COI usually means CG 20 10, and CG 20 10 stops covering you the day the work is done. The claims a GC or owner worries about most often show up later: a roof that leaks after turnover, a stair that fails a year in. Covering those takes completed operations coverage, and that takes its own endorsement. This post is part of our guide to the [additional insured endorsement](/blog/additional-insured-endorsement/), and CG 20 37 uses the same caused in whole or in part test as CG 20 10.
 
 ## Why does CG 20 10 stop covering you at completion?
 
