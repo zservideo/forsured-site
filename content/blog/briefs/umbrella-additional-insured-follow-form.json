@@ -1,0 +1,61 @@
+{
+  "slug": "umbrella-additional-insured-follow-form",
+  "type": "evergreen",
+  "reader": "GC risk or compliance manager, or owner's rep, whose project requirements call for umbrella or excess limits and additional insured status, and who sees 'follow form' on a contractor COI",
+  "pillar": "/blog/additional-insured-endorsement/",
+  "questions": [
+    "Does a contractor's umbrella policy cover me as an additional insured?",
+    "What does follow form mean on an umbrella or excess policy?",
+    "Is umbrella additional insured coverage primary and noncontributory?"
+  ],
+  "target_keywords": [
+    { "kw": "umbrella additional insured", "vol": null, "kd": null },
+    { "kw": "follow form", "vol": null, "kd": null },
+    { "kw": "other insurance", "vol": null, "kd": null },
+    { "kw": "primary and noncontributory", "vol": null, "kd": null },
+    { "kw": "excess policy", "vol": null, "kd": null }
+  ],
+  "notes": "Sprint queue empty or blocked and every Section 10 question except Procore (#8, plan only) now has a post, so this is an uncovered evergreen in the additional insured cluster: umbrella limits are the first gap in common-contractor-coi-gaps, and no post explains whether AI status and P&NC carry up. Sources read Dec 28, 2026: IRMI, Gregory Podolak, Jun 30, 2017 (follow form adopts primary terms except where excess differs; many excess policies have no follow-form language, so AI depends on Who Is an Insured; excess sits over AI's own primary; transfer-of-rights clause can defeat a CGL-only waiver; contracts should spell out AI terms; AI usually verified only by certificates and endorsements); IRMI, Craig Stanovich, Jul 14, 2017 (follow-form umbrellas don't follow the other insurance condition; primary doesn't mean first dollar; landlord example; ISO noncontributory endorsements affect contribution, not order; look for umbrella wording that makes it primary and noncontributory); Bovis Lend Lease LMB v. Great American Ins. Co., 53 AD3d 140 (App. Div. 1st Dept Apr 10, 2008) (umbrella AI coverage excess to the CM's and GC's own primary policies despite trade contract requiring primary; priority controlled by policy terms, not the trade contract; premium comparison); Barnes & Thornburg, Kenneth Gorenberg, Aug 7, 2024 (Michigan state court enforced umbrella P&NC wording after a $6M verdict; contract should say AI coverage is P&NC; primary and any excess or umbrella should state it); American Global, Nathan Baumgartner, Jul 20, 2026, sponsored content on Construction Dive (most follow-form excess recognizes underlying AIs; per-project aggregates and cancellation notice don't automatically carry up; exclusions such as XCU, residential, EIFS; manuscript forms). Carlton Fields Amerisure v. Selective post read for structure; not cited because the page showed no date or byline.",
+  "competing_sources": [
+    { "url": "https://www.irmi.com/articles/expert-commentary/additional-insured-coverage-under-excess-policies", "title": "Additional Insured Coverage under Excess Policies (IRMI, 2017)", "h2s": ["Unique Considerations for Additional Insured Coverage on Excess Insurance", "Coverage Gaps to Look for", "Possible Modifications to Excess Policies", "When Modifications of Additional Insured Coverage Cannot Be Made"], "faqs": [], "what_they_cover_that_we_dont": "Insurer-side modification options.", "what_we_cover_that_they_dont": "COI checks, contract wording, recent cases." },
+    { "url": "https://irmi.com/articles/expert-commentary/commercial-umbrellas-and-the-demand-for-primary-and-noncontributory", "title": "Commercial Umbrellas and the Demand for Primary and Noncontributory (IRMI, 2017)", "h2s": ["Primary Means First", "Primary Does Not Mean First Dollar", "Contribution", "The Commercial Umbrella Problem", "Noncontributory—Other Insurance Condition CU 24 78 11 16 or CX 24 33 11 16", "Conclusion"], "faqs": [], "what_they_cover_that_we_dont": "ISO form text detail.", "what_we_cover_that_they_dont": "Follow form, case law, checklist." },
+    { "url": "https://www.constructiondive.com/spons/when-follow-form-doesnt-follow-form-how-contractors-can-avoid-hidden-ex/825230/", "title": "When 'follow form' doesn't follow form (American Global, sponsored, Construction Dive, 2026)", "h2s": ["Additional Insured Status", "Other Insurance and Primary & Noncontributory Coverage", "Waiver of Subrogation", "Defense Obligations", "Advance Notice of Cancellation", "Per-Project General Aggregate Limits", "Coverage Restrictions and Exclusions"], "faqs": [], "what_they_cover_that_we_dont": "Defense obligations detail.", "what_we_cover_that_they_dont": "Case law, what a COI shows, FAQ." },
+    { "url": "https://btlaw.com/en/insights/blogs/primary-and-non-contributory-coverage-for-additional-insured-check-excess-and-umbrella-policies", "title": "Primary and Non-Contributory Coverage for an Additional Insured: Check the Excess and Umbrella Policies (Barnes & Thornburg, 2024)", "h2s": ["Key Takeaways"], "faqs": [], "what_they_cover_that_we_dont": "Michigan verdict detail.", "what_we_cover_that_they_dont": "Follow form, Bovis, checklist." },
+    { "url": "https://nycourts.gov/REPORTER/3dseries/2008/2008_03150.htm", "title": "Bovis Lend Lease LMB v Great Am. Ins. Co. (App. Div. 1st Dept, 2008)", "h2s": [], "faqs": [], "what_they_cover_that_we_dont": "Full priority analysis.", "what_we_cover_that_they_dont": "Plain-English steps." }
+  ],
+  "plan": {
+    "h2s": [
+      "Does a contractor's umbrella cover you as an additional insured?",
+      "What does follow form mean on an umbrella or excess policy?",
+      "Why doesn't follow form carry over the other insurance condition?",
+      "How do you get umbrella coverage that's primary and noncontributory?",
+      "What can't a contractor COI tell you about umbrella additional insured coverage?"
+    ],
+    "table": "What a follow form umbrella usually copies from the CGL, and what to confirm in writing",
+    "internal_links": [
+      "/blog/additional-insured-endorsement/",
+      "/blog/primary-and-noncontributory/",
+      "/blog/per-project-aggregate-coi/",
+      "/blog/waiver-of-subrogation-coi/",
+      "/blog/common-contractor-coi-gaps/",
+      "/blog/how-to-check-a-contractor-coi/",
+      "/coi-requirements/new-york/"
+    ],
+    "external_links": [
+      "https://www.irmi.com/articles/expert-commentary/additional-insured-coverage-under-excess-policies",
+      "https://irmi.com/articles/expert-commentary/commercial-umbrellas-and-the-demand-for-primary-and-noncontributory",
+      "https://nycourts.gov/REPORTER/3dseries/2008/2008_03150.htm",
+      "https://btlaw.com/en/insights/blogs/primary-and-non-contributory-coverage-for-additional-insured-check-excess-and-umbrella-policies",
+      "https://www.constructiondive.com/spons/when-follow-form-doesnt-follow-form-how-contractors-can-avoid-hidden-ex/825230/"
+    ],
+    "faqs": [
+      "Is an umbrella the same as an excess policy?",
+      "Does the ADDL INSD box on the umbrella line prove I'm covered?",
+      "Does a waiver of subrogation on the CGL carry to the umbrella?",
+      "Does a per project aggregate apply to the umbrella?",
+      "Can the trade contract make the umbrella primary?",
+      "What should project requirements say about the umbrella?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI against your project requirements, reads endorsements, not just the ACORD 25, flags coverage gaps for your team to approve, brings the broker into the fix and keeps watching after approval."
+  }
+}
