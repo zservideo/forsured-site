@@ -1,0 +1,62 @@
+{
+  "slug": "ocip-ccip-wrap-up-contractor-coi",
+  "type": "evergreen",
+  "reader": "GC or owner's risk or compliance manager running a project under an OCIP or CCIP who has to decide what contractor COIs still need to show",
+  "pillar": "/blog/project-insurance-requirements/",
+  "questions": [
+    "What should a contractor COI show on an OCIP or CCIP wrap-up project?",
+    "Do enrolled contractors still need their own insurance on a wrap-up?",
+    "What gaps does a wrap-up leave that contractor COIs have to cover?"
+  ],
+  "target_keywords": [
+    { "kw": "OCIP", "vol": null, "kd": null },
+    { "kw": "CCIP", "vol": null, "kd": null },
+    { "kw": "wrap-up exclusion", "vol": null, "kd": null },
+    { "kw": "enrolled", "vol": null, "kd": null },
+    { "kw": "off-site", "vol": null, "kd": null },
+    { "kw": "completed operations", "vol": null, "kd": null }
+  ],
+  "notes": "Sprint queue empty or blocked; Section 10 covered except #8 (plan only). Uncovered evergreen: wrap-ups appear only in passing (checklist row 8, common gaps exclusions list, renewal outlook pricing). Sources read Dec 29, 2026, all IRMI: Tim Walsh, Mar 19, 2021 (Best Practices for Participating in a Wrap-Up: site-limited coverage via designated premises endorsement; auto and possibly pollution and professional carried separately; COI for off-site work; check practice-policy wrap exclusion only applies if enrolled; completed ops extension through statute of repose; deductibles $2,500-$25,000 passed down; annual COI updates); Seth Oswald, Jul 11, 2025 (Navigating Wrap-Up Programs: OCIP owner-purchased, CCIP contractor-secured, sponsor; excluded parties; enrollment not automatic, don't start before written confirmation; proof of coverages not provided by the wrap; exclusions 'whether or not coverage remains in effect'; extended products-completed operations hazard endorsement; CO trigger); Gregory Podolak, Sep 29, 2017 (Overbroad Wrap Exclusion: CG 21 54 01 96 wording; NY appellate court applied exclusion to a non-enrolled party; CT federal court found ambiguity; require wrap excess endorsement or forms list); Tim Walsh, Apr 24, 2020 (Excluded Parties: hazmat, design professionals, suppliers, rental companies, haulers, small contract thresholds; Wisconsin DWD 80.61; ISO 12/19 edition narrowed CG 21 54 to 'only if you are enrolled'); James Mahurin, Mar 1, 2019 (Small Contractors Beware: nonstandard exclusion reaching any project where a wrap 'exists or has ever existed'). No competitor or broker pages cited. AGC CLE PDF read for OCIP/CCIP comparison structure only; not cited (no date or publisher shown).",
+  "competing_sources": [
+    { "url": "https://www.irmi.com/articles/expert-commentary/navigating-wrap-up-programs-in-construction-overcoming-challenges-with-best-practices", "title": "Navigating Wrap-Up Programs in Construction (IRMI, 2025)", "h2s": ["Understanding Wrap-Up Insurance", "Understanding the Bid Stage", "Understanding the Enrollment Process", "Understanding Wrap-Up Exclusions", "Understanding Claims Management", "Understanding Work Completion", "Conclusion"], "faqs": [], "what_they_cover_that_we_dont": "Bid-stage pricing and claims handling.", "what_we_cover_that_they_dont": "What the GC checks on each contractor COI, table, FAQ." },
+    { "url": "https://www.irmi.com/articles/expert-commentary/best-practices-for-participating-in-a-wrap-up", "title": "Best Practices for Participating in a Wrap-Up (IRMI, 2021)", "h2s": ["Bid Requirements", "Due Diligence", "Best Practices"], "faqs": [], "what_they_cover_that_we_dont": "Contractor-side bid deductions.", "what_we_cover_that_they_dont": "GC-side checklist." },
+    { "url": "https://www.irmi.com/articles/expert-commentary/excluded-parties-in-wrap-up-insurance-programs", "title": "Excluded Parties in Wrap-Up Insurance Programs (IRMI, 2020)", "h2s": ["Excluded Parties", "Rationale behind Excluding Certain Parties", "Implications of Not Enrolling a Party", "Conclusion"], "faqs": [], "what_they_cover_that_we_dont": "Insurer rationale detail.", "what_we_cover_that_they_dont": "COI checks for each group." },
+    { "url": "https://www.irmi.com/articles/expert-commentary/overbroad-wrap-exclusion-can-hamper-additional-insured-risk-transfer", "title": "Overbroad Wrap Exclusion Can Hamper Additional Insured Risk Transfer (IRMI, 2017)", "h2s": ["Court Interpretation—Will Clarity in the Marketplace Follow?", "Considerations for Upstream Parties"], "faqs": [], "what_they_cover_that_we_dont": "Case detail.", "what_we_cover_that_they_dont": "The 2019 ISO edition and a full checklist." },
+    { "url": "https://www.irmi.com/articles/expert-commentary/small-contractors-beware-of-wrap-up-limitations", "title": "Small Contractors Beware of Wrap-Up Limitations (IRMI, 2019)", "h2s": ["Who Is Included?", "The Severity of Language", "Only One Example"], "faqs": [], "what_they_cover_that_we_dont": "One nonstandard form in depth.", "what_we_cover_that_they_dont": "Standard forms and GC steps." }
+  ],
+  "plan": {
+    "h2s": [
+      "What are OCIP and CCIP wrap-ups, and what do they cover?",
+      "What insurance does an enrolled contractor still need to show?",
+      "Who gets left out of a wrap-up, and what covers off-site work?",
+      "How can a wrap-up exclusion on the contractor's own policy leave a gap?",
+      "What happens to completed operations when the wrap-up ends?",
+      "How should a GC check contractor COIs on a wrap-up project?"
+    ],
+    "table": "Who carries what on a wrap-up project, and what each contractor COI should show",
+    "internal_links": [
+      "/blog/project-insurance-requirements/",
+      "/blog/additional-insured-endorsement/",
+      "/blog/completed-operations-additional-insured/",
+      "/blog/common-contractor-coi-gaps/",
+      "/blog/how-to-check-a-contractor-coi/",
+      "/coi-requirements/wisconsin/"
+    ],
+    "external_links": [
+      "https://www.irmi.com/articles/expert-commentary/navigating-wrap-up-programs-in-construction-overcoming-challenges-with-best-practices",
+      "https://www.irmi.com/articles/expert-commentary/best-practices-for-participating-in-a-wrap-up",
+      "https://www.irmi.com/articles/expert-commentary/excluded-parties-in-wrap-up-insurance-programs",
+      "https://www.irmi.com/articles/expert-commentary/overbroad-wrap-exclusion-can-hamper-additional-insured-risk-transfer",
+      "https://www.irmi.com/articles/expert-commentary/small-contractors-beware-of-wrap-up-limitations"
+    ],
+    "faqs": [
+      "Is a wrap-up enrollment certificate the same as a contractor COI?",
+      "Does a wrap-up cover auto liability?",
+      "Should an enrolled contractor still name the GC as additional insured?",
+      "What is the CG 21 54 wrap-up exclusion?",
+      "Who pays the wrap-up deductible?",
+      "Can a contractor start work before enrollment is confirmed?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI against your project requirements, reads endorsements, not just the ACORD 25, flags coverage gaps for your team to approve, brings the broker into the fix and keeps watching after approval."
+  }
+}
