@@ -1,0 +1,66 @@
+{
+  "slug": "monopolistic-states-workers-comp-coi",
+  "type": "evergreen",
+  "reader": "GC or owner's risk or compliance manager checking contractor COIs for a project in North Dakota, Ohio, Washington or Wyoming, or for a contractor from another state mobilizing there",
+  "pillar": "/blog/project-insurance-requirements/",
+  "questions": [
+    "What should a contractor COI show for work in a monopolistic state?",
+    "Does a contractor's private workers' comp policy cover work in Ohio, Washington, North Dakota or Wyoming?",
+    "What is stop gap employers liability and where does it show on a COI?"
+  ],
+  "target_keywords": [
+    { "kw": "monopolistic states", "vol": null, "kd": null },
+    { "kw": "stop gap", "vol": null, "kd": null },
+    { "kw": "employers liability", "vol": null, "kd": null },
+    { "kw": "state fund", "vol": null, "kd": null },
+    { "kw": "other states coverage", "vol": null, "kd": null },
+    { "kw": "reciprocity", "vol": null, "kd": null }
+  ],
+  "notes": "Sprint queue empty; Section 10 covered except #8 (Procore integrations, held until Procore gives the OK, Zach Dec 30). Monopolistic states appear only in passing (how-to-check state rules paragraph; state pages for OH, WA, ND, WY). Sources read Dec 30, 2026: The Hartford, Monopolistic States for Workers' Compensation (four states; private insurers not allowed; state fund WC doesn't include employers liability; add stop gap to GL); The Hartford, Stop Gap Coverage (GL endorsement; not required by law); SAIF, 3.C for OSC (Feb 1, 2024: all-other-states program lists ND, OH, WA, WY in 3.C; insure directly with those states; adding a state after operations start can create a gap); Ohio BWC Extraterritorial Coverage FAQ (rev. June 2024: incidental out-of-state work covered; other states may require their own coverage; Other States Coverage Policy offered in all states except ND, WA, WY); ND WSI Out-of-State Employers, Coverage Requirements and Reciprocal Agreements pages (significant contacts incl. 25% of wages; reciprocity with ID, MT, OR, SD, UT, WA, WY must be requested and approved; uninsured employer liable for claim costs; GC penalty for using a contractor under cease and desist, N.D.C.C. 65-04-27.2); WY DWS Wage Reporting & Coverage (WY-based employees temporarily elsewhere; reciprocity list; Nevada excludes construction class codes 23XXX; temporary certificate of good standing); WA DES Out-of-State Workers Compensation FAQ (2023: reciprocity for 30 days or fewer; extraterritorial certificate sent to the reciprocal state). Competitor pages (myCOI, Billy) seen in search, not read or cited. Hartford is a carrier, not in the tag registry; no tags.",
+  "competing_sources": [
+    { "url": "https://www.thehartford.com/workers-compensation/monopolistic-states", "title": "Monopolistic States for Workers' Compensation (The Hartford)", "h2s": ["What are monopolistic states?", "Which states are monopolistic?", "Stop gap coverage"], "faqs": [], "what_they_cover_that_we_dont": "How an employer buys from each fund.", "what_we_cover_that_they_dont": "What the GC checks on a contractor COI, out-of-state contractors, reciprocity." },
+    { "url": "https://www.thehartford.com/workers-compensation/stop-gap-coverage", "title": "Stop Gap Coverage (The Hartford)", "h2s": ["What is stop gap coverage?", "Who needs it?"], "faqs": [], "what_they_cover_that_we_dont": "Buying stop gap.", "what_we_cover_that_they_dont": "Where it shows on a COI and what to ask for." },
+    { "url": "https://www.saif.com/agent/3c-for-osc", "title": "3.C for OSC (SAIF)", "h2s": [], "faqs": [], "what_they_cover_that_we_dont": "Agent mechanics for the program.", "what_we_cover_that_they_dont": "Why 3.C matters to the GC reading the certificate." },
+    { "url": "https://dam.assets.ohio.gov/image/upload/info.bwc.ohio.gov/Employers/OtherStatesCoverageFAQs.pdf", "title": "Ohio's Extraterritorial Coverage FAQ (Ohio BWC)", "h2s": [], "faqs": ["When is extraterritorial coverage available?", "Do other states require their own coverage?"], "what_they_cover_that_we_dont": "Ohio employer eligibility detail.", "what_we_cover_that_they_dont": "All four states in one checklist." },
+    { "url": "https://www.workforcesafety.com/employers/across-state-lines/out-state-employers-working-north-dakota", "title": "Out-of-State Employers Working in North Dakota (WSI)", "h2s": [], "faqs": [], "what_they_cover_that_we_dont": "Registration steps.", "what_we_cover_that_they_dont": "GC-side checks." }
+  ],
+  "plan": {
+    "h2s": [
+      "What are the monopolistic states for workers' comp?",
+      "Why doesn't a private workers' comp policy cover work in monopolistic states?",
+      "What is stop gap employers liability, and why does a contractor need it?",
+      "How does other states coverage handle a contractor from out of state?",
+      "When does reciprocity let an out-of-state contractor skip the state fund?",
+      "How should a GC check contractor COIs for work in monopolistic states?"
+    ],
+    "table": "What a contractor COI should show for work in each monopolistic state",
+    "internal_links": [
+      "/blog/project-insurance-requirements/",
+      "/blog/how-to-check-a-contractor-coi/",
+      "/blog/common-contractor-coi-gaps/",
+      "/coi-requirements/ohio/",
+      "/coi-requirements/washington/",
+      "/coi-requirements/north-dakota/",
+      "/coi-requirements/wyoming/"
+    ],
+    "external_links": [
+      "https://www.thehartford.com/workers-compensation/monopolistic-states",
+      "https://www.thehartford.com/workers-compensation/stop-gap-coverage",
+      "https://www.saif.com/agent/3c-for-osc",
+      "https://dam.assets.ohio.gov/image/upload/info.bwc.ohio.gov/Employers/OtherStatesCoverageFAQs.pdf",
+      "https://www.workforcesafety.com/employers/across-state-lines/out-state-employers-working-north-dakota",
+      "https://www.workforcesafety.com/employers/across-state-lines/reciprocal-agreements",
+      "https://dws.wyo.gov/dws-division/workers-compensation/employers/wage-reporting-and-coverage/",
+      "https://des.wa.gov/sites/default/files/2023-08/Out-Of-State-Workers-Compensation-FAQs.pdf"
+    ],
+    "faqs": [
+      "Which states are monopolistic for workers' comp?",
+      "Is stop gap coverage required by law?",
+      "Can a private carrier add a monopolistic state to item 3.A?",
+      "Does a Texas contractor's workers' comp cover a job in Ohio?",
+      "What proof of state fund coverage should a GC ask for?",
+      "What happens if a contractor works uninsured in North Dakota?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI against your project requirements, reads endorsements, not just the ACORD 25, flags coverage gaps for your team to approve, brings the broker into the fix and keeps watching after approval."
+  }
+}
