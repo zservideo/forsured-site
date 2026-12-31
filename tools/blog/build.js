@@ -345,16 +345,29 @@ const QUOTE = {
   name: 'Stephanie Massei',
   org: 'Milestone Construction',
 };
-function aboutForsured({ heading = 'About Forsured', ask = "Send us one project's requirements and a contractor COI or two. We'll show you every gap we find, free." } = {}) {
+// The free COI checker (Zach, Dec 31 2026): anyone can upload a certificate of insurance and see Forsured
+// check it. Blog posts and the blog's closing band send readers here first; the emailed risk check stays second.
+const CHECKER = 'https://app.forsured.com/check';
+const checkerUrl = (content) => `${CHECKER}?utm_source=blog&utm_medium=referral&utm_campaign=coi_checker&utm_content=${content}`;
+const CHECKER_ASK = 'Have a contractor COI handy? Upload it to the free Forsured COI checker and see what it finds.';
+function aboutForsured({ heading = 'About Forsured', ask = "Send us one project's requirements and a contractor COI or two. We'll show you every gap we find, free.", checker = false } = {}) {
   return `<section class="extra about-fs" aria-labelledby="about-forsured">
       <h2 id="about-forsured">${esc(heading)}</h2>
       <p>${esc(PRODUCT)}</p>
       <ul>${PRODUCT_POINTS.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
 ${QUOTE ? `      <figure><blockquote>“${esc(QUOTE.text)}”</blockquote><figcaption><strong>${esc(QUOTE.name)}</strong>, ${esc(QUOTE.org)}</figcaption></figure>
 ` : ''}      <p>${esc(ask)}</p>
-      <div class="btns"><a class="cta-p" href="/#demo">Get a Free COI Risk Check →</a><a class="cta-g" href="/#how">How Forsured works</a></div>
+      <div class="btns">${checker
+    ? `<a class="cta-p" href="${esc(checkerUrl('about'))}">Check a COI free →</a><a class="cta-g" href="/#demo">Get a Free COI Risk Check</a>`
+    : '<a class="cta-p" href="/#demo">Get a Free COI Risk Check →</a><a class="cta-g" href="/#how">How Forsured works</a>'}</div>
     </section>`;
 }
+
+// A short callout right after the post body, where a reader who just learned what to check can try it on a real COI.
+const CHECKER_CALLOUT = `<aside class="checker-cta" aria-label="Free COI checker">
+      <p><strong>Check a contractor COI now.</strong> ${CHECKER_ASK.replace('Have a contractor COI handy? ', '')}</p>
+      <a class="cta-p" href="${checkerUrl('post_body')}">Check a COI free →</a>
+    </aside>`;
 
 
 const CSS = `
@@ -459,6 +472,8 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4.4vw,52px);let
 .about-fs blockquote{font-family:var(--serif);font-size:18px;line-height:1.55;letter-spacing:-.01em;color:var(--tx)}
 .about-fs figcaption{font-size:14px;color:var(--mt);margin-top:8px}
 .about-fs .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.checker-cta{margin-top:36px;padding:20px 24px;background:#FFF3EC;border:1px solid #FBD3C2;border-radius:10px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.checker-cta p{margin:0;font-size:16px;line-height:1.6;flex:1 1 280px}
 .table{overflow-x:auto;border:1px solid #E4E7EC;border-radius:10px;background:#fff}
 .prose table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5}
 .prose th,.prose td{text-align:left;padding:10px 14px;border-bottom:1px solid #E4E7EC;vertical-align:top}
@@ -637,6 +652,16 @@ function nav(current) {
 </div>`;
 }
 
+const BAND_BLOG = `<section class="band" aria-label="Free COI checker"><div class="edge">
+  <div>
+    <h2>See what Forsured finds in your own contractor COIs.</h2>
+    <p>Upload a certificate of insurance to the free Forsured COI checker and see it checked. Want the full picture for a project? Send its requirements and a contractor COI or two to <a href="mailto:hello@forsured.ai">hello@forsured.ai</a> for a free COI risk check.</p>
+  </div>
+  <div class="btns">
+    <a class="cta-p" href="${checkerUrl('band')}">Check a COI free →</a>
+    <a class="cta-g" href="/#demo">Get a Free COI Risk Check</a>
+  </div>
+</div></section>`;
 const BAND = `<section class="band" aria-label="Free COI risk check"><div class="edge">
   <div>
     <h2>See what's in your own contractor COIs.</h2>
@@ -1040,12 +1065,13 @@ ${p.feature ? `    ${featureBlock(p)}
     <div class="prose">
 ${markdown(p.body, path.join(ROOT, 'blog', p.slug), '', p)}
     </div>
+    ${CHECKER_CALLOUT}
     <section class="share-end" aria-labelledby="share-end">
       <h2 id="share-end">Know someone who reviews contractor COIs? Pass this along.</h2>
       ${shareBar(p, 'Share this post again')}
     </section>
     ${subscribe('sub', 'post')}
-    ${aboutForsured()}
+    ${aboutForsured({ ask: CHECKER_ASK, checker: true })}
 ${p.faq && p.faq.length ? `    <section class="extra" aria-labelledby="faq">
       <h2 id="faq">Common questions</h2>
 ${p.faq.map((f) => `      <h3>${inline(f.q)}</h3>\n      <p>${inline(f.a)}</p>`).join('\n')}
@@ -1061,7 +1087,7 @@ ${aboutArticle(p, author, reviewer)}
 ${related.length ? `<section class="more" aria-labelledby="more"><div class="edge"><h2 id="more">Keep reading</h2><ul class="cards">${related.map((r) => card(r)).join('')}</ul></div></section>` : ''}
 </main>
 
-${BAND}
+${BAND_BLOG}
 
 ${vids.length ? VIDEO_JS + '\n' : ''}${SHARE_JS}
 ${SUB_JS}
@@ -1118,7 +1144,7 @@ ${nav('blog')}
   ${rest.length ? `<section class="all" aria-labelledby="all"><h2 id="all">All posts</h2><ul class="cards">${rest.map((p) => card(p)).join('')}</ul></section>` : ''}
 </main>
 
-${BAND}
+${BAND_BLOG}
 
 ${SUB_JS}
 ${FOOTER()}`;
@@ -1350,6 +1376,7 @@ Key facts:
 ## Product
 
 - [Forsured home](${SITE}/): what Forsured does, how the review works, and who it's for (general contractors, brokers, trade contractors)
+- [Free COI checker](${CHECKER}): upload a certificate of insurance and see Forsured check it
 - [Free COI risk check](${SITE}/#demo): send one project's requirements and a contractor COI
 - [Guides](${SITE}/guides/): buyer's guides and reference guides on COI tracking software, contractor COIs and project requirements
 
@@ -1409,6 +1436,8 @@ ${PRODUCT}
 
 ${PRODUCT_POINTS.map((t) => `- ${t}`).join('\n')}
 ${QUOTE ? `\n> "${QUOTE.text}" -- ${QUOTE.name}, ${QUOTE.org}\n` : ''}
+Free COI checker: upload a contractor COI and see what Forsured finds. ${checkerUrl('markdown')}
+
 Free COI risk check: send one project's requirements and a contractor COI or two, and we'll show you every gap we find. ${SITE}/#demo
 ${p.faq && p.faq.length ? `\n## Common questions\n\n${p.faq.map((f) => `### ${f.q}\n\n${f.a}`).join('\n\n')}\n` : ''}
 ## Sources
