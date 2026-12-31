@@ -1,0 +1,64 @@
+{
+  "slug": "viewpoint-vista-coi-tracking",
+  "type": "evergreen",
+  "reader": "Controller, AP lead or project manager at a GC that runs Trimble Viewpoint Vista and wants to know how much of the COI check Vista does",
+  "pillar": "/blog/how-to-check-a-contractor-coi/",
+  "questions": [
+    "Can Viewpoint Vista track contractor insurance certificates?",
+    "Does Vista hold a payment when a contractor's insurance expires?",
+    "What doesn't Vista check on a COI?"
+  ],
+  "target_keywords": [
+    { "kw": "Viewpoint Vista COI tracking", "vol": null, "kd": null },
+    { "kw": "compliance codes", "vol": null, "kd": null },
+    { "kw": "Verify checkbox", "vol": null, "kd": null },
+    { "kw": "expiration date", "vol": null, "kd": null },
+    { "kw": "compliance groups", "vol": null, "kd": null },
+    { "kw": "prequalification", "vol": null, "kd": null }
+  ],
+  "notes": "Thursday Tech stack post. Existing stack posts: Procore, Autodesk, Oracle Textura, CMiC, Sage Intacct, Foundation. Trimble is never presented as a partner. Sources are Trimble's own Vista help pages on help.trimble.com, read Dec 31, 2026 (HQ Compliance Codes Form, Compliance Verification, Tracking Subcontract Compliance, Add Compliance Codes to a Subcontract, AP Vendor Compliance field definitions, Initial Setup for Compliance Tracking, About the HQ Compliance Groups Form, About the PC Pre-Qualification Info Form). trimble.com product pages could not be read this run, so no pricing or product-page claims. Competitor pages on Vista compliance seen in search (Billy), not read or cited. Trimble Pay compliance page read but left out to keep the post on Vista.",
+  "competing_sources": [
+    { "url": "https://help.trimble.com/en/vista/vista/costs-and-contracts/subcontract-ledger/sl-setupmaintenance/sl-setup/tracking-subcontract-compliance", "title": "Tracking Subcontract Compliance (Trimble Vista help)", "h2s": [], "faqs": [], "what_they_cover_that_we_dont": "Step-by-step form use.", "what_we_cover_that_they_dont": "What the setup means for insurance, and what it doesn't check." },
+    { "url": "https://help.trimble.com/doc/vista/vista/accounting/accounts-payable/vendors/vendor-compliance-tracking/initial-setup-for-compliance-tracking", "title": "Initial Setup for Compliance Tracking (Trimble Vista help)", "h2s": [], "faqs": [], "what_they_cover_that_we_dont": "Full parameter setup.", "what_we_cover_that_they_dont": "Warn vs. hold choice framed as a risk decision." },
+    { "url": "https://help.trimble.com/en/vista/vista/administration/headquarters/compliance-setup/hq-compliance-codes-form", "title": "HQ Compliance Codes Form (Trimble Vista help)", "h2s": [], "faqs": [], "what_they_cover_that_we_dont": "Every field.", "what_we_cover_that_they_dont": "How to set codes up per policy." }
+  ],
+  "plan": {
+    "h2s": [
+      "Can Viewpoint Vista track contractor insurance certificates?",
+      "How do compliance codes and compliance groups work for insurance?",
+      "Does the Verify checkbox hold a payment when insurance expires?",
+      "How does Vista use the expiration date on an insurance code?",
+      "What does Vista record about insurance during prequalification?",
+      "What doesn't Viewpoint Vista COI tracking check?"
+    ],
+    "table": "Viewpoint Vista COI tracking: where insurance sits and what each part does",
+    "internal_links": [
+      "/blog/how-to-check-a-contractor-coi/",
+      "/blog/procore-coi-tracking/",
+      "/blog/foundation-software-coi-tracking/",
+      "/blog/sage-intacct-construction-coi-tracking/",
+      "/blog/contractor-insurance-expirations/",
+      "/blog/project-insurance-requirements/",
+      "/blog/additional-insured-endorsement/"
+    ],
+    "external_links": [
+      "https://help.trimble.com/en/vista/vista/administration/headquarters/compliance-setup/hq-compliance-codes-form",
+      "https://help.trimble.com/en/vista/vista/administration/headquarters/compliance-setup/compliance-verification",
+      "https://help.trimble.com/en/vista/vista/costs-and-contracts/subcontract-ledger/sl-setupmaintenance/sl-setup/tracking-subcontract-compliance",
+      "https://help.trimble.com/doc/vista/vista/costs-and-contracts/subcontract-ledger/sl-setupmaintenance/sl-setup/add-compliance-codes-to-a-subcontract",
+      "https://help.trimble.com/doc/vista/vista/accounting/accounts-payable/vendors/ap-vendor-forms/ap-vendor-compliance-form/field-definitions-ap-vendor-compliance-form",
+      "https://help.trimble.com/doc/vista/vista/accounting/accounts-payable/vendors/vendor-compliance-tracking/initial-setup-for-compliance-tracking",
+      "https://help.trimble.com/en/vista/vista/administration/headquarters/compliance-setup/about-the-hq-compliance-groups-form",
+      "https://help.trimble.com/doc/vista/vista/costs-and-contracts/pre-construction/pc-potential-projects/subcontractor-prequalification/about-the-pc-pre-qualification-info-form"
+    ],
+    "faqs": [
+      "Does Vista read the limits or endorsements on a COI?",
+      "Can Vista remind a contractor before insurance expires?",
+      "Should insurance be one compliance code or several?",
+      "Can someone pay a contractor whose insurance is out of compliance?",
+      "Do vendor compliance codes apply to every job?",
+      "What should a Vista user ask Trimble about insurance?"
+    ],
+    "forsured_paragraph": "Forsured checks every contractor COI against your project requirements, reads endorsements, not just the ACORD 25, flags coverage gaps for your team to approve, brings the broker into the fix and keeps watching after approval."
+  }
+}
