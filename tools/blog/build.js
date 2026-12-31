@@ -621,7 +621,7 @@ const SITE_LINKS = [
 
 function nav(current) {
   const blog = `<a href="/blog/"${current === 'blog' ? ' aria-current="page"' : ''}>Blog</a>`;
-  const links = SITE_LINKS.map(([href, text]) => `<a href="${href}">${text}</a>`);
+  const links = [...SITE_LINKS.map(([href, text]) => `<a href="${href}">${text}</a>`), `<a href="/partners/"${current === 'partners' ? ' aria-current="page"' : ''}>Partners</a>`];
   return `<a class="skip" href="#main">Skip to the content</a>
 <nav aria-label="Main navigation">
   <a href="/" class="nlogo" aria-label="Forsured, go to homepage">Forsured</a>
@@ -665,7 +665,9 @@ const MENU_JS = `<script>
 })();
 </script>`;
 
-const FOOTER = () => `<footer><div class="edge">
+// commentary: the line for pages that write about other companies. Partner pages turn it off, since it says
+// we have no affiliation with the organizations named.
+const FOOTER = ({ commentary = true } = {}) => `<footer><div class="edge">
   <div class="fgrid">
     <div class="fb">
       <a class="fl" href="/">Forsured</a>
@@ -681,6 +683,7 @@ const FOOTER = () => `<footer><div class="edge">
     </div>
     <div class="fc">
       <h2>Company</h2>
+      <a href="/partners/">Partners</a>
       <a href="/blog/">Blog</a>
       <a href="/guides/">Guides</a>
       <a href="/coi-requirements/">COI Requirements by State</a>
@@ -693,7 +696,7 @@ const FOOTER = () => `<footer><div class="edge">
   </div>
   <div class="fbot">
     <p><a href="https://app.forsured.com/privacy">Privacy Policy</a> &middot; <a href="https://app.forsured.com/terms">Terms of Service</a></p>
-    <p>Independent commentary from Forsured. Not affiliated with or endorsed by the organizations or publications we cite. General information, not legal or insurance advice. Forsured is a software company, not a law firm or a licensed insurance agency.</p>
+    <p>${commentary ? 'Independent commentary from Forsured. Not affiliated with or endorsed by the organizations or publications we cite. ' : ''}General information, not legal or insurance advice. Forsured is a software company, not a law firm or a licensed insurance agency.</p>
     <p>© ${year()} Forsured · <a href="/">forsured.ai</a></p>
   </div>
 </div></footer>
@@ -1307,6 +1310,7 @@ function sitemap(posts) {
     { url: '/guides/', priority: '0.8', lastmod: day(posts.filter(isGuide).map((p) => p.updated).sort().pop() || posts[0].updated) },
     ...posts.map((p) => ({ url: p.url, priority: '0.7', lastmod: day(p.updated) })),
     ...statePages().urls.map((url) => ({ url, priority: url === '/coi-requirements/' ? '0.8' : '0.6', lastmod: statePages().reviewed })),
+    ...partnerPages().urls.map((url) => ({ url, priority: '0.7', lastmod: null })),
     { url: researchPages().url, priority: '0.7', lastmod: researchPages().updated },
     ...readAuthors().map((a) => ({ url: authorUrl(a), priority: '0.5', lastmod: null })),
   ];
@@ -1352,6 +1356,10 @@ Key facts:
 - [Forsured home](${SITE}/): what Forsured does, how the review works, and who it's for (general contractors, brokers, trade contractors)
 - [Free COI risk check](${SITE}/#demo): send one project's requirements and a contractor COI
 - [Guides](${SITE}/guides/): buyer's guides and reference guides on COI tracking software, contractor COIs and project requirements
+
+## Partners
+
+${partnerPages().llms}
 
 ## Blog
 
@@ -1444,6 +1452,12 @@ function researchPages() {
   return researchCache;
 }
 
+let partnerCache;
+function partnerPages() {
+  if (!partnerCache) partnerCache = require('../partners/pages').build();
+  return partnerCache;
+}
+
 let stateCache;
 function statePages() {
   if (!stateCache) stateCache = require('../states/pages').build();
@@ -1483,6 +1497,7 @@ function build() {
   for (const a of readAuthors()) files.set(`blog/authors/${a.id}/index.html`, authorPage(a, feedPosts));
   for (const [rel, content] of statePages().files) files.set(rel, content);
   for (const [rel, content] of researchPages().files) files.set(rel, content);
+  for (const [rel, content] of partnerPages().files) files.set(rel, content);
   files.set('blog/feed.xml', feed(feedPosts));
   files.set('sitemap.xml', sitemap(posts));
   files.set('robots.txt', ROBOTS);
