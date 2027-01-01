@@ -15,6 +15,10 @@ Key facts:
 - [Free COI risk check](https://forsured.ai/#demo): send one project's requirements and a contractor COI
 - [Guides](https://forsured.ai/guides/): buyer's guides and reference guides on COI tracking software, contractor COIs and project requirements
 
+## Partners
+
+- [Forsured Partners](https://forsured.ai/partners/): The software companies and insurance brokers that work with Forsured to check contractor COIs against each project's requirements, and how to partner with us. Markdown: https://forsured.ai/partners/index.md
+
 ## Blog
 
 - [Viewpoint Vista COI tracking: compliance codes, payment holds and what Vista doesn't check](https://forsured.ai/blog/viewpoint-vista-coi-tracking/): Viewpoint Vista COI tracking, mapped from Trimble's help pages: insurance compliance codes, expiration dates, payment holds, and what Vista doesn't check. Markdown: https://forsured.ai/blog/viewpoint-vista-coi-tracking/index.md
