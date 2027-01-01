@@ -36,6 +36,12 @@ message's sender, which is Zach himself. Add `"replyInThread": true` plus `"to"`
 The draft goes to `to`, sits in the same thread with the earlier message quoted (`"quote": false` to
 skip), and keeps links clean. Needs the Gmail API advanced service (already added).
 
+**Attachments** (added 2026-12-04): add `"attachments": [{"driveFileId": "<id>", "name": "Deck.pdf", "asPdf": true}]`.
+`asPdf` exports a Slides or Docs file as a fresh PDF when the draft is made, so the deck is always
+current (Strategic Seed Deck Version D: `1LGTddnZXfd2IgOwRHhv_BM3tZKDD5ThoYn4pKwcUDKE`). Works with
+plain drafts, `replyToMessageId` and `replyInThread`. This removes the last reason to draft through the
+Gmail connector: never use it for outbound drafts, even with an attachment.
+
 ## One-time setup (about 5 minutes)
 
 1. Go to https://script.new while signed in as zach@forsured.ai. Name the project "Forsured Mailer".
@@ -87,3 +93,14 @@ new deployment instead, its URL changes: update `UNSUB_WEB_APP` at the top of th
    in the feed as sent, so nothing old goes out, and checks the feed every 30 minutes after that.
 
 Welcome emails stay on Make scenario 6806829, which works and uses few credits.
+
+**Refreshing a live Google Sheet** (added 2026-12-05): drop a JSON job with `sheetUpdate` instead of
+email fields. The script replaces the sheet's first tab with the CSV and moves the job to `Done/`
+(description `Sheet updated ... rows N`). No draft is made. Used for the live do-not-contact list
+Upwind reads (spreadsheet `1UudlvQk33-hYYLwJWqwe_6RF8eHZM4bTTLTgbO19Fu4`).
+
+```json
+{ "sheetUpdate": { "spreadsheetId": "1Uud...", "csv": "rule,category,organization,list_updated\n..." } }
+```
+
+First run after pasting asks Google for Sheets permission once (Run `processOutbox` and approve).
